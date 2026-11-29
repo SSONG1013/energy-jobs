@@ -73,10 +73,14 @@ def is_closed_early(job: dict) -> bool:
         return False
     try:
         page = http_get(url)
-    except Exception:
+    except Exception as e:
+        log(f"  마감 확인 실패({e.__class__.__name__}): {url[-30:]}")
         return False
     time.sleep(1)
-    return bool(CLOSED_PAT.search(strip_tags(page)))
+    txt = strip_tags(page)
+    hit = bool(CLOSED_PAT.search(txt))
+    log(f"  마감 확인 {'마감' if hit else '진행중'} (본문 {len(txt)}자): {url[-20:]}")
+    return hit
 
 
 def strip_tags(s: str) -> str:
