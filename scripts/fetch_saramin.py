@@ -63,7 +63,7 @@ def http_get(url: str) -> str:
     raise RuntimeError(f"요청 실패: {last}")
 
 
-CLOSED_PAT = re.compile(r"채용\s*정보는\s*마감되었습니다|마감된\s*공고|채용\s*공고가\s*마감|접수가\s*마감|공고가\s*마감되었|조기\s*마감|삭제된\s*공고|존재하지\s*않는\s*공고|종료된\s*공고")
+CLOSED_PAT = re.compile(r"채용\s*정보는\s*마감\s*되었습니다|마감된\s*공고|채용\s*공고가\s*마감|접수가\s*마감|공고가\s*마감되었|조기\s*마감|삭제된\s*공고|존재하지\s*않는\s*공고|종료된\s*공고")
 
 
 def is_closed_early(job: dict) -> bool:
@@ -71,8 +71,11 @@ def is_closed_early(job: dict) -> bool:
     url = job.get("url", "")
     if "saramin.co.kr" not in url:
         return False
-    try:
-        page = http_get(url)
+    m = re.search(r"rec_idx=(\d+)", url)
+    if not m:
+        return False
+    try:  # 상세 본문은 view-ajax 로 불러오며, 마감된 공고에는 '본 채용정보는 마감되었습니다' 문구가 들어 있음
+        page = http_get(f"https://www.saramin.co.kr/zf_user/jobs/relay/view-ajax?rec_idx={m.group(1)}")
     except Exception as e:
         log(f"  마감 확인 실패({e.__class__.__name__}): {url[-30:]}")
         return False
