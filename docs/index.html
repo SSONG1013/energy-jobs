@@ -360,8 +360,18 @@ async function loadJobs(){
       if(mr.ok) manual = ((await mr.json()).jobs||[]).map(j => ({...j, source:"직접 등록"}));
     }catch(_){}
     const today = kstToday();
-    const alive = j => j.end ? j.end >= today
-      : (j.source==="직접 등록" ? (j.checked && (new Date(today) - new Date(j.checked)) <= 14*864e5) : true);
+    const kstHour = +new Date().toLocaleString("en-GB",{timeZone:"Asia/Seoul",hour:"2-digit",hour12:false});
+    const alive = j => {
+      if(j.end) return j.end >= today;
+      if(j.source!=="직접 등록") return true;
+      if(!j.checked) return false;
+      const age = Math.round((new Date(today) - new Date(j.checked)) / 864e5);   // 마지막 확인 후 경과일
+      const lb = j.endLabel || "";
+      if(/내일마감|오늘마감/.test(lb)) return age <= 0;                          // 확인 당일에만 유효
+      const h = lb.match(/(\d{1,2})시마감/);
+      if(h) return age <= 0 && kstHour < +h[1];                                  // 마감 시각 지나면 숨김
+      return age <= 2;                                                           // 상시·채용시: 최근 2일 내 재확인된 공고만
+    };
     const seen = new Set();
     ALL = [...(data.jobs||[]), ...manual].map(normJob).filter(j => {
       if(!j.categories.length || !alive(j)) return false;
