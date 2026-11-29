@@ -75,9 +75,13 @@ def is_closed_early(job: dict) -> bool:
     if not m:
         return False
     try:  # 상세 본문은 view-ajax 로 불러오며, 마감된 공고에는 '본 채용정보는 마감되었습니다' 문구가 들어 있음
-        page = http_get(f"https://www.saramin.co.kr/zf_user/jobs/relay/view-ajax?rec_idx={m.group(1)}")
+        req = urllib.request.Request(
+            f"https://www.saramin.co.kr/zf_user/jobs/relay/view-ajax?rec_idx={m.group(1)}",
+            headers={"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9", "X-Requested-With": "XMLHttpRequest", "Referer": url})
+        with urllib.request.urlopen(req, timeout=30) as res:
+            page = res.read().decode("utf-8", "replace")
     except Exception as e:
-        log(f"  마감 확인 실패({e.__class__.__name__}): {url[-30:]}")
+        log(f"  마감 확인 실패({e.__class__.__name__}: {str(e)[:80]}): {url[-12:]}")
         return False
     time.sleep(1)
     txt = strip_tags(page)
