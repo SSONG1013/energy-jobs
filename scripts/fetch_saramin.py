@@ -90,6 +90,22 @@ def is_closed_early(job: dict) -> bool:
     return hit
 
 
+def jobkorea_closed(job: dict) -> bool:
+    """잡코리아 공고 페이지에 '마감되었습니다.' 표시가 있으면 조기 마감으로 봅니다. 확인 실패 시 False(유지)."""
+    url = job.get("url", "")
+    if "jobkorea.co.kr" not in url:
+        return False
+    try:
+        page = http_get(url)
+    except Exception as e:
+        log(f"  잡코리아 확인 실패({str(e)[:60]}): {url[-12:]}")
+        return False
+    time.sleep(1)
+    hit = "마감되었습니다." in page and len(page) > 20000
+    log(f"  잡코리아 확인 {'마감' if hit else '진행중'}: {url[-10:]}")
+    return hit
+
+
 def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
@@ -287,6 +303,14 @@ def main() -> int:
         return 1
 
     max_no = max((int(m.group(1)) for j in jobs if (m := re.match(r"manual-(\d+)$", j.get("id", "")))), default=0)
+    today_s = today.isoformat()
+    kept_others = []
+    for j in others:
+        if "jobkorea.co.kr" in j.get("url", "") and (not j.get("end") or j["end"] >= today_s) and jobkorea_closed(j):
+            log(f"잡코리아 조기 마감 삭제: {j.get('agency')} / {j.get('title')}")
+            continue
+        kept_others.append(j)
+    others = kept_others
     other_keys = [(norm_corp(j["agency"]), j["title"]) for j in others]
 
     result_sr: dict[str, dict] = {}
