@@ -63,6 +63,22 @@ def http_get(url: str) -> str:
     raise RuntimeError(f"요청 실패: {last}")
 
 
+CLOSED_PAT = re.compile(r"마감된\s*공고|채용\s*공고가\s*마감|접수가\s*마감|공고가\s*마감되었|조기\s*마감|삭제된\s*공고|존재하지\s*않는\s*공고|종료된\s*공고")
+
+
+def is_closed_early(job: dict) -> bool:
+    """검색 목록에서 사라진 공고의 상세 페이지를 열어 기업이 조기 마감했는지 확인합니다. 확인이 안 되면 False(유지)."""
+    url = job.get("url", "")
+    if "saramin.co.kr" not in url:
+        return False
+    try:
+        page = http_get(url)
+    except Exception:
+        return False
+    time.sleep(1)
+    return bool(CLOSED_PAT.search(strip_tags(page)))
+
+
 def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
@@ -285,8 +301,11 @@ def main() -> int:
         end = j.get("end", "")
         if (end and end < today.isoformat()) or is_clinical({"title": j.get("title", ""), "corp": j.get("agency", "")}) or is_overseas(j):
             removed += 1
+        elif is_closed_early(j):
+            removed += 1  # 마감일 전에 기업이 미리 마감한 공고
+            log(f"조기 마감 삭제: {j.get('agency')} / {j.get('title')}")
         else:
-            result_sr[rid] = j  # 검색 순위에서만 밀린 경우는 유지 (사이트가 마감/14일 경과 시 자동으로 숨김)
+            result_sr[rid] = j  # 검색 순위에서만 밀린 경우는 유지 (사이트가 마감/재확인 지연 시 자동으로 숨김)
             kept += 1
 
     new_jobs = others + sorted(result_sr.values(), key=lambda j: int(re.search(r"(\d+)$", j["id"]).group(1)))
