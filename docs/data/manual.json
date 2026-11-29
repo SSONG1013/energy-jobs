@@ -77,20 +77,6 @@
    "id": "manual-002"
   },
   {
-   "agency": "㈜카이바이오텍",
-   "field": "방사선안전관리자(SRI)",
-   "title": "카이바이오텍의 방사선안전관리자(SRI) 모집 공고",
-   "end": "2026-11-30",
-   "region": "전북 전주시",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50222587",
-   "checked": "2026-11-07",
-   "id": "manual-003"
-  },
-  {
    "agency": "위더스케미칼㈜",
    "field": "방사선안전관리자",
    "title": "방사선안전관리자 채용",
@@ -189,20 +175,6 @@
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50242056",
    "checked": "2026-11-07",
    "id": "manual-010"
-  },
-  {
-   "agency": "(주)삼영검사엔지니어링",
-   "field": "비파괴검사",
-   "title": "[거제,통영] 비파괴검사원 신입 및 경력 채용",
-   "end": "2026-12-25",
-   "region": "경남 통영시",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50236065",
-   "checked": "2026-11-07",
-   "id": "manual-011"
   },
   {
    "agency": "(주)삼영검사엔지니어링",
@@ -991,7 +963,7 @@
    "agency": "(주)한국공업엔지니어링",
    "field": "비파괴검사원·비파괴검사·안전관리 (경력무관 / 고졸↑)",
    "title": "울산 방사선안전관리자(RI) 모집",
-   "end": "2026-12-01",
+   "end": "",
    "region": "울산 남구",
    "hireType": "정규직",
    "categories": [
@@ -999,7 +971,8 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55190813",
    "checked": "2026-11-29",
-   "id": "manual-210"
+   "id": "manual-210",
+   "endLabel": "내일마감"
   },
   {
    "agency": "연세대학교의료원 산학협력단",
@@ -1147,7 +1120,7 @@
    "agency": "현대검사기술(주)",
    "field": "비파괴검사원·조선 (경력무관 / 초대졸↑)",
    "title": "비파괴검사원 모집(RT없음)",
-   "end": "",
+   "end": "2026-11-29",
    "region": "울산 동구",
    "hireType": "정규직",
    "categories": [
@@ -1155,8 +1128,7 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55434300",
    "checked": "2026-11-29",
-   "id": "manual-354",
-   "endLabel": "채용시"
+   "id": "manual-354"
   },
   {
    "agency": "(주)정우아이앤씨",
@@ -1191,7 +1163,7 @@
    "agency": "케이엔디이(주)",
    "field": "비파괴검사원·조사분석 (경력무관 / 학력무관)",
    "title": "케이엔디이(주) 비파괴검사원 채용 공고",
-   "end": "",
+   "end": "2026-11-29",
    "region": "경남 함안군",
    "hireType": "정규직",
    "categories": [
@@ -1199,8 +1171,7 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55159930",
    "checked": "2026-11-29",
-   "id": "manual-359",
-   "endLabel": "채용시"
+   "id": "manual-359"
   },
   {
    "agency": "(주)금가",
@@ -1291,7 +1262,7 @@
    "agency": "조은엔지니어링",
    "field": "비파괴검사원·비파괴검사 (경력무관 / 학력무관)",
    "title": "[부산,김해,진해]비파괴검사원 모집",
-   "end": "2026-12-01",
+   "end": "",
    "region": "부산 강서구",
    "hireType": "정규직",
    "categories": [
@@ -1299,7 +1270,8 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55191074",
    "checked": "2026-11-29",
-   "id": "manual-374"
+   "id": "manual-374",
+   "endLabel": "내일마감"
   },
   {
    "agency": "(주)제이엔디이",
@@ -1472,7 +1444,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55474503",
    "checked": "2026-11-29",
    "id": "manual-404",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "현대기술검사(주)",
@@ -1487,7 +1459,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55509514",
    "checked": "2026-11-29",
    "id": "manual-410",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "현대기술검사(주)",
@@ -1502,7 +1474,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55509513",
    "checked": "2026-11-29",
    "id": "manual-411",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "진성정밀금속（주）",
@@ -1695,7 +1667,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55534622",
    "checked": "2026-11-29",
    "id": "manual-434",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "(주)인스테크",
@@ -1853,7 +1825,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55550903",
    "checked": "2026-11-29",
    "id": "manual-447",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "주식회사 프로메카",
@@ -1868,7 +1840,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55550902",
    "checked": "2026-11-29",
    "id": "manual-448",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "주식회사 프로메카",
@@ -1883,7 +1855,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55550901",
    "checked": "2026-11-29",
    "id": "manual-449",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "주식회사 프로메카",
@@ -1898,7 +1870,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55550900",
    "checked": "2026-11-29",
    "id": "manual-450",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "(주)엠케이피이앤씨",
@@ -2213,7 +2185,7 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55569825",
    "checked": "2026-11-29",
    "id": "manual-476",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "호진산업기연(주)",
@@ -2462,7 +2434,7 @@
    "agency": "한화에어로스페이스(주)",
    "field": "비파괴검사원·부품설계·항공기 (경력5년↑ / 대졸↑)",
    "title": "항공사업부 2026년 하반기 경력사원 채용 (NDT)",
-   "end": "",
+   "end": "2026-11-29",
    "region": "경남 창원시",
    "hireType": "정규직",
    "categories": [
@@ -2470,8 +2442,7 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55591971",
    "checked": "2026-11-29",
-   "id": "manual-495",
-   "endLabel": "채용시"
+   "id": "manual-495"
   },
   {
    "agency": "(주)어드밴건설",
