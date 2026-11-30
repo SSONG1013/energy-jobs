@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-11-30T08:07+09:00",
- "count": 11,
+ "updatedAt": "2026-11-30T13:42+09:00",
+ "count": 12,
  "categoryCounts": {
-  "방사선 안전": 5,
+  "방사선 안전": 6,
   "원자력": 10,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 11
+  "공공기관": 12
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 9,
-   "scanned": 578
+   "count": 10,
+   "scanned": 592
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 2,
-   "scanned": 5034
+   "scanned": 5088
   }
  },
  "jobs": [
@@ -180,6 +180,23 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307366"
+  },
+  {
+   "id": "alio-307568",
+   "sector": "공공기관",
+   "agency": "동남권원자력의학원",
+   "field": "연구",
+   "title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀) 공개 채용",
+   "start": "2026-07-28",
+   "end": "2026-12-09",
+   "endLabel": "",
+   "region": "부산",
+   "hireType": "비정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307568"
   },
   {
    "id": "alio-307234",
