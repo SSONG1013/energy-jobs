@@ -1711,7 +1711,7 @@
    "agency": "(주)엘에스씨푸드",
    "field": "조리사·주방장·음식료 (경력5년↑ / 학력무관)",
    "title": "[엘에스씨푸드] 한전원자력연료 조리실장 모집 (12월 오픈)",
-   "end": "",
+   "end": "2026-12-31",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1719,14 +1719,13 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568315",
    "checked": "2026-12-01",
-   "id": "manual-465",
-   "endLabel": "진행예정"
+   "id": "manual-465"
   },
   {
    "agency": "(주)엘에스씨푸드",
    "field": "영양사·식단관리·급식소 (경력1년↑ / 초대졸↑)",
    "title": "[엘에스씨푸드] 한전원자력연료 정규직 점장 모집 (12월 오픈)",
-   "end": "",
+   "end": "2026-12-31",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1734,8 +1733,7 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568428",
    "checked": "2026-12-01",
-   "id": "manual-466",
-   "endLabel": "진행예정"
+   "id": "manual-466"
   },
   {
    "agency": "고려검사(주)",
@@ -3278,6 +3276,63 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714535",
    "checked": "2026-12-01",
    "id": "manual-592"
+  },
+  {
+   "agency": "SNT에너지(주)",
+   "field": "원자력·영업전략·구조해석/설계 (경력 5~15년 / 초대졸↑)",
+   "title": "SNT에너지(주) 원자력 SMR(Small Modular Reactor) 경력직 채용",
+   "end": "2027-01-30",
+   "region": "서울 강남구",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721550",
+   "checked": "2026-12-01",
+   "id": "manual-593"
+  },
+  {
+   "agency": "(주)선광티앤에스",
+   "field": "시료분석·방사선안전관리·원자력 (경력무관 / 초대졸↑)",
+   "title": "(주)선광티앤에스 원자력/방사선 직군 채용(신입/경력) - 서울",
+   "end": "2026-12-31",
+   "region": "서울 관악구",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전",
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722478",
+   "checked": "2026-12-01",
+   "id": "manual-594"
+  },
+  {
+   "agency": "서용건설(주)",
+   "field": "사무보조·건설회사 (경력무관 / 학력무관)",
+   "title": "현대건설(주) 신한울3,4호기 원자력 현장 사무보조 구인",
+   "end": "2027-01-30",
+   "region": "경북 울진군",
+   "hireType": "계약직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721817",
+   "checked": "2026-12-01",
+   "id": "manual-595"
+  },
+  {
+   "agency": "고려공업검사(주)",
+   "field": "비파괴검사원·금속·품질분석 (경력무관 / 학력무관)",
+   "title": "고려공업검사(주) 비파괴검사원 모집 [울산, 대전, 여수 등]",
+   "end": "2026-12-11",
+   "region": "울산 남구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55534622",
+   "checked": "2026-12-01",
+   "id": "manual-596"
   }
  ]
 }
