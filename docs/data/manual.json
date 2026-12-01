@@ -432,20 +432,6 @@
    "size": "대기업"
   },
   {
-   "agency": "(주)코어로보틱스",
-   "field": "원자력·품질관리·전기제어 (경력무관 / 대졸↑)",
-   "title": "[원자력 /특수목적 로봇] 품질보증(QA) 분야별 모집",
-   "end": "2026-12-05",
-   "region": "부산 기장군",
-   "hireType": "정규직·전문연구요원",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55210091",
-   "checked": "2026-12-01",
-   "id": "manual-034"
-  },
-  {
    "agency": "두산에너빌리티(주)",
    "field": "원자력·공정설계·생산기술 (경력 5~10년 / 대졸↑)",
    "title": "생산기술/관리 및 시운전 직무 경력직 채용(원자력 생산기술)",
@@ -569,22 +555,6 @@
    "endLabel": "채용시"
   },
   {
-   "agency": "두산에너빌리티(주)",
-   "field": "사업관리·기계 (경력무관 / 초대졸↑)",
-   "title": "[두산에너빌리티] 원자력 용접 기술개발 분야 모집(계약직)",
-   "end": "",
-   "region": "경남 창원시",
-   "hireType": "계약직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55364849",
-   "checked": "2026-12-01",
-   "id": "manual-060",
-   "endLabel": "채용시",
-   "size": "대기업"
-  },
-  {
    "agency": "(주)제이알엠에스",
    "field": "사무직·사무보조·소방설계 (경력무관 / 초대졸↑)",
    "title": "[정규직]JRMS 원자력(신한울) [소방] 기술 및 설계 신입 채용",
@@ -643,7 +613,7 @@
   },
   {
    "agency": "한일 원자력 (주)",
-   "field": "원자력·방사선사·에너지관리 (경력3년↑ / 초대졸↑)",
+   "field": "원자력·에너지관리·방사선사 (경력3년↑ / 초대졸↑)",
    "title": "방사선안전관리 업무대행 전담인력",
    "end": "2026-12-05",
    "region": "경기 안양시 만안구",
@@ -703,7 +673,7 @@
   },
   {
    "agency": "한국에스지에스(주)",
-   "field": "원자력·전기제어·전기기사 (경력무관 / 초대졸↑)",
+   "field": "원자력·전기기사·전기제어 (경력무관 / 초대졸↑)",
    "title": "전기/전자 부품 시험 보조원",
    "end": "2026-12-13",
    "region": "경기 화성시 동탄구",
@@ -746,7 +716,7 @@
   },
   {
    "agency": "한국에스지에스(주)",
-   "field": "원자력·전기제어·전기기사 (신입 / 대졸↑)",
+   "field": "원자력·전기기사·전기제어 (신입 / 대졸↑)",
    "title": "EQ시험원 [신입]",
    "end": "2026-12-06",
    "region": "경기 화성시 동탄구",
@@ -1741,7 +1711,7 @@
    "agency": "(주)엘에스씨푸드",
    "field": "조리사·주방장·음식료 (경력5년↑ / 학력무관)",
    "title": "[엘에스씨푸드] 한전원자력연료 조리실장 모집 (12월 오픈)",
-   "end": "2026-12-13",
+   "end": "",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1749,13 +1719,14 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568315",
    "checked": "2026-12-01",
-   "id": "manual-465"
+   "id": "manual-465",
+   "endLabel": "진행예정"
   },
   {
    "agency": "(주)엘에스씨푸드",
    "field": "영양사·식단관리·급식소 (경력1년↑ / 초대졸↑)",
    "title": "[엘에스씨푸드] 한전원자력연료 정규직 점장 모집 (12월 오픈)",
-   "end": "2026-12-13",
+   "end": "",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1763,7 +1734,8 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568428",
    "checked": "2026-12-01",
-   "id": "manual-466"
+   "id": "manual-466",
+   "endLabel": "진행예정"
   },
   {
    "agency": "고려검사(주)",
@@ -1824,7 +1796,7 @@
   },
   {
    "agency": "(주)빅텍스",
-   "field": "기계설계·로봇설계·자동화설계 (경력5년↑ / 초대졸↑)",
+   "field": "로봇설계·기계설계·자동화설계 (경력5년↑ / 초대졸↑)",
    "title": "(주)빅텍스 원자력/원전해체 설계 모집",
    "end": "",
    "region": "인천 검단구",
@@ -1839,7 +1811,7 @@
   },
   {
    "agency": "한일 원자력 (주)",
-   "field": "기술엔지니어·에너지관리·상주근무 (신입·경력 / 대졸↑)",
+   "field": "에너지관리·기술엔지니어·상주근무 (신입·경력 / 대졸↑)",
    "title": "한울(울진)원자력발전소 방사선관리 경력(신입)직원 채용",
    "end": "2026-12-16",
    "region": "경북 울진군",
@@ -1910,7 +1882,7 @@
   },
   {
    "agency": "하나 원자력 기술(주)",
-   "field": "원자력·신재생에너지·방사선사 (경력무관 / 초대졸↑)",
+   "field": "원자력·신재생에너지·에너지관리 (경력무관 / 초대졸↑)",
    "title": "원자력발전소 방사선안전관리원 모집",
    "end": "2026-12-16",
    "region": "부산 기장군",
@@ -1982,7 +1954,7 @@
   },
   {
    "agency": "선도전기(주)",
-   "field": "기계설계·제품설계·구조해석/설계 (신입·경력 / 대졸↑)",
+   "field": "제품설계·구조해석/설계·기계설계 (신입·경력 / 대졸↑)",
    "title": "선도전기(주) 전기설계(PLANT, 원자력) 경력 및 신입사원 채용",
    "end": "2026-12-17",
    "region": "경기 안산시 단원구",
@@ -2081,7 +2053,7 @@
   },
   {
    "agency": "(주)케이더블유뉴클리어콤포넌트",
-   "field": "기계설계·기술엔지니어·설계엔지니어 (경력 / 대졸↑)",
+   "field": "기술엔지니어·설계엔지니어·공정설계 (경력 / 대졸↑)",
    "title": "외국계 합작회사 ㈜KWN 설계 및 기술 경력 채용",
    "end": "2026-12-11",
    "region": "대전 유성구",
@@ -2238,20 +2210,6 @@
    "endLabel": "채용시"
   },
   {
-   "agency": "호진산업기연(주)",
-   "field": "영업지원·자재관리·재고관리 (경력무관 / 초대졸↑)",
-   "title": "일반 관리 및 납품, RI면허자 우대 채용",
-   "end": "2027-01-18",
-   "region": "경기 안성시",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55621060",
-   "checked": "2026-12-01",
-   "id": "manual-507"
-  },
-  {
    "agency": "(주)비츠로일렉트릭",
    "field": "원자력·해외시장개척·해외영업 (경력3년↑ / 대졸↑)",
    "title": "(주)비츠로일렉트릭 해외원자력영업팀 경력직 모집",
@@ -2334,20 +2292,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631092",
    "checked": "2026-12-01",
    "id": "manual-515"
-  },
-  {
-   "agency": "부산가톨릭대학교",
-   "field": "교직원·대학교 (경력무관 / 대졸↑)",
-   "title": "부산가톨릭대학교 방사선안전관리자 계약직 직원 채용",
-   "end": "2026-12-21",
-   "region": "부산 금정구",
-   "hireType": "기간제·계약직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55630198",
-   "checked": "2026-12-01",
-   "id": "manual-516"
   },
   {
    "agency": "코스텍기술주식회사",
@@ -3248,18 +3192,92 @@
    "id": "manual-585"
   },
   {
-   "agency": "(주)지앤지래드콘",
-   "field": "방사선안전관리·전기설비·건축설비 (경력무관 / 초대졸↑)",
-   "title": "방사선관련 공사 및 시설설치 유지보수 업무 담당 신입 및 경력",
-   "end": "2026-12-23",
-   "region": "경남 김해시",
+   "agency": "세안에너텍(주)",
+   "field": "원자력·안전관리 (경력10년↑ / 초대졸↑)",
+   "title": "원자력·방사선 관련 분야 책임자 (급) 초빙",
+   "end": "2026-12-31",
+   "region": "서울 금천구",
    "hireType": "정규직",
    "categories": [
-    "방사선 안전"
+    "방사선 안전",
+    "원자력"
    ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55642529",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715833",
    "checked": "2026-12-01",
-   "id": "manual-586"
+   "id": "manual-587"
+  },
+  {
+   "agency": "엔이티(주)",
+   "field": "원자력·에너지 (경력1년↑ / 대졸↑)",
+   "title": "원자력/방사선 기술분야(경력) 모집",
+   "end": "2027-01-30",
+   "region": "대전 유성구",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전",
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717402",
+   "checked": "2026-12-01",
+   "id": "manual-588"
+  },
+  {
+   "agency": "두산에너빌리티(주)",
+   "field": "사업관리·기계 (경력무관 / 초대졸↑)",
+   "title": "[두산에너빌리티] 원자력 용접 기술개발 분야 모집(계약직)",
+   "end": "",
+   "region": "경남 창원시",
+   "hireType": "계약직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718437",
+   "checked": "2026-12-01",
+   "id": "manual-589",
+   "endLabel": "채용시",
+   "size": "대기업"
+  },
+  {
+   "agency": "(주)우진엔텍",
+   "field": "원자력·연구원·기술연구 (경력10년↑ / 초대졸↑)",
+   "title": "본사 기술연구소 경력사원 모집",
+   "end": "2026-12-31",
+   "region": "경기 화성시",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716663",
+   "checked": "2026-12-01",
+   "id": "manual-590"
+  },
+  {
+   "agency": "(주)지티코",
+   "field": "비파괴검사원·비파괴검사 (경력무관 / 학력무관)",
+   "title": "비파괴검사원 신입/경력 사원 모집",
+   "end": "2026-12-31",
+   "region": "경기 안양시 동안구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714343",
+   "checked": "2026-12-01",
+   "id": "manual-591"
+  },
+  {
+   "agency": "케이엔디이(주)",
+   "field": "비파괴검사원·금속재료 (경력무관 / 고졸↑)",
+   "title": "케이엔디이(주) 비파괴 검사자 채용 공고(함안) 법수 모집합니다",
+   "end": "2027-01-30",
+   "region": "경남 함안군",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714535",
+   "checked": "2026-12-01",
+   "id": "manual-592"
   }
  ]
 }
