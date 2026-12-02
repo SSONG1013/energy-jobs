@@ -1,46 +1,29 @@
 {
- "updatedAt": "2026-12-01T19:56+09:00",
- "count": 13,
+ "updatedAt": "2026-12-02T08:59+09:00",
+ "count": 12,
  "categoryCounts": {
   "방사선 안전": 7,
-  "원자력": 11,
+  "원자력": 10,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 13
+  "공공기관": 12
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 11,
-   "scanned": 640
+   "count": 10,
+   "scanned": 611
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 2,
-   "scanned": 5120
+   "scanned": 5013
   }
  },
  "jobs": [
-  {
-   "id": "alio-307396",
-   "sector": "공공기관",
-   "agency": "한전KPS(주)",
-   "field": "경영.회계.사무",
-   "title": "한전KPS 원자력정비기술센터 단기노무원(사무보조)모집(영광근무)",
-   "start": "2026-11-25",
-   "end": "2026-12-01",
-   "endLabel": "",
-   "region": "전남광주",
-   "hireType": "비정규직",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307396"
-  },
   {
    "id": "nara-400525",
    "sector": "공공기관",
