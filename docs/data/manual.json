@@ -1643,7 +1643,7 @@
    "agency": "(주)엘에스씨푸드",
    "field": "조리사·주방장·음식료 (경력5년↑ / 학력무관)",
    "title": "[엘에스씨푸드] 한전원자력연료 조리실장 모집 (12월 오픈)",
-   "end": "",
+   "end": "2026-12-31",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1651,14 +1651,13 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568315",
    "checked": "2026-12-02",
-   "id": "manual-465",
-   "endLabel": "진행예정"
+   "id": "manual-465"
   },
   {
    "agency": "(주)엘에스씨푸드",
    "field": "영양사·식단관리·급식소 (경력1년↑ / 초대졸↑)",
    "title": "[엘에스씨푸드] 한전원자력연료 정규직 점장 모집 (12월 오픈)",
-   "end": "",
+   "end": "2026-12-31",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1666,8 +1665,7 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568428",
    "checked": "2026-12-02",
-   "id": "manual-466",
-   "endLabel": "진행예정"
+   "id": "manual-466"
   },
   {
    "agency": "고려검사(주)",
@@ -2840,20 +2838,6 @@
    "id": "manual-564"
   },
   {
-   "agency": "(주)나노엑스",
-   "field": "방사선사·기계·기계설비 (경력무관 / 학력무관)",
-   "title": "자동화장비 방사선관련 경력직 직원 채용 공고",
-   "end": "2026-12-26",
-   "region": "경기 수원시 권선구",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681826",
-   "checked": "2026-12-02",
-   "id": "manual-565"
-  },
-  {
    "agency": "(주)안국엔지니어링",
    "field": "원자력·품질검사원·품질관리 (경력3년↑ / 초대졸↑)",
    "title": "원자력 품질보증 담당자 채용",
@@ -3327,6 +3311,48 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732295",
    "checked": "2026-12-02",
    "id": "manual-601"
+  },
+  {
+   "agency": "한국전력국제 원자력 대학원대학교",
+   "field": "대학원·운전·대학교 (경력무관 / 학력무관)",
+   "title": "한국전력국제원자력대학원대학교 공무직(운전원) 채용",
+   "end": "2026-12-23",
+   "region": "울산 울주군",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730637",
+   "checked": "2026-12-02",
+   "id": "manual-602"
+  },
+  {
+   "agency": "(주)맨파워써치앤컨설팅",
+   "field": "원자력·기술지원·장비/공구 (경력7년↑ / 대졸↑)",
+   "title": "[외국계] 원자력 발전소 DCS/SIS Project Lead Engineer (경력)",
+   "end": "2026-12-17",
+   "region": "경기 용인시 기흥구",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734312",
+   "checked": "2026-12-02",
+   "id": "manual-603"
+  },
+  {
+   "agency": "금강안전검사",
+   "field": "비파괴검사원·비파괴검사 (경력3년↑ / 학력무관)",
+   "title": "타워크레인 검사원 모집(비파괴검사 기능사 취득 후 3년 이상)",
+   "end": "2027-01-01",
+   "region": "대전 서구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735084",
+   "checked": "2026-12-02",
+   "id": "manual-604"
   }
  ]
 }
