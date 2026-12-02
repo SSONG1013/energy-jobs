@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-02T14:32+09:00",
- "count": 13,
+ "updatedAt": "2026-12-02T19:50+09:00",
+ "count": 15,
  "categoryCounts": {
-  "방사선 안전": 7,
-  "원자력": 11,
+  "방사선 안전": 8,
+  "원자력": 13,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 13
+  "공공기관": 15
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 11,
-   "scanned": 623
+   "count": 13,
+   "scanned": 652
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 2,
-   "scanned": 5065
+   "scanned": 5093
   }
  },
  "jobs": [
@@ -232,6 +232,41 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307616"
+  },
+  {
+   "id": "alio-307711",
+   "sector": "공공기관",
+   "agency": "한국원자력안전재단",
+   "field": "사업관리,경영.회계.사무,환경.에너지.안전,연구",
+   "title": "2026년 하반기 한국원자력안전재단 직원 채용",
+   "start": "2026-12-02",
+   "end": "2026-12-17",
+   "endLabel": "",
+   "region": "경기",
+   "hireType": "비정규직",
+   "categories": [
+    "방사선 안전",
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307711"
+  },
+  {
+   "id": "alio-307733",
+   "sector": "공공기관",
+   "agency": "한전원자력연료주식회사",
+   "field": "사업관리,경영.회계.사무,기계,화학,전기.전자,정보통신,환경.에너지.안전,연구",
+   "title": "2026년도 하반기 한전원자력연료(주) 신입직원 채용 공고(사무직, 기술직, 연구직_경력, 연구직_신입, 생산기술직, 장애, 취업지원대상)",
+   "start": "2026-12-02",
+   "end": "2026-12-17",
+   "endLabel": "",
+   "region": "대전,충남",
+   "hireType": "정규직,청년인턴(채용형)",
+   "categories": [
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307733"
   },
   {
    "id": "alio-307697",
