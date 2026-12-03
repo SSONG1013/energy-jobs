@@ -1,47 +1,29 @@
 {
- "updatedAt": "2026-12-02T19:50+09:00",
- "count": 15,
+ "updatedAt": "2026-12-03T09:17+09:00",
+ "count": 14,
  "categoryCounts": {
-  "방사선 안전": 8,
-  "원자력": 13,
+  "방사선 안전": 7,
+  "원자력": 12,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 15
+  "공공기관": 14
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
    "count": 13,
-   "scanned": 652
+   "scanned": 628
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
-   "count": 2,
-   "scanned": 5093
+   "count": 1,
+   "scanned": 5119
   }
  },
  "jobs": [
-  {
-   "id": "nara-400525",
-   "sector": "공공기관",
-   "agency": "원자력안전위원회",
-   "field": "서기관 또는 과학기술서기관",
-   "title": "원자력안전위원회 생활방사선안전과장(공모직위) 공개모집 연장공고",
-   "start": "2026-11-25",
-   "end": "2026-12-02",
-   "endLabel": "",
-   "region": "",
-   "hireType": "공모직위 · 국가공무원",
-   "categories": [
-    "방사선 안전",
-    "원자력"
-   ],
-   "source": "나라일터",
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400525"
-  },
   {
    "id": "alio-307317",
    "sector": "공공기관",
