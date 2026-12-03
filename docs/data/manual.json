@@ -1151,21 +1151,6 @@
    "endLabel": "채용시"
   },
   {
-   "agency": "에이원기술검사(주)",
-   "field": "비파괴검사원·비파괴검사 (경력무관 / 고졸↑)",
-   "title": "에이원기술검사 순천출장소 비파괴검사원-정규직(신입,경력)",
-   "end": "",
-   "region": "전남광주 순천시",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471095",
-   "checked": "2026-12-03",
-   "id": "manual-403",
-   "endLabel": "채용시"
-  },
-  {
    "agency": "진성정밀금속（주）",
    "field": "품질보증·금속 (경력무관 / 학력무관)",
    "title": "품질경영부 현장검사원(비파괴,현장검사)",
@@ -1400,20 +1385,6 @@
    "endLabel": "채용시"
   },
   {
-   "agency": "(주)한국기술검사원",
-   "field": "비파괴검사원·비파괴검사 (경력3년↑ / 고졸↑)",
-   "title": "비파괴검사원(신입/경력) 26년 정규직 채용-서김해사업소",
-   "end": "2026-12-11",
-   "region": "경남 김해시",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55547293",
-   "checked": "2026-12-03",
-   "id": "manual-442"
-  },
-  {
    "agency": "(주)디알젬",
    "field": "방사선안전관리·인/허가·RA (신입·경력 / 대졸↑)",
    "title": "(주)디알젬 방사선안전관리(RI면허)·인허가 신입·경력 모집",
@@ -1587,7 +1558,7 @@
    "agency": "(주)엘에스씨푸드",
    "field": "조리사·주방장·음식료 (경력5년↑ / 학력무관)",
    "title": "[엘에스씨푸드] 한전원자력연료 조리실장 모집 (12월 오픈)",
-   "end": "",
+   "end": "2026-12-31",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1595,14 +1566,13 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568315",
    "checked": "2026-12-03",
-   "id": "manual-465",
-   "endLabel": "진행예정"
+   "id": "manual-465"
   },
   {
    "agency": "(주)엘에스씨푸드",
    "field": "영양사·식단관리·급식소 (경력1년↑ / 초대졸↑)",
    "title": "[엘에스씨푸드] 한전원자력연료 정규직 점장 모집 (12월 오픈)",
-   "end": "",
+   "end": "2026-12-31",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1610,8 +1580,7 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568428",
    "checked": "2026-12-03",
-   "id": "manual-466",
-   "endLabel": "진행예정"
+   "id": "manual-466"
   },
   {
    "agency": "고려검사(주)",
@@ -1741,20 +1710,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55582492",
    "checked": "2026-12-03",
    "id": "manual-477"
-  },
-  {
-   "agency": "에이원기술검사(주)",
-   "field": "비파괴검사원·비파괴검사 (신입·경력 / 고졸↑)",
-   "title": "에이원기술검사 비파괴검사원 채용-정규직(신입,경력)",
-   "end": "2027-01-15",
-   "region": "경기 평택시",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55580981",
-   "checked": "2026-12-03",
-   "id": "manual-478"
   },
   {
    "agency": "하나 원자력 기술(주)",
@@ -3314,20 +3269,6 @@
    "id": "manual-606"
   },
   {
-   "agency": "(주)나노엑스",
-   "field": "방사선사·기계·기계설비 (경력무관 / 학력무관)",
-   "title": "자동화장비 방사선관련 경력직 직원 채용 공고",
-   "end": "2026-12-26",
-   "region": "경기 수원시 권선구",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681826",
-   "checked": "2026-12-03",
-   "id": "manual-607"
-  },
-  {
    "agency": "(주)삼영검사엔지니어링",
    "field": "비파괴검사원·비파괴검사 (경력무관 / 학력무관)",
    "title": "(주)삼영검사엔지니어링 누설검사(LT)원 모집(삼성중공업 근무)",
@@ -3425,6 +3366,76 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55427954",
    "checked": "2026-12-03",
    "id": "manual-614"
+  },
+  {
+   "agency": "지텍코리아인크",
+   "field": "기계수리·계측기교정·비파괴 (신입 / 대졸↑)",
+   "title": "ZETEC, Inc. 신입사원 채용",
+   "end": "2027-01-02",
+   "region": "대전 유성구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744893",
+   "checked": "2026-12-03",
+   "id": "manual-615"
+  },
+  {
+   "agency": "지텍코리아인크",
+   "field": "기술영업·비파괴·비파괴검사 (경력3년↑ / 대졸↑)",
+   "title": "ZETEC, Inc. 경력사원 채용",
+   "end": "2027-01-02",
+   "region": "대전 유성구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744812",
+   "checked": "2026-12-03",
+   "id": "manual-616"
+  },
+  {
+   "agency": "한국 원자력 안전재단",
+   "field": "사무보조·사무행정·사업기획 (경력무관 / 초대졸↑)",
+   "title": "2026년 하반기 직원 채용 공고 (행정지원)",
+   "end": "2026-12-17",
+   "region": "경기 성남시 분당구",
+   "hireType": "계약직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743420",
+   "checked": "2026-12-03",
+   "id": "manual-617"
+  },
+  {
+   "agency": "한국 원자력 안전재단",
+   "field": "비서·사무직·송무비서 (경력무관 / 학력무관)",
+   "title": "2026년 하반기 직원 채용 공고 (기관장 보좌 및 홍보)",
+   "end": "2026-12-17",
+   "region": "경기 성남시 분당구",
+   "hireType": "계약직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743419",
+   "checked": "2026-12-03",
+   "id": "manual-618"
+  },
+  {
+   "agency": "송월테크놀로지(주) 김해",
+   "field": "품질관리·항공 (경력무관 / 초대졸↑)",
+   "title": "송월테크놀로지(주) 김해 품질팀 비파괴검사원 채용(주야 2교대)",
+   "end": "2027-01-02",
+   "region": "경남 김해시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747690",
+   "checked": "2026-12-03",
+   "id": "manual-619"
   }
  ]
 }
