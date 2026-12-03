@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-03T14:41+09:00",
- "count": 14,
+ "updatedAt": "2026-12-03T19:58+09:00",
+ "count": 15,
  "categoryCounts": {
-  "방사선 안전": 7,
-  "원자력": 12,
+  "방사선 안전": 8,
+  "원자력": 13,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 14
+  "공공기관": 15
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 13,
-   "scanned": 641
+   "count": 14,
+   "scanned": 681
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 1,
-   "scanned": 5166
+   "scanned": 5189
   }
  },
  "jobs": [
@@ -214,6 +214,24 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307616"
+  },
+  {
+   "id": "alio-307771",
+   "sector": "공공기관",
+   "agency": "한국원자력안전기술원",
+   "field": "경영.회계.사무,환경.에너지.안전",
+   "title": "한국원자력안전기술원 2027년 1차 청년인턴(장애) 공개채용 공고",
+   "start": "2026-11-30",
+   "end": "2026-12-15",
+   "endLabel": "",
+   "region": "대전",
+   "hireType": "청년인턴(체험형)",
+   "categories": [
+    "방사선 안전",
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307771"
   },
   {
    "id": "alio-307711",
