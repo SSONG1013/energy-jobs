@@ -1138,7 +1138,7 @@
   },
   {
    "agency": "(주)이투에스",
-   "field": "전기제어·임베디드·펌웨어 (신입·경력 / 대졸↑)",
+   "field": "임베디드·펌웨어·AI(인공지능) (신입·경력 / 대졸↑)",
    "title": "원자력I&C 엔지니어링, H/W개발, S/W개발 신입/경력 인재 채용",
    "end": "",
    "region": "경기 화성시",
@@ -2022,20 +2022,6 @@
    "endLabel": "채용시"
   },
   {
-   "agency": "에이치알브로스",
-   "field": "비파괴검사원·헤드헌팅 (경력10년↑ / 석사↑)",
-   "title": "코스닥상장사 비파괴검사/이미지솔루션 모집 - 근무지 경기수원",
-   "end": "2026-12-07",
-   "region": "경기 수원시 권선구",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55639175",
-   "checked": "2026-12-04",
-   "id": "manual-520"
-  },
-  {
    "agency": "비즈(주)",
    "field": "원자력·연구원·기술연구 (경력무관 / 대졸↑)",
    "title": "[비즈(주)] 원자력 전공 엔지니어 채용",
@@ -2293,7 +2279,7 @@
   },
   {
    "agency": "(주)에네스지",
-   "field": "품질관리·품질검사원·품질보증 (경력 2~10년 / 학력무관)",
+   "field": "품질관리·품질보증·품질검사원 (경력 2~10년 / 학력무관)",
    "title": "원전 비파괴검사 분야 현장 품질검사 경력직 채용",
    "end": "2026-12-21",
    "region": "대전 유성구",
@@ -2621,7 +2607,7 @@
   },
   {
    "agency": "(주)안국엔지니어링",
-   "field": "원자력·품질관리·품질검사원 (경력3년↑ / 초대졸↑)",
+   "field": "원자력·품질관리·품질보증 (경력3년↑ / 초대졸↑)",
    "title": "원자력 품질보증 담당자 채용",
    "end": "",
    "region": "경기 시흥시",
@@ -3009,7 +2995,7 @@
   },
   {
    "agency": "대경기술(주)",
-   "field": "전기제어·기계설계·계장설계 (경력무관 / 대졸↑)",
+   "field": "기계설계·계장설계·전기설계 (경력무관 / 대졸↑)",
    "title": "원자력시설 시운전 시험요원 채용",
    "end": "2027-01-01",
    "region": "부산 기장군",
@@ -3375,6 +3361,202 @@
    "checked": "2026-12-04",
    "id": "manual-624",
    "endLabel": "채용시"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "원자력·연구원·기술연구 (경력3년↑ / 대졸↑)",
+   "title": "2026년도 하반기 직원 채용(연구직_원자력)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753152",
+   "checked": "2026-12-04",
+   "id": "manual-625"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "원자력·폐기물처리기사·방사선안전관리 (신입 / 학력무관)",
+   "title": "2026년도 하반기 직원 채용(기술직_원자력)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754835",
+   "checked": "2026-12-04",
+   "id": "manual-626"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "감사·사무직·문서작성 (신입 / 학력무관)",
+   "title": "2026년도 하반기 직원 채용(사무직_일반(가))",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753383",
+   "checked": "2026-12-04",
+   "id": "manual-627"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "기술지원·보안컨설팅·정보보안 (신입 / 학력무관)",
+   "title": "2026년도 하반기 직원 채용(기술직_전산)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753759",
+   "checked": "2026-12-04",
+   "id": "manual-628"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "원자력·연구원·R&D (신입 / 대졸↑)",
+   "title": "2026년도 하반기 직원 채용(연구직_원자로물리)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755050",
+   "checked": "2026-12-04",
+   "id": "manual-629"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "원자력·연구원·R&D (신입 / 대졸↑)",
+   "title": "2026년도 하반기 직원 채용(연구직_열수력)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755225",
+   "checked": "2026-12-04",
+   "id": "manual-630"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "연구원·R&D·에너지관리 (신입 / 학력무관)",
+   "title": "2026년도 하반기 직원 채용(기술직_화공)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754353",
+   "checked": "2026-12-04",
+   "id": "manual-631"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "연구원·R&D·알고리즘 (신입 / 대졸↑)",
+   "title": "2026년도 하반기 직원 채용(연구직_전산)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755009",
+   "checked": "2026-12-04",
+   "id": "manual-632"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "연구원·R&D·C언어 (신입 / 석사↑)",
+   "title": "2026년도 하반기 직원 채용(연구직_기계설계)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755091",
+   "checked": "2026-12-04",
+   "id": "manual-633"
+  },
+  {
+   "agency": "써치스퀘어",
+   "field": "기술엔지니어·장비제어·에너지 (경력 5~15년 / 대졸↑)",
+   "title": "비파괴검사(국내대표 에너지플랜트기업)",
+   "end": "2026-12-19",
+   "region": "경남 창원시 성산구",
+   "hireType": "계약직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752937",
+   "checked": "2026-12-04",
+   "id": "manual-634"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "기계조작원·용접원·구조해석/설계 (신입 / 학력무관)",
+   "title": "2026년도 하반기 직원 채용(기술직_기계(가))",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753976",
+   "checked": "2026-12-04",
+   "id": "manual-635"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "전기기사·전기설계·설비보수 (신입 / 학력무관)",
+   "title": "2026년도 하반기 직원 채용(기술직_전기)",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754130",
+   "checked": "2026-12-04",
+   "id": "manual-636"
+  },
+  {
+   "agency": "한전 원자력 연료(주)",
+   "field": "품질관리·QC·스마트팩토리 (신입 / 학력무관)",
+   "title": "2026년도 하반기 직원 채용(생산기술직_기계(가))",
+   "end": "2026-12-17",
+   "region": "대전 유성구",
+   "hireType": "인턴직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755305",
+   "checked": "2026-12-04",
+   "id": "manual-637"
+  },
+  {
+   "agency": "에이치알브로스",
+   "field": "비파괴검사원·헤드헌팅 (경력10년↑ / 석사↑)",
+   "title": "코스닥상장사 비파괴검사/이미지솔루션 모집 - 근무지 경기수원",
+   "end": "2026-12-19",
+   "region": "경기 수원시 권선구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752360",
+   "checked": "2026-12-04",
+   "id": "manual-638"
   }
  ]
 }
