@@ -1,65 +1,29 @@
 {
- "updatedAt": "2026-12-04T18:37+09:00",
- "count": 13,
+ "updatedAt": "2026-12-05T08:17+09:00",
+ "count": 11,
  "categoryCounts": {
-  "방사선 안전": 6,
-  "원자력": 12,
+  "방사선 안전": 4,
+  "원자력": 10,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 13
+  "공공기관": 11
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 13,
-   "scanned": 688
+   "count": 11,
+   "scanned": 579
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 0,
-   "scanned": 5321
+   "scanned": 5322
   }
  },
  "jobs": [
-  {
-   "id": "alio-307238",
-   "sector": "공공기관",
-   "agency": "한국원자력안전기술원",
-   "field": "경영.회계.사무,화학,전기.전자,정보통신,환경.에너지.안전,연구",
-   "title": "한국원자력안전기술원 2027년 상반기 정규직 직원 채용",
-   "start": "2026-11-19",
-   "end": "2026-12-04",
-   "endLabel": "",
-   "region": "대전",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전",
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307238"
-  },
-  {
-   "id": "alio-307240",
-   "sector": "공공기관",
-   "agency": "한국원자력안전기술원",
-   "field": "경영.회계.사무,정보통신",
-   "title": "한국원자력안전기술원 2027년 상반기 정규직 직원 채용(보훈제한경쟁)",
-   "start": "2026-11-19",
-   "end": "2026-12-04",
-   "endLabel": "",
-   "region": "대전",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전",
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307240"
-  },
   {
    "id": "alio-307322",
    "sector": "공공기관",
