@@ -1,64 +1,29 @@
 {
- "updatedAt": "2026-12-03T19:58+09:00",
- "count": 15,
+ "updatedAt": "2026-12-04T09:05+09:00",
+ "count": 13,
  "categoryCounts": {
-  "방사선 안전": 8,
-  "원자력": 13,
+  "방사선 안전": 6,
+  "원자력": 12,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 15
+  "공공기관": 13
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 14,
-   "scanned": 681
+   "count": 13,
+   "scanned": 658
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
-   "count": 1,
-   "scanned": 5189
+   "count": 0,
+   "scanned": 5203
   }
  },
  "jobs": [
-  {
-   "id": "alio-307317",
-   "sector": "공공기관",
-   "agency": "동남권원자력의학원",
-   "field": "연구",
-   "title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선종양연구팀) 공개 채용",
-   "start": "2026-11-24",
-   "end": "2026-12-03",
-   "endLabel": "",
-   "region": "부산",
-   "hireType": "비정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307317"
-  },
-  {
-   "id": "nara-400285",
-   "sector": "공공기관",
-   "agency": "한국원자력연구원",
-   "field": "기술원(전문계약직)",
-   "title": "2026년도 일반전문계약직 공개채용 공고(기술직, 기간제)",
-   "start": "2026-11-23",
-   "end": "2026-12-03",
-   "endLabel": "",
-   "region": "",
-   "hireType": "공공기관",
-   "categories": [
-    "방사선 안전",
-    "원자력"
-   ],
-   "source": "나라일터",
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400285"
-  },
   {
    "id": "alio-307238",
    "sector": "공공기관",
