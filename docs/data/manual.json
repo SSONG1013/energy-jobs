@@ -1320,7 +1320,7 @@
    "agency": "(주)엘에스씨푸드",
    "field": "조리사·주방장·음식료 (경력5년↑ / 학력무관)",
    "title": "[엘에스씨푸드] 한전원자력연료 조리실장 모집 (12월 오픈)",
-   "end": "2026-12-31",
+   "end": "",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1328,13 +1328,14 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568315",
    "checked": "2026-12-07",
-   "id": "manual-465"
+   "id": "manual-465",
+   "endLabel": "진행예정"
   },
   {
    "agency": "(주)엘에스씨푸드",
    "field": "영양사·식단관리·급식소 (경력1년↑ / 초대졸↑)",
    "title": "[엘에스씨푸드] 한전원자력연료 정규직 점장 모집 (12월 오픈)",
-   "end": "2026-12-31",
+   "end": "",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1342,7 +1343,8 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568428",
    "checked": "2026-12-07",
-   "id": "manual-466"
+   "id": "manual-466",
+   "endLabel": "진행예정"
   },
   {
    "agency": "고려검사(주)",
@@ -2562,7 +2564,7 @@
   },
   {
    "agency": "고려공업검사(주)",
-   "field": "비파괴검사원·금속·품질분석 (경력무관 / 학력무관)",
+   "field": "비파괴검사원·품질분석·금속 (경력무관 / 학력무관)",
    "title": "고려공업검사(주) 비파괴검사원 모집 [울산, 대전, 여수 등]",
    "end": "2026-12-12",
    "region": "울산 남구",
@@ -3181,6 +3183,20 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727569",
    "checked": "2026-12-07",
    "id": "manual-645"
+  },
+  {
+   "agency": "인터케어건강검진센터",
+   "field": "방사선사·검진센터 (경력무관 / 초대졸↑)",
+   "title": "인터케어 검진센터 RI 면허자 정규직 방사선사 구인",
+   "end": "2026-12-12",
+   "region": "서울 강남구",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769031",
+   "checked": "2026-12-07",
+   "id": "manual-646"
   }
  ]
 }
