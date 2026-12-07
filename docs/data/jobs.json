@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T08:07+09:00",
+ "updatedAt": "2026-12-07T13:41+09:00",
  "count": 11,
  "categoryCounts": {
   "방사선 안전": 4,
@@ -14,13 +14,13 @@
    "ok": true,
    "source": "잡알리오",
    "count": 11,
-   "scanned": 580
+   "scanned": 591
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 0,
-   "scanned": 5096
+   "scanned": 5169
   }
  },
  "jobs": [
