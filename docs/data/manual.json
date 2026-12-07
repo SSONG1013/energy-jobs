@@ -1320,7 +1320,7 @@
    "agency": "(주)엘에스씨푸드",
    "field": "조리사·주방장·음식료 (경력5년↑ / 학력무관)",
    "title": "[엘에스씨푸드] 한전원자력연료 조리실장 모집 (12월 오픈)",
-   "end": "",
+   "end": "2026-12-31",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1328,14 +1328,13 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568315",
    "checked": "2026-12-07",
-   "id": "manual-465",
-   "endLabel": "진행예정"
+   "id": "manual-465"
   },
   {
    "agency": "(주)엘에스씨푸드",
    "field": "영양사·식단관리·급식소 (경력1년↑ / 초대졸↑)",
    "title": "[엘에스씨푸드] 한전원자력연료 정규직 점장 모집 (12월 오픈)",
-   "end": "",
+   "end": "2026-12-31",
    "region": "대전 유성구",
    "hireType": "정규직",
    "categories": [
@@ -1343,8 +1342,7 @@
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568428",
    "checked": "2026-12-07",
-   "id": "manual-466",
-   "endLabel": "진행예정"
+   "id": "manual-466"
   },
   {
    "agency": "고려검사(주)",
@@ -2117,21 +2115,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670926",
    "checked": "2026-12-07",
    "id": "manual-556"
-  },
-  {
-   "agency": "(주)코나솔",
-   "field": "연구원·품질관리·금속 (경력무관 / 대졸↑)",
-   "title": "(주)코나솔 원자력 관련 제품 품질관리, 연구개발 채용",
-   "end": "",
-   "region": "전남광주 순천시",
-   "hireType": "정규직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55677990",
-   "checked": "2026-12-07",
-   "id": "manual-557",
-   "endLabel": "채용시"
   },
   {
    "agency": "(주)뉴클리어엔지니어링",
@@ -3197,6 +3180,134 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769031",
    "checked": "2026-12-07",
    "id": "manual-646"
+  },
+  {
+   "agency": "(주)코나솔",
+   "field": "원자력·생산관리·물류관리 (경력5년↑ / 대졸↑)",
+   "title": "(주)코나솔 원자력 관련 제품 생산관리 채용(순천)",
+   "end": "",
+   "region": "전남광주 순천시",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772631",
+   "checked": "2026-12-07",
+   "id": "manual-647",
+   "endLabel": "채용시"
+  },
+  {
+   "agency": "(주)새빛이엔이",
+   "field": "안전관리자·방사선안전관리·원자력 (신입·경력 / 대졸↑)",
+   "title": "한울(울진) 원자력발전소 방사선관리 경력 및 신입 채용",
+   "end": "2027-01-06",
+   "region": "경북 울진군",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전",
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774072",
+   "checked": "2026-12-07",
+   "id": "manual-648"
+  },
+  {
+   "agency": "호진산업기연(주)",
+   "field": "비파괴검사원·비파괴검사 (경력무관 / 초대졸↑)",
+   "title": "호진산업기연(주) 비파괴검사원 및 품질검사자 신입/경력 채용",
+   "end": "2027-01-06",
+   "region": "서울 구로구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773543",
+   "checked": "2026-12-07",
+   "id": "manual-649"
+  },
+  {
+   "agency": "(주)금가",
+   "field": "비파괴검사원·안전관리자·비파괴검사 (경력무관 / 학력무관)",
+   "title": "대구 출장소 비파괴검사원 채용",
+   "end": "2027-01-06",
+   "region": "대구 달서구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772321",
+   "checked": "2026-12-07",
+   "id": "manual-650"
+  },
+  {
+   "agency": "엔디티엔지니어링(주)",
+   "field": "기계조작원·제조가공·후가공 (경력무관 / 고졸↑)",
+   "title": "봉강 공장 생산직 채용 (모집설비: 교정기, 비파괴검사기 외)",
+   "end": "2027-02-05",
+   "region": "경남 창원시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772306",
+   "checked": "2026-12-07",
+   "id": "manual-651"
+  },
+  {
+   "agency": "하나검사기술",
+   "field": "비파괴검사원·비파괴검사 (경력무관 / 학력무관)",
+   "title": "하나검사기술 비파괴검사원 경력 모집",
+   "end": "2027-01-06",
+   "region": "울산 남구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771825",
+   "checked": "2026-12-07",
+   "id": "manual-652"
+  },
+  {
+   "agency": "현대검사기술(주)",
+   "field": "비파괴검사원·조선 (경력무관 / 초대졸↑)",
+   "title": "비파괴검사원 모집(RT없음)",
+   "end": "2027-01-06",
+   "region": "울산 동구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772731",
+   "checked": "2026-12-07",
+   "id": "manual-653"
+  },
+  {
+   "agency": "(주)에스티모빅",
+   "field": "비파괴검사원·비파괴검사 (경력무관 / 학력무관)",
+   "title": "지하유류탱크 비파괴검사 졍규직 사원 모집",
+   "end": "2027-01-06",
+   "region": "경기 양주시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773540",
+   "checked": "2026-12-07",
+   "id": "manual-654"
+  },
+  {
+   "agency": "(주)제이피아이",
+   "field": "안전관리자·조사분석 (경력무관 / 학력무관)",
+   "title": "(주)제이피아이 방사선 일반 면허 모집공고 합니다",
+   "end": "2027-01-06",
+   "region": "대구 달성군",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772394",
+   "checked": "2026-12-07",
+   "id": "manual-655"
   }
  ]
 }
