@@ -307,21 +307,26 @@ function numCards(ns,next,ic){
 }
 function quiz(qs,label,back,wrongMode){
   if(!qs.length){toast("풀 문제가 없어요");return back?back():home()}
-  let i=0,right=0;
-  const draw=()=>{const q=qs[i],ord=pick(q[4].map((o,k)=>k),9);
-    V.innerHTML=`<div class="bar"><i style="width:${i/qs.length*100}%"></i></div><article class="q"><div class="qmeta"><span class="pill">${esc(uname(q[1]))}</span><span>난이도 ${q[2]}</span><span>${i+1}/${qs.length}</span></div><h3>${esc(q[3])}</h3><div class="opts">${(q[4].length===2?[0,1]:ord).map((k,n)=>`<button data-k="${k}">${n+1}. ${esc(q[4][k])}</button>`).join("")}</div><div id="ex"></div></article>`;
+  let i=0,right=0;const R=[];// R[i] = {ord, k, got, again} : 푼 기록 (이전 문제로 돌아가면 그대로 다시 보여줌)
+  const draw=()=>{const q=qs[i];if(!R[i])R[i]={ord:q[4].length===2?[0,1]:pick(q[4].map((o,k)=>k),9)};const r=R[i];
+    V.innerHTML=`<div class="bar"><i style="width:${i/qs.length*100}%"></i></div><article class="q"><div class="qmeta"><span class="pill">${esc(uname(q[1]))}</span><span>난이도 ${q[2]}</span><span>${i+1}/${qs.length}</span></div><h3>${esc(q[3])}</h3><div class="opts">${r.ord.map((k,n)=>`<button data-k="${k}">${n+1}. ${esc(q[4][k])}</button>`).join("")}</div><div id="ex"></div></article>
+    <div class="row" style="margin-top:10px">${i>0?'<button class="btn ghost" id="pq">← 이전 문제</button>':""}<span id="nxw" style="display:contents"></span></div>`;
+    if(i>0)$("#pq").onclick=()=>{i--;draw()};
+    const show=()=>{const box=V.querySelector(".opts");box.dataset.done=1;const ok=r.k===q[5];box.querySelector(`[data-k="${q[5]}"]`).classList.add("ok");if(!ok)box.querySelector(`[data-k="${r.k}"]`).classList.add("no");
+      $("#ex").innerHTML=`<div class="exp"><b>${ok?(r.got?"정답이에요 +"+r.got+"점":r.again?"정답 (오늘 이미 점수를 받은 문제)":"정답이에요"):"오답 — 단원별 오답노트에 저장"}</b>${esc(q[6])}<span class="src">근거: ${esc(q[7])}</span></div>`;
+      $("#nxw").innerHTML=`<button class="btn" id="nq">${i+1<qs.length?"다음 문제 →":"결과 보기"}</button>`;
+      $("#nq").onclick=()=>{i++;i<qs.length?draw():done()};$("#nq").focus()};
+    if(r.k!=null)return show();
     V.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{
-      const box=V.querySelector(".opts");if(box.dataset.done)return;box.dataset.done=1;roll();
-      const k=+b.dataset.k,ok=k===q[5],P=S.per;box.querySelector(`[data-k="${q[5]}"]`).classList.add("ok");if(!ok)b.classList.add("no");
-      S.done++;(S.solved||(S.solved={}))[q[0]]=1;P.dQ++;let got=0,again=P.seen[q[0]];P.seen[q[0]]=1;
-      if(ok){right++;if(!again)got=add(wrongMode?2:3,isI(q[1]));if(S.wrong[q[0]]){S.streak[q[0]]=(S.streak[q[0]]||0)+1;if(S.streak[q[0]]>=3){delete S.wrong[q[0]];S.known[q[0]]=q[1];toast("3번 연속 정답! 외움으로 이동")}}}
+      const box=V.querySelector(".opts");if(box.dataset.done)return;roll();
+      const k=+b.dataset.k,ok=k===q[5],P=S.per;r.k=k;
+      S.done++;(S.solved||(S.solved={}))[q[0]]=1;P.dQ++;r.again=!!P.seen[q[0]];P.seen[q[0]]=1;r.got=0;
+      if(ok){right++;if(!r.again)r.got=add(wrongMode?2:3,isI(q[1]));if(S.wrong[q[0]]){S.streak[q[0]]=(S.streak[q[0]]||0)+1;if(S.streak[q[0]]>=3){delete S.wrong[q[0]];S.known[q[0]]=q[1];toast("3번 연속 정답! 외움으로 이동")}}}
       else{S.wrong[q[0]]=q[1];S.streak[q[0]]=0}
-      save();attend();
-      $("#ex").innerHTML=`<div class="exp"><b>${ok?(got?"정답이에요 +"+got+"점":again?"정답 (오늘 이미 점수를 받은 문제)":"정답이에요"):"오답 — 단원별 오답노트에 저장"}</b>${esc(q[6])}<span class="src">근거: ${esc(q[7])}</span></div><button class="btn" id="nq" style="margin-top:12px">${i+1<qs.length?"다음 문제":"결과 보기"}</button>`;
-      $("#nq").onclick=()=>{i++;i<qs.length?draw():done()};$("#nq").focus();
+      save();attend();show();
     })};
-  const done=()=>{V.innerHTML=`<section class="hero"><h2>${esc(label)} 완료</h2><p class="lede">${qs.length}문제 중 ${right}문제 정답</p><div class="stat"><div><b>${S.per.mLaw}</b><span>이번 달 법령 점수</span></div><div><b>${S.per.mIcrp}</b><span>이번 달 ICRP 점수</span></div></div><div class="row" style="margin-top:14px"><button class="btn ghost" id="wr">오답노트</button><button class="btn" id="hm">${back?"돌아가기":"홈으로"}</button></div></section>`;
-    $("#wr").onclick=()=>tab("wrong");$("#hm").onclick=()=>back?back():tab("home")};
+  const done=()=>{V.innerHTML=`<section class="hero"><h2>${esc(label)} 완료</h2><p class="lede">${qs.length}문제 중 ${right}문제 정답</p><div class="stat"><div><b>${S.per.mLaw}</b><span>이번 달 법령 점수</span></div><div><b>${S.per.mIcrp}</b><span>이번 달 ICRP 점수</span></div></div><div class="row" style="margin-top:14px"><button class="btn ghost" id="pq">← 마지막 문제 다시 보기</button></div><div class="row" style="margin-top:8px"><button class="btn ghost" id="wr">오답노트</button><button class="btn" id="hm">${back?"돌아가기":"홈으로"}</button></div></section>`;
+    $("#pq").onclick=()=>{i=qs.length-1;draw()};$("#wr").onclick=()=>tab("wrong");$("#hm").onclick=()=>back?back():tab("home")};
   draw();
 }
 function wrongQuiz(u){quiz(pick(Q.filter(q=>S.wrong[q[0]]===u),999),uname(u)+" 오답",()=>tab("wrong"),true)}
