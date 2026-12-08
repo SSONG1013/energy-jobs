@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RI 법령 데일리 앱 설치</title>
+<link rel="manifest" href="ri-law.webmanifest">
+<meta name="theme-color" content="#ffd21f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RI 법령 데일리">
+<link rel="apple-touch-icon" href="icons/ri-180.png">
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#ffd21f;color:#17130b;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-align:center}
+  .box{max-width:380px;padding:28px 22px}
+  img{width:96px;height:96px;border-radius:22px}
+  h1{font-size:20px;margin:16px 0 6px}
+  p{color:#3d3520;font-size:14px;line-height:1.7;margin:6px 0}
+  button,a.btn{display:block;width:100%;box-sizing:border-box;margin-top:18px;padding:15px;border:0;border-radius:12px;background:#c4105a;color:#fff;font-size:17px;font-weight:800;text-decoration:none;cursor:pointer}
+  a.sub{display:block;margin-top:14px;color:#5b5034;font-size:13px}
+  .how{margin-top:22px;text-align:left}
+  .step{background:#fffdf5;border:1px solid #e9d68a;border-radius:12px;padding:12px 14px;margin-top:10px}
+  .step.me{border-color:#c4105a;box-shadow:0 0 0 2px rgba(196,16,90,.2)}
+  .step b.t{display:block;font-size:15px;margin-bottom:4px}
+  .step p{margin:2px 0;font-size:13px}
+  .ai{margin-top:22px;font-size:11px;color:#6b6352}
+</style>
+</head>
+<body>
+<div class="box">
+  <img src="icons/ri-192.png" alt="">
+  <h1>RI 법령 데일리 앱 설치</h1>
+  <p>RI 일반면허 원자력관계법령 · ICRP<br>하루 10분 문제풀이 앱</p>
+  <p id="msg"></p>
+  <button id="go" type="button" hidden>앱 설치하기</button>
+  <div class="how">
+    <div class="step" id="stA"><b class="t">🤖 안드로이드</b><p>위의 큰 <b>앱 설치하기</b> 버튼을 누르면 설치됩니다.<br>(버튼이 안 보이면 Chrome 메뉴 ⋮ → <b>앱 설치</b>)</p></div>
+    <div class="step" id="stI"><b class="t">🍎 아이폰</b><p><b>Safari</b>에서 하단 <b>공유 버튼(□↑)</b> → <b>홈 화면에 추가</b>를 누르세요.<br>(카카오톡에서 열었다면 Safari로 열어 주세요)</p></div>
+    <div class="step"><b class="t">👀 설치 없이 보려면</b><p>아래 <b>설치 없이 바로 보기</b> 링크로 사이트에 바로 들어갈 수 있습니다.</p></div>
+  </div>
+  <a class="sub" href="ri-law.html">설치 없이 바로 보기 →</a>
+  <div class="ai">해당 사이트는 AI를 기반으로 검색된 자료입니다. 참고자료만으로 활용하시길 바랍니다.<br>제작자: ssong (okmyway4@naver.com)</div>
+</div>
+<script>
+(()=>{
+  const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua);
+  const safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|KAKAOTALK|NAVER|Instagram|FBAN|Line/i.test(ua);
+  const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+  document.getElementById(ios?"stI":"stA").classList.add("me");
+  const msg=document.getElementById("msg"), go=document.getElementById("go");
+  const href=location.href.split("#")[0];
+  if(standalone){ location.replace("ri-law.html"); return; }
+  if(/KAKAOTALK/i.test(ua)){            // 카카오톡 안: 기본 브라우저로 자동 전환
+    msg.textContent="브라우저로 이동합니다…";
+    go.hidden=false; go.textContent="브라우저로 열기";
+    const open=()=>{location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(href);};
+    go.onclick=open; setTimeout(open,300); return;
+  }
+  if(ios){
+    if(safari){ msg.innerHTML="하단 <b>공유 버튼(□↑)</b>을 누르고<br><b>홈 화면에 추가</b>를 선택하세요."; }
+    else{ msg.innerHTML="아이폰은 <b>Safari</b>에서만 설치할 수 있어요.<br>이 주소를 Safari로 열어 주세요."; }
+    return;
+  }
+  msg.textContent="아래 버튼을 누르면 설치됩니다.";
+  let ev=null;
+  addEventListener("beforeinstallprompt",e=>{e.preventDefault();ev=e;go.hidden=false;});
+  go.onclick=async()=>{ if(ev){ev.prompt();await ev.userChoice;ev=null;} };
+  addEventListener("appinstalled",()=>{msg.textContent="설치되었습니다! 홈 화면에서 열어 보세요.";go.hidden=true;});
+  setTimeout(()=>{ if(!ev){ msg.innerHTML="Chrome 메뉴(⋮) → <b>앱 설치</b>를 눌러 주세요."; } },2500);
+})();
+</script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}</script>
+</body>
+</html>

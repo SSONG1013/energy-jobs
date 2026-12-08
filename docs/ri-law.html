@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RI 법령 데일리 | 방사성동위원소취급자 일반면허 원자력관계법령 공부</title>
+<meta name="description" content="방사성동위원소취급자 일반면허(RI) 원자력관계법령 과목 공부 앱. 방사선 안전관리 등의 기술기준에 관한 규칙 조문 카드·숫자 암기·4지선다 문제·단원별 오답노트·월간 랭킹, ICRP 60·103 문제.">
+<link rel="canonical" href="https://ssong1013.github.io/energy-jobs/ri-law.html">
+<meta property="og:title" content="RI 법령 데일리">
+<meta property="og:description" content="RI 일반면허 원자력관계법령 하루 10분 공부 앱">
+<meta property="og:url" content="https://ssong1013.github.io/energy-jobs/ri-law.html">
+<link rel="manifest" href="ri-law.webmanifest">
+<meta name="theme-color" content="#ffd21f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RI 법령 데일리">
+<link rel="apple-touch-icon" href="icons/ri-180.png">
+<link rel="icon" href="icons/ri-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 차분한 시험 공부 앱, 짧고 또렷한 말투
+   IDEA: 방사선 표지(노란 바탕 + 자홍 삼엽) 색을 그대로 쓴 휴대폰 학습 앱
+   PICTURE: 앱 화면 자체(오늘 할 분량 카드, 문제 카드)가 그림
+   COLOUR and TYPE: 노랑 #ffd21f 지면, 잉크 #17130b, 자홍 #c4105a 강조 / IBM Plex Sans KR 제목 + Noto Sans KR 본문
+   LAYOUT: 폭 460px 앱 프레임, 하단 탭 5개, 넓은 화면에선 가운데 */
+:root{color-scheme:light dark;--bg:light-dark(#ffd21f,#1b1708);--app:light-dark(#fffdf5,#241f10);--card:light-dark(#ffffff,#2f2915);--ink:light-dark(#17130b,#f6f0dc);--mute:light-dark(#6b6352,#b9ae90);--line:light-dark(#e9e1c8,#463d22);--acc:light-dark(#c4105a,#ff5c98);--acc2:light-dark(#fde7f0,#4a1830);--ok:light-dark(#127a46,#4fd18b);--okbg:light-dark(#e4f5eb,#163826);--no:light-dark(#b42318,#ff7a6e);--nobg:light-dark(#fde8e6,#3d1a16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans KR","Noto Sans KR",sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.app{max-width:460px;margin:0 auto;min-height:100vh;background:var(--app);display:flex;flex-direction:column;box-shadow:0 0 0 1px var(--line)}
+@media(min-width:620px){.app{margin:24px auto;min-height:calc(100vh - 48px);border-radius:28px;overflow:hidden}}
+.top{display:flex;align-items:center;gap:10px;padding:16px 18px 12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--app);z-index:5}
+.mark{width:34px;height:34px;flex:none}
+.top h1{font-size:19px}.top small{display:block;font-size:12px;color:var(--mute);font-family:"Noto Sans KR"}
+.who{margin-left:auto;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 12px;font-size:14px;min-height:44px;white-space:nowrap}
+main{flex:1;padding:18px 18px 8px}
+.foot{padding:12px 18px 92px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.foot p{margin:4px 0}
+.tabs{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--app);border-top:1px solid var(--line);z-index:5}
+.tabs button{background:none;border:0;padding:8px 2px 10px;font-size:12px;line-height:1.25;min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;color:var(--mute);text-align:center;word-break:keep-all}
+@media(max-width:380px){.tabs button{font-size:11px}}
+.tabs button svg{width:22px;height:22px}
+.tabs button[aria-current=page]{color:var(--acc);font-weight:700}
+</style>
+<div class="app">
+<header class="top">
+  <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ffd21f" stroke="#17130b" stroke-width="1.5"/><g fill="#c4105a"><path d="M20 20 L14 9.6 A12 12 0 0 1 26 9.6 Z"/><path d="M20 20 L32 20 A12 12 0 0 1 26 30.4 Z"/><path d="M20 20 L14 30.4 A12 12 0 0 1 8 20 Z"/></g><circle cx="20" cy="20" r="3.4" fill="#c4105a" stroke="#ffd21f" stroke-width="1.5"/></svg>
+  <div><h1>RI 법령 데일리</h1><small>기술기준 규칙 제32호(2023. 9. 25.) 기준 · 문제 계속 추가 중</small></div>
+  <button class="who" id="who" type="button">로그인</button>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="foot">
+  <p id="views">오늘 조회 – · 누적 조회 –</p>
+  <p>해당 사이트는 AI를 기반으로 검색된 자료입니다. 참고자료만으로 활용하시길 바랍니다.</p>
+  <p>제작자: ssong (okmyway4@naver.com)</p>
+  <p><a href="./" style="color:inherit">원자력·방사선 채용공고 사이트</a> · <a href="./ri-install.html" style="color:inherit">앱으로 설치하기</a></p>
+</footer>
+<nav class="tabs" aria-label="메뉴">
+  <button data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</button>
+  <button data-t="units"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M4 12h16M4 19h10"/></svg>원자력관계법령 문제</button>
+  <button data-t="icrp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>ICRP 문제</button>
+  <button data-t="rank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V11M10 20V5M16 20v-6M22 20H2"/></svg>랭킹</button>
+  <button data-t="wrong"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12l6 6M15 12l-6 6"/></svg>오답노트</button>
+</nav>
+</div>
+
+<style>
+.hero{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.hero h2{font-size:24px;margin-bottom:4px}
+.lede{color:var(--mute);margin:0 0 14px;font-size:15px}
+.today{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+.today div{background:var(--app);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.today b{display:block;font:700 26px/1.1 "IBM Plex Sans KR"}.today span{font-size:13px;color:var(--mute)}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border:0;border-radius:14px;background:var(--acc);color:#fff;font-weight:700;font-size:17px}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line);font-weight:500}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.sec{margin:22px 0 10px;font-size:17px}
+.stat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.stat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{font:700 22px "IBM Plex Sans KR"}.stat span{display:block;font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.list button{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-height:56px;display:flex;align-items:center;gap:10px}
+.list .t{flex:1}.list .t b{display:block;font-weight:700;font-size:15px}.list .t span{font-size:13px;color:var(--mute)}
+.pill{font-size:12px;border-radius:99px;padding:3px 9px;background:var(--acc2);color:var(--acc);white-space:nowrap;font-weight:700}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px;margin-bottom:12px}
+.seg button{flex:1;border:0;background:none;border-radius:9px;min-height:40px;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--acc);color:#fff;font-weight:700}
+.back{background:none;border:0;color:var(--mute);padding:0 0 10px;min-height:44px;font-size:15px}
+</style>
+
+<style>
+.q{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.qmeta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mute);margin-bottom:10px}
+.q h3{font-size:19px;margin-bottom:14px;font-weight:700}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;background:var(--app);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px;font-size:16px}
+.opts button.ok{border-color:var(--ok);background:var(--okbg)}.opts button.no{border-color:var(--no);background:var(--nobg)}
+.exp{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--app);border:1px solid var(--line);font-size:15px}
+.exp b{display:block;margin-bottom:2px}.exp .src{display:block;margin-top:6px;font-size:13px;color:var(--mute)}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:12px}.bar i{display:block;height:100%;background:var(--acc)}
+.cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
+.cards>article{flex:0 0 100%;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;min-height:260px}
+.cards h3{font-size:19px;margin:6px 0 10px}.cards p{margin:0 0 8px}
+.flip{width:100%;min-height:200px;border:1px solid var(--line);border-radius:20px;background:var(--card);padding:22px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.flip .big{font:700 30px/1.2 "IBM Plex Sans KR";color:var(--acc)}
+.flip .hint{font-size:13px;color:var(--mute)}
+.rk{list-style:none;margin:0;padding:0}
+.rk li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:8px;padding:11px 4px;border-bottom:1px solid var(--line)}
+.rk .n{font:700 17px "IBM Plex Sans KR";text-align:center}.rk .s{font-weight:700;white-space:nowrap}
+.rk li.me{background:var(--acc2);border-radius:12px;border-bottom:0;padding-inline:8px}
+.crown{color:#d79b00;font-size:13px;font-weight:700;white-space:nowrap}
+.cmp{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:14px;overflow:hidden}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.cmp th{background:var(--app);font-size:13px}
+dialog{border:0;border-radius:20px;padding:20px;width:min(92vw,380px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgb(0 0 0/.45)}
+label{display:block;font-size:14px;font-weight:700;margin:10px 0 4px}
+input{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--app);color:var(--ink)}
+.err{color:var(--no);font-size:14px;min-height:1.4em;margin:6px 0}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:var(--app);padding:10px 16px;border-radius:99px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+</style>
+
+<dialog id="login">
+  <form id="lf">
+    <h3 style="font-size:20px">닉네임 + PIN 로그인</h3>
+    <p class="note">처음이면 이 닉네임으로 가입되고, 다음부터는 같은 닉네임·PIN으로 어느 기기에서든 이어 합니다. 이메일 등 개인정보는 받지 않습니다. PIN을 잊으면 okmyway4@naver.com으로 닉네임을 보내 주세요.</p>
+    <label for="nick">닉네임 (2~10자)</label><input id="nick" maxlength="10" autocomplete="off">
+    <label for="pin">PIN (숫자 6자리)</label><input id="pin" inputmode="numeric" maxlength="6" type="password" autocomplete="off">
+    <p class="err" id="lerr"></p>
+    <button type="button" class="btn ghost" id="lout" hidden style="margin-bottom:8px">로그아웃</button>
+    <div class="row"><button type="button" class="btn ghost" id="lclose">닫기</button><button class="btn">시작하기</button></div>
+  </form>
+</dialog>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const U={u1:"제1장 총칙",u2:"제2장 핵물질의 사용",u3:"제3장 제1절 시설기준",u4:"제3장 제2절 취급기준",u5:"제3장 제3절 의료분야",u6:"제3장 제4절 방사선투과검사",u7:"제3장 제5~7절 판매·신고·대형",u8:"제4장 방사성폐기물",u9:"제5장 포장 및 운반",u10:"제6장 저장용기 + 별표"};
+const UI={i60a:"ICRP 60 제3장 생물학적 측면",i60b:"ICRP 60 제4장 개념 체계",i60c:"ICRP 60 제5장 지속적행위 방호체계",i60d:"ICRP 60 제6장 개입",i103a:"ICRP 103 제2장 목표와 범위",i103b:"ICRP 103 제3장 생물학적 측면",i103c:"ICRP 103 제4장 방호에 사용하는 양",i103d:"ICRP 103 제5장 사람 방호체계",i103e:"ICRP 103 제6장 권고의 이행",i103f:"ICRP 103 제7장 의료피폭"};
+const TOTAL={u1:60,u2:60,u3:160,u4:150,u5:50,u6:80,u7:60,u8:120,u9:220,u10:40,i60a:25,i60b:20,i60c:40,i60d:15,i103a:20,i103b:35,i103c:40,i103d:70,i103e:45,i103f:40};
+// q: [id, unit, 난이도, 문제, 보기, 정답 index, 해설, 근거]
+const Q=[
+["L1","u1","중","방사선관리구역을 정하는 외부방사선량률 기준값은?",["1주당 400마이크로시버트","1주당 1밀리시버트","1개월당 400마이크로시버트","1년당 20밀리시버트"],0,"외부방사선량률이 1주당 400 μSv를 초과할 우려가 있는 곳을 방사선관리구역으로 관리합니다.","제3조 제1항 제1호"],
+["L2","u1","상","방사선관리구역에서 물품을 반출할 때, 물품 표면의 방사성물질 오염도는 허용표면오염도의 얼마를 넘으면 안 되는가?",["2분의 1","5분의 1","10분의 1","100분의 1"],2,"사람이 퇴거하거나 물품을 반출할 때는 허용표면오염도의 10분의 1을 넘지 않아야 합니다.","제3조 제2항 제4호"],
+["L3","u1","하","이 규칙에서 \"외부방사선량률\"의 정의로 옳은 것은?",["인체 외부로부터 피폭되는 시간당방사선량","선원 표면에서 측정한 방사능","1년간 누적된 내부피폭선량","공기 중 방사성물질의 농도"],0,"외부방사선량률은 인체 외부에서 피폭되는 시간당방사선량(mSv/h)입니다.","제2조 제1항 제5호"],
+["L4","u1","중","\"천층처분\"에 해당하지 않는 것은?",["동굴처분","표층처분","매립형처분","심층처분"],3,"천층처분은 동굴처분·표층처분·매립형처분이고, 심층처분은 별도로 정의됩니다.","제2조 제1항 제9호·제10호"],
+["L5","u1","중","\"저분산성방사성물질\"의 설명으로 옳은 것은?",["분말 형태로 흩어지기 쉬운 물질","분말이 아닌 고체이거나 밀봉 캡슐에 들어 있어 분산성이 제한된 물질","액체 상태의 방사성폐기물","기체 상태의 방사성동위원소"],1,"분말이 아닌 고체이거나 밀봉된 캡슐에 내장되어 분산성이 제한되는 방사성물질입니다.","제2조 제1항 제6호"],
+["L6","u2","상","핵원료물질을 봉입한 용기를 운반할 때 용기 표면의 방사선량률 한도는?",["매시 0.1밀리시버트","매시 2밀리시버트","매시 10밀리시버트","매시 20마이크로시버트"],1,"용기 표면 매시 2 mSv, 표면에서 1 m 거리에서는 매시 0.1 mSv를 넘지 않아야 합니다(사용시설 내부 운반은 제외).","제14조 제5호"],
+["L7","u2","중","사업소 안에서 핵연료물질등을 운반하는 용기는 외접하는 직방체의 각 변이 얼마 이상이어야 하는가?",["5센티미터","10센티미터","30센티미터","1미터"],1,"용기에 외접하는 직방체의 각 변이 10 cm 이상이어야 합니다.","제9조 제1항 제3호 가목"],
+["L8","u3","중","개봉선원 조사시설에 설치해야 하는 것이 아닌 것은?",["조사 중임을 자동으로 표시하는 장치","조사 여부에 따라 출입구가 개폐되는 연동장치","내부를 상시 감시할 수 있는 장치","조사실 내부를 항상 양압으로 유지하는 장치"],3,"조사시설에는 자동 표시장치, 연동장치, 상시 감시장치, 출입 제한장치를 둡니다. 양압 유지는 기준에 없습니다.","제17조 제2항 제5호"],
+["L9","u3","중","외부 공기를 오염시킬 우려가 있는 개봉선원을 넣는 저장 용기의 구조는?",["개방구조","기밀구조","이중 차폐구조","통풍구조"],1,"외부 공기를 오염시킬 우려가 있는 개봉선원을 넣는 용기는 기밀구조여야 합니다.","제20조 제3호 가목"],
+["L10","u3","하","오염검사실에 갖춰야 할 설비가 아닌 것은?",["세정·탈의설비","오염검사용 방사선측정기","오염제거에 필요한 장비","환자 대기 공간"],3,"오염검사실에는 세정·탈의설비, 방사선측정기, 오염제거 장비를 갖춥니다.","제17조 제2항 제4호 다목"],
+["L11","u4","하","개봉선원을 사용할 때 피폭을 줄이는 조치로 규칙에 나온 것이 아닌 것은?",["차폐벽·차폐물로 방사선 차폐","원격조작장치·집게로 거리 확보","작업계획·숙달로 피폭 시간 단축","작업실 환기 횟수 감소"],3,"차폐·거리·시간 세 가지 조치로 선량한도를 넘지 않게 합니다.","제37조 제2호"],
+["L12","u4","하","작업실에서 착용한 작업복·신발을 신은 채 작업실을 나가도 된다. (O/X)",["O","X"],1,"작업복·신발·보호구를 착용한 채 작업실을 나가지 않아야 하고, 나갈 때는 오염검사와 제거를 합니다.","제37조 제5호·제6호"],
+["L13","u4","중","개봉선원 운반물을 사업소 안에서 운반할 때 방사선량률을 확인하는 위치로 옳은 것은?",["운반물 표면 10 cm, 차량 외부표면 2 m","운반물 표면 1 m, 차량 외부표면 10 m","운반물 표면 5 cm, 차량 외부표면 1 m","운반물 표면 30 cm, 차량 외부표면 3 m"],0,"운반물·차량등 표면에서 10 cm, 차량 외부표면에서 2 m 떨어진 위치의 선량률이 고시값을 넘지 않아야 합니다.","제39조 제1항 제2호"],
+["L14","u4","중","밀봉선원의 건전성을 확인하기 위해 위원회 고시에 따라 실시해야 하는 것은?",["누설점검","교정","재포장","방사화 분석"],0,"밀봉선원 건전성 확인을 위해 누설점검, 내장 기기는 정기점검을 합니다.","제43조 제6호·제7호"],
+["L15","u6","상","고정 차폐된 사용시설 밖에서 방사선투과검사를 할 때 쓸 수 있는 방사성동위원소 한도는?",["Ir-192 0.37 TBq 이하","Ir-192 0.74 TBq 이하","Co-60 0.74 TBq 이하","Ir-192 2.22 TBq 이하"],1,"원칙적으로 Ir-192 0.74 TBq 이하에 상응하는 것만 사용합니다.","제57조 제3호"],
+["L16","u6","상","두께 20 mm 이하 도시가스 배관을 사용시설 밖에서 검사할 때 사용하는 선원은?",["Ir-192 0.74 TBq 이하","Se-75 2.22 TBq 이하","Co-60 0.37 TBq 이하","Se-75 0.74 TBq 이하"],1,"두께 20 mm 이하 배관·열수송관은 Se-75 2.22 TBq 이하를 사용합니다. 불가능하면 위원회 인정을 받아 Ir-192를 씁니다.","제57조 제4호"],
+["L17","u6","중","방사선투과검사 장비 1대당 휴대해야 하는 방사선측정기 수는?",["0.5대 이상","1대 이상","2대 이상","작업조당 1대"],1,"장비 1대당 작업현장에 적합한 측정범위의 방사선측정기 1대 이상을 휴대합니다.","제58조 제9호"],
+["L18","u6","중","사용시설 밖 방사선투과검사에서 출입제한 시설의 사방에 설치하는 것은?",["경고 표지판만","소리 및 경광등 겸용 경고등","CCTV","차단기"],1,"방사선관리구역 경계 울타리 사방에 소리·경광등 겸용 경고등을 설치합니다.","제57조 제2호"],
+["L19","u6","상","방사선투과검사 일일작업량 등을 위원회에 보고해야 하는 발주자는?",["작업 기간 1주 이상 발주","작업 기간 1개월 이상 발주","작업 기간 3개월 이상 발주","모든 발주자"],1,"작업 기간을 1개월 이상 발주한 발주자가 보고합니다.","제57조의4 제1항"],
+["L20","u9","중","전용운반이 아닌 운반물의 외부표면 최대 방사선량률 한도는?",["시간당 0.1 mSv","시간당 2 mSv","시간당 10 mSv","시간당 20 mSv"],1,"외부표면 시간당 2 mSv(전용운반은 10 mSv), 1 m 지점 시간당 0.1 mSv입니다.","제99조"],
+["L21","u9","상","운반물 외부표면의 제거성 표면오염도 한도로 옳은 것은? (베타·감마방출체)",["0.4 Bq/cm²","4 Bq/cm²","40 Bq/cm²","400 Bq/cm²"],1,"300 cm² 이상 평균값으로 베타·감마·저독성 알파는 4 Bq/cm², 그 외 알파는 0.4 Bq/cm²입니다.","제100조"],
+["I1","i60a","하","ICRP 60에서 알파입자의 방사선가중치는?",["1","5","10","20"],3,"알파입자·핵분열편·무거운 원자핵은 20입니다.","ICRP 60 권고의 요약 표 S-1"],
+["I2","i60a","상","ICRP 60에서 중성자 방사선가중치가 20인 에너지 범위는?",["10 keV 미만","10~100 keV","100 keV 초과~2 MeV","20 MeV 초과"],2,"100 keV~2 MeV 중성자가 20으로 가장 큽니다. 10 keV 미만과 20 MeV 초과는 5입니다.","ICRP 60 표 S-1"],
+["I3","i60a","중","ICRP 60에서 생식선의 조직가중치는?",["0.01","0.05","0.12","0.20"],3,"생식선 0.20, 결장·폐·적색골수·위 0.12, 골표면·피부 0.01입니다.","ICRP 60 표 S-2"],
+["I4","i60a","상","ICRP 60 성인작업자의 명목확률계수 합계(10⁻²/Sv)는?",["4.0","5.6","7.3","5.0"],1,"성인작업자 5.6, 전 집단 7.3입니다(치사암 4.0 / 5.0).","ICRP 60 표 S-3"],
+["I5","i60a","중","확률적 영향에 대한 설명으로 옳지 않은 것은?",["발단치가 없는 것으로 가정한다","발생 확률이 선량에 비례한다","암의 심각도는 선량에 따라 커진다","변형된 세포에서 발생한다"],2,"확률적 영향은 발생 확률만 선량에 비례하고, 심각도는 선량의 영향을 받지 않습니다.","ICRP 60 S8"],
+["I6","i60a","중","저선량·저선량률 위험 추정에 쓴 선량·선량률 효과계수(DDREF)는?",["1","2","3","10"],1,"고선량 추정치를 DDREF 2로 나누어 얻었습니다.","ICRP 60 S9"],
+["I7","i103d","하","ICRP 103이 유지한 방사선방호의 기본 원칙이 아닌 것은?",["정당화","방호최적화","선량한도 적용","참조준위 설정"],3,"기본 3원칙은 정당화·최적화·선량한도 적용입니다. 참조준위는 최적화에 쓰는 도구입니다.","ICRP 103 요지"],
+["I8","i103d","하","ICRP 103의 피폭상황 3유형에 속하지 않는 것은?",["계획피폭상황","비상피폭상황","기존피폭상황","잠재피폭상황"],3,"계획·비상·기존 피폭상황으로 구분합니다.","ICRP 103 요지, 5.2절"],
+["I9","i103d","중","ICRP 103에서 비상피폭상황과 기존피폭상황의 최적화에 함께 쓰는 것은?",["선량한도","참조준위","선량제약치","방사선가중치"],1,"계획피폭상황은 선량·위험 제약치, 비상·기존피폭상황은 참조준위와 함께 최적화를 적용합니다.","ICRP 103 요지, 5.9절"],
+["I10","i103a","하","ICRP 103은 1990년 권고(ICRP 60)를 대체한다. (O/X)",["O","X"],0,"2007년 권고는 1990년 권고를 대체하고 이후 지침을 통합합니다.","ICRP 103 요지"]
+];
+const CARDS=[
+["u1","제3조 방사선관리구역","외부방사선량률 1주당 400 μSv, 공기 중 농도는 유도공기중농도, 표면 오염도는 허용표면오염도를 넘을 우려가 있으면 관리구역으로 정합니다.","구역 밖으로 사람·물품이 나갈 때는 허용표면오염도의 10분의 1 이하."],
+["u4","제37조 개봉선원 사용·분배","사용시설·작업실에서만 사용하고, 차폐·거리·시간으로 선량한도를 지킵니다.","작업복을 입은 채 나가지 않고, 나갈 때 오염검사와 제거."],
+["u4","제43조 밀봉선원 사용","사용시설 안에서만, 개봉·파괴 우려 없이 사용합니다. 이동사용 직후 분실·누설을 점검합니다.","건전성 확인: 누설점검, 내장 기기는 정기점검(위원회 고시)."],
+["u6","제57조 사용시설 밖 방사선투과검사","검사대상물을 옮길 수 없고 다른 검사법이 없을 때만 허용됩니다.","Ir-192 0.74 TBq 이하 / 두께 20 mm 이하 배관은 Se-75 2.22 TBq 이하, 사방에 소리·경광등 경고등."],
+["u6","제58조 방사선투과검사 작업","관리구역 안에서 사용하고, 사용 직후 분실·누설 점검, 천장 차폐 미흡 시 콜리메이터 장착.","장비 1대당 방사선측정기 1대 이상 휴대."],
+["u9","제99조·제100조 운반물 기준","외부표면 시간당 2 mSv(전용운반 10 mSv), 1 m 지점 0.1 mSv.","제거성 표면오염도: 베타·감마 4 Bq/cm², 그 외 알파 0.4 Bq/cm² (300 cm² 평균)."]
+];
+const NUMS=[["방사선관리구역 외부방사선량률 기준","1주당 400 μSv","제3조"],["관리구역 반출 물품 표면오염도","허용표면오염도의 1/10","제3조"],["사용시설 밖 RT 선원 한도","Ir-192 0.74 TBq","제57조"],["두께 20 mm 이하 배관 RT 선원","Se-75 2.22 TBq","제57조"],["운반물 외부표면 / 1 m","2 mSv/h / 0.1 mSv/h","제99조"],["베타·감마 제거성 표면오염도","4 Bq/cm²","제100조"]];
+const NUMS_I=[["ICRP 60 알파입자 방사선가중치","20","표 S-1"],["ICRP 60 생식선 조직가중치","0.20","표 S-2"],["ICRP 60 명목확률계수 성인작업자 / 전 집단","5.6 / 7.3 (×10⁻²/Sv)","표 S-3"],["ICRP 60 DDREF","2","S9"]];
+const BANNED=["관리자","운영자","운영진","admin","ssong","시발","씨발","ㅅㅂ","병신","ㅂㅅ","개새","좆","존나","섹스","fuck","shit","sex","니애미","느금"];
+
+const $=s=>document.querySelector(s),V=$("#view");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),1800)};
+const isI=u=>u.startsWith("i");
+const uname=u=>U[u]||UI[u];
+
+/* ---------- 한국 시간 기준 기간 ---------- */
+const kst=(o=0)=>new Date(Date.now()+9*3600e3+o);
+const p2=n=>String(n).padStart(2,"0");
+const dayId=(o=0)=>{const d=kst(o);return d.getUTCFullYear()+"-"+p2(d.getUTCMonth()+1)+"-"+p2(d.getUTCDate())};
+const monthId=()=>{const d=kst();return d.getUTCFullYear()+"-"+p2(d.getUTCMonth()+1)};
+const weekId=(o=0)=>{const d=kst(o),t=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())),wd=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-wd);const y=t.getUTCFullYear(),w=Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7);return y+"-W"+p2(w)};
+
+/* ---------- 학습 기록 ---------- */
+const blank=()=>({nick:"",law:0,icrp:0,done:0,wrong:{},streak:{},known:{},per:{}});
+let S=blank(),AUTH={};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem("rild")||"{}"));AUTH=JSON.parse(localStorage.getItem("rild-auth")||"{}")}catch(e){}
+function roll(){const P=S.per,d=dayId(),w=weekId(),m=monthId();
+  if(P.d!==d){P.d=d;P.dPts=0;P.dQ=0;P.seen={};P.att=false}
+  if(P.w!==w){P.w=w;P.wLaw=0;P.wIcrp=0;P.wDays=[];P.nums={}}
+  if(P.m!==m){P.m=m;P.mLaw=0;P.mIcrp=0;P.mDays=[];P.cards={}}}
+roll();
+const save=()=>{try{localStorage.setItem("rild",JSON.stringify(S))}catch(e){}Online.schedule()};
+function add(p,ic,bonus){roll();const P=S.per;if(!bonus){p=Math.min(p,100-P.dPts);if(p<=0){toast("오늘 점수 상한(100점)에 도달했어요");return 0}P.dPts+=p}
+  if(ic){S.icrp+=p;P.mIcrp+=p;P.wIcrp+=p}else{S.law+=p;P.mLaw+=p;P.wLaw+=p}save();return p}
+function attend(){const P=S.per;if(P.att||P.dQ<10)return;P.att=true;let msg="오늘 출석 +5";add(5,false,true);
+  if(!P.mDays.includes(P.d))P.mDays.push(P.d);if(!P.wDays.includes(P.d))P.wDays.push(P.d);
+  if(P.wDays.length===5){add(20,false,true);msg+=" · 주 5일 +20"}if(P.mDays.length===20){add(50,false,true);msg+=" · 월 20일 +50"}save();setTimeout(()=>toast(msg),900)}
+
+/* ---------- 온라인: 닉네임+PIN 로그인, 기록·랭킹 (Firebase) ---------- */
+const FB={projectId:"ssongproject1",apiKey:"AIzaSyDG37TZIbNhpFdZQJ8Om5RaO0Lzt3qU55Q"};
+function h(str){let a=0x811c9dc5,b=0x1234567;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);a=Math.imul(a^c,16777619);b=Math.imul(b+c,2654435761)^(b>>>13)}return (a>>>0).toString(16)+(b>>>0).toString(16)}
+const Online={uid:AUTH.uid||null,tok:null,exp:0,timer:null,state:"",
+  base(){return `https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents`},
+  async req(url,opt,ms){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms||9000);try{return await fetch(url,{...opt,signal:c.signal})}finally{clearTimeout(t)}},
+  async auth(path,body){const r=await this.req(`https://identitytoolkit.googleapis.com/v1/accounts:${path}?key=${FB.apiKey}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...body,returnSecureToken:true})});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error((j.error&&j.error.message)||"HTTP"+r.status);return j},
+  setTok(j){this.uid=j.localId||j.user_id;this.tok=j.idToken||j.id_token;AUTH={uid:this.uid,ref:j.refreshToken||j.refresh_token};this.exp=Date.now()+((+(j.expiresIn||j.expires_in)||3600)-120)*1000;try{localStorage.setItem("rild-auth",JSON.stringify(AUTH))}catch(e){}},
+  async token(){if(this.tok&&Date.now()<this.exp)return this.tok;if(!AUTH.ref)throw new Error("NOAUTH");
+    const r=await this.req(`https://securetoken.googleapis.com/v1/token?key=${FB.apiKey}`,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"grant_type=refresh_token&refresh_token="+encodeURIComponent(AUTH.ref)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error("REFRESH");this.setTok(j);return this.tok},
+  async login(nick,pin){const email="r"+h(nick.toLowerCase())+h("#"+nick.toLowerCase())+"@rilaw.app",password="rilaw::"+pin+"::"+nick.toLowerCase();
+    try{this.setTok(await this.auth("signUp",{email,password}));return "new"}catch(e){if(!/EMAIL_EXISTS/.test(e.message))throw e}
+    try{this.setTok(await this.auth("signInWithPassword",{email,password}));return "old"}catch(e){if(/INVALID_LOGIN_CREDENTIALS|INVALID_PASSWORD|EMAIL_NOT_FOUND/.test(e.message))throw new Error("BADPIN");throw e}},
+  async getUser(){const r=await this.req(`${this.base()}/ri_users/${this.uid}`,{headers:{Authorization:"Bearer "+await this.token()}});if(r.status===404)return null;if(!r.ok)throw new Error("GET"+r.status);const j=await r.json();return JSON.parse(j.fields.data.stringValue)},
+  async put(path,fields){const r=await this.req(`${this.base()}/${path}`,{method:"PATCH",headers:{Authorization:"Bearer "+await this.token(),"Content-Type":"application/json"},body:JSON.stringify({fields})});if(!r.ok)throw new Error("PUT"+r.status)},
+  async push(){clearTimeout(this.timer);this.timer=null;if(!S.nick||!AUTH.ref)return;
+    const I=v=>({integerValue:String(Math.floor(v||0))}),T=v=>({stringValue:String(v)}),P=S.per,at=I(Date.now());
+    try{await this.put(`ri_users/${this.uid}`,{uid:T(this.uid),nick:T(S.nick),data:T(JSON.stringify(S)),at});
+      const rows=[["law_m_"+P.m,P.mLaw,P.mDays.length],["icrp_m_"+P.m,P.mIcrp,0],["law_w_"+P.w,P.wLaw,P.wDays.length],["icrp_w_"+P.w,P.wIcrp,0]];
+      for(const [k,sc,dd] of rows)if(sc>0)await this.put(`ri_rank/${k}_${this.uid}`,{uid:T(this.uid),nick:T(S.nick),key:T(k),score:I(sc),days:I(dd),at});
+      this.state="ok"}catch(e){this.state=/PUT403/.test(e.message)?"denied":"err"}},
+  schedule(){if(!S.nick||!AUTH.ref||this.timer)return;this.timer=setTimeout(()=>this.push(),8000)},
+  async rank(key){const r=await this.req(`${this.base()}:runQuery?key=${FB.apiKey}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({structuredQuery:{from:[{collectionId:"ri_rank"}],where:{fieldFilter:{field:{fieldPath:"key"},op:"EQUAL",value:{stringValue:key}}},limit:500}})},8000);
+    const a=await r.json().catch(()=>null);if(!r.ok||!Array.isArray(a))throw new Error("Q");
+    return a.filter(x=>x.document).map(x=>{const f=x.document.fields,g=k=>f[k]?(f[k].integerValue!=null?+f[k].integerValue:f[k].stringValue):null;return {uid:g("uid"),n:g("nick"),s:g("score"),d:g("days"),at:g("at")}}).sort((x,y)=>y.s-x.s||x.at-y.at)},
+  logout(){this.push();this.uid=this.tok=null;this.exp=0;AUTH={};try{localStorage.removeItem("rild-auth")}catch(e){}}
+};
+addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&Online.timer)Online.push()});
+
+/* ---------- 조회수 (하루 기준: 같은 브라우저는 하루 1회만 집계) ---------- */
+async function views(){const api="https://abacus.jasoncameron.dev",ns="ssong1013-energyjobs",day=dayId().replaceAll("-","");let first=true;try{first=localStorage.getItem("ri-viewed-day")!==day}catch(e){}
+  const c=async n=>{const r=await fetch(`${api}/${first?"hit":"get"}/${ns}/${n}`);if(!r.ok)return first?null:0;const j=await r.json();return typeof j.value==="number"?j.value:null};
+  try{const [t,a]=await Promise.all([c("ri-day-"+day),c("ri-total")]);if(first&&t!=null){try{localStorage.setItem("ri-viewed-day",day)}catch(e){}}$("#views").textContent=`오늘 조회 ${t==null?"–":t.toLocaleString()} · 누적 조회 ${a==null?"–":a.toLocaleString()}`}catch(e){}}
+
+function who(){$("#who").textContent=S.nick?S.nick+" ▾":"로그인"}
+function pick(a,n){const c=a.slice();for(let i=c.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[c[i],c[j]]=[c[j],c[i]]}return c.slice(0,n)}
+// 출제 순서: 안 푼 문제 → 오답 → 맞힌 문제
+function order(qs){const solved=S.solved||(S.solved={});const a=pick(qs.filter(q=>!solved[q[0]]),999),b=pick(qs.filter(q=>S.wrong[q[0]]),999),c=pick(qs.filter(q=>solved[q[0]]&&!S.wrong[q[0]]&&!S.known[q[0]]),999);return [...a,...b,...c]}
+
+function home(){
+  roll();const P=S.per,lawQ=Q.filter(q=>!isI(q[1])).length,wn=Object.keys(S.wrong).length;
+  const weak=Object.entries(Object.values(S.wrong).reduce((a,u)=>(a[u]=(a[u]||0)+1,a),{})).sort((a,b)=>b[1]-a[1])[0];
+  V.innerHTML=`<section class="hero"><h2>오늘의 10분</h2><p class="lede">조문 → 숫자 → 문제 → 틀린 것만 다시</p>
+  <div class="today"><div><b>3</b><span>조문 카드</span></div><div><b>3</b><span>숫자 카드</span></div><div><b>10</b><span>문제</span></div></div>
+  <button class="btn" id="go">오늘 분량 시작</button></section>
+  <h2 class="sec">이번 달 내 기록</h2>
+  <div class="stat"><div><b>${P.mLaw}</b><span>법령 점수 (이번 달)</span></div><div><b>${P.mIcrp}</b><span>ICRP 점수 (이번 달)</span></div><div><b>${P.dPts}/100</b><span>오늘 받은 점수</span></div><div><b>${P.mDays.length}일</b><span>이번 달 출석</span></div></div>
+  ${weak?`<h2 class="sec">약한 단원</h2><ul class="list"><li><button data-wu="${weak[0]}"><span class="t"><b>${esc(uname(weak[0]))}</b><span>오답 ${weak[1]}개 · 오답만 다시 풀기</span></span><span class="pill">추천</span></button></li></ul>`:""}
+  ${S.nick?"":`<button class="btn ghost" id="lg" style="margin-top:14px">로그인하고 랭킹 참여하기</button>`}
+  <p class="note">지금은 법령 ${lawQ}문제 · ICRP ${Q.length-lawQ}문제가 들어 있고, 법령 5,000 · ICRP 350문제까지 계속 추가됩니다. 하루 문제 10개를 풀면 출석입니다. 남은 오답 ${wn}개.</p>`;
+  $("#go").onclick=()=>studyCards(pick(CARDS,3),()=>numCards(pick(NUMS,3),()=>quiz(order(Q.filter(q=>!isI(q[1]))).slice(0,10),"오늘 분량")));
+  const w=V.querySelector("[data-wu]");if(w)w.onclick=()=>wrongQuiz(w.dataset.wu);
+  const lg=$("#lg");if(lg)lg.onclick=openLogin;
+}
+function unitList(map,title){
+  V.innerHTML=`<h2 class="sec" style="margin-top:0">${title}</h2><ul class="list">${Object.keys(map).map(u=>{const n=Q.filter(q=>q[1]===u).length;return `<li><button data-u="${u}"><span class="t"><b>${esc(map[u])}</b><span>${n?`${n}문제`:"준비 중"} · 목표 ${TOTAL[u]*(isI(u)?1:5)}문제</span></span>${n?'<span class="pill">풀기</span>':""}</button></li>`}).join("")}</ul>`;
+  V.querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>{Q.some(q=>q[1]===b.dataset.u)?unitMenu(b.dataset.u):toast("이 단원 문제는 곧 추가됩니다")});
+}
+function unitMenu(u){
+  const cs=CARDS.filter(c=>c[0]===u);
+  V.innerHTML=`<button class="back" id="bk">← 단원 목록</button><h2 class="sec" style="margin-top:0">${esc(uname(u))}</h2><ul class="list">
+  ${cs.length?`<li><button id="mc"><span class="t"><b>조문 카드</b><span>${cs.length}장 · 요약과 근거 조문</span></span></button></li>`:""}
+  <li><button id="mq"><span class="t"><b>문제풀이</b><span>${Q.filter(q=>q[1]===u).length}문제 · 안 푼 문제부터</span></span></button></li></ul>`;
+  $("#bk").onclick=()=>isI(u)?icrp():tab("units");
+  if(cs.length)$("#mc").onclick=()=>studyCards(cs,()=>unitMenu(u));
+  $("#mq").onclick=()=>quiz(order(Q.filter(q=>q[1]===u)),uname(u),()=>unitMenu(u));
+}
+function studyCards(cs,next){
+  V.innerHTML=`<p class="qmeta">조문 카드 · 옆으로 넘기기</p><div class="cards" id="cs">${cs.map((c,i)=>`<article><span class="pill">${esc(uname(c[0]))}</span><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p><p><b>꼭 외울 것</b><br>${esc(c[3])}</p><p class="note">${i+1} / ${cs.length} · 기준: 제32호(2023. 9. 25.)</p></article>`).join("")}</div>
+  <div class="row" style="margin-top:12px"><button class="btn ghost" id="pv">이전</button><button class="btn ghost" id="nx">다음</button></div><button class="btn" id="dn" style="margin-top:8px">다 읽었어요</button>`;
+  const el=$("#cs"),go=d=>el.scrollBy({left:d*el.clientWidth,behavior:"smooth"});
+  $("#pv").onclick=()=>go(-1);$("#nx").onclick=()=>go(1);
+  el.tabIndex=0;el.onkeydown=e=>{if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)};
+  $("#dn").onclick=()=>{roll();let p=0;cs.forEach(c=>{if(!S.per.cards[c[1]]){S.per.cards[c[1]]=1;p++}});if(p)add(p,isI(cs[0][0]));next()};
+}
+function numCards(ns,next,ic){
+  let i=0;const draw=()=>{const n=ns[i];V.innerHTML=`<p class="qmeta">숫자 카드 · ${i+1} / ${ns.length}</p><button class="flip" id="fl"><span>${esc(n[0])}</span><span class="big" hidden>${esc(n[1])}</span><span class="hint">눌러서 답 보기 · ${esc(n[2])}</span></button>
+  <div class="row" style="margin-top:12px"><button class="btn ghost" id="nf">헷갈려요</button><button class="btn" id="ny">맞혔어요</button></div>`;
+  $("#fl").onclick=()=>{$("#fl .big").hidden=false};
+  const nx=ok=>{roll();if(ok&&!S.per.nums[n[0]]){S.per.nums[n[0]]=1;add(1,ic)}i++;i<ns.length?draw():next()};$("#nf").onclick=()=>nx(false);$("#ny").onclick=()=>nx(true)};draw();
+}
+function quiz(qs,label,back,wrongMode){
+  if(!qs.length){toast("풀 문제가 없어요");return back?back():home()}
+  let i=0,right=0;
+  const draw=()=>{const q=qs[i],ord=pick(q[4].map((o,k)=>k),9);
+    V.innerHTML=`<div class="bar"><i style="width:${i/qs.length*100}%"></i></div><article class="q"><div class="qmeta"><span class="pill">${esc(uname(q[1]))}</span><span>난이도 ${q[2]}</span><span>${i+1}/${qs.length}</span></div><h3>${esc(q[3])}</h3><div class="opts">${(q[4].length===2?[0,1]:ord).map((k,n)=>`<button data-k="${k}">${n+1}. ${esc(q[4][k])}</button>`).join("")}</div><div id="ex"></div></article>`;
+    V.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{
+      const box=V.querySelector(".opts");if(box.dataset.done)return;box.dataset.done=1;roll();
+      const k=+b.dataset.k,ok=k===q[5],P=S.per;box.querySelector(`[data-k="${q[5]}"]`).classList.add("ok");if(!ok)b.classList.add("no");
+      S.done++;(S.solved||(S.solved={}))[q[0]]=1;P.dQ++;let got=0,again=P.seen[q[0]];P.seen[q[0]]=1;
+      if(ok){right++;if(!again)got=add(wrongMode?2:3,isI(q[1]));if(S.wrong[q[0]]){S.streak[q[0]]=(S.streak[q[0]]||0)+1;if(S.streak[q[0]]>=3){delete S.wrong[q[0]];S.known[q[0]]=q[1];toast("3번 연속 정답! 외움으로 이동")}}}
+      else{S.wrong[q[0]]=q[1];S.streak[q[0]]=0}
+      save();attend();
+      $("#ex").innerHTML=`<div class="exp"><b>${ok?(got?"정답이에요 +"+got+"점":again?"정답 (오늘 이미 점수를 받은 문제)":"정답이에요"):"오답 — 단원별 오답노트에 저장"}</b>${esc(q[6])}<span class="src">근거: ${esc(q[7])}</span></div><button class="btn" id="nq" style="margin-top:12px">${i+1<qs.length?"다음 문제":"결과 보기"}</button>`;
+      $("#nq").onclick=()=>{i++;i<qs.length?draw():done()};$("#nq").focus();
+    })};
+  const done=()=>{V.innerHTML=`<section class="hero"><h2>${esc(label)} 완료</h2><p class="lede">${qs.length}문제 중 ${right}문제 정답</p><div class="stat"><div><b>${S.per.mLaw}</b><span>이번 달 법령 점수</span></div><div><b>${S.per.mIcrp}</b><span>이번 달 ICRP 점수</span></div></div><div class="row" style="margin-top:14px"><button class="btn ghost" id="wr">오답노트</button><button class="btn" id="hm">${back?"돌아가기":"홈으로"}</button></div></section>`;
+    $("#wr").onclick=()=>tab("wrong");$("#hm").onclick=()=>back?back():tab("home")};
+  draw();
+}
+function wrongQuiz(u){quiz(pick(Q.filter(q=>S.wrong[q[0]]===u),999),uname(u)+" 오답",()=>tab("wrong"),true)}
+function wrong(){
+  const by={};Object.values(S.wrong).forEach(u=>by[u]=(by[u]||0)+1);
+  const kn=Object.keys(S.known).length,keys=Object.keys(by);
+  V.innerHTML=`<h2 class="sec" style="margin-top:0">단원별 오답노트</h2>${keys.length?`<ul class="list">${keys.sort((a,b)=>by[b]-by[a]).map(u=>`<li><button data-w="${u}"><span class="t"><b>${esc(uname(u))}</b><span>오답 ${by[u]}개 · 이 단원 오답만 풀기 (정답 +2점)</span></span><span class="pill">${by[u]}</span></button></li>`).join("")}</ul>`:`<p class="lede">아직 틀린 문제가 없어요. 문제를 풀면 틀린 문제가 단원별로 여기에 모입니다.</p>`}
+  <p class="note">같은 문제를 3번 연속 맞히면 "외움"으로 옮겨집니다. 외움 ${kn}개</p>
+  ${keys.length>1?'<button class="btn" id="wa" style="margin-top:12px">전체 오답 한꺼번에 풀기</button>':""}`;
+  V.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>wrongQuiz(b.dataset.w));
+  const wa=$("#wa");if(wa)wa.onclick=()=>quiz(pick(Q.filter(q=>S.wrong[q[0]]),999),"전체 오답",()=>tab("wrong"),true);
+}
+
+let rk={k:"law",p:"m"};
+async function rank(){
+  roll();const P=S.per,key=rk.k+"_"+rk.p+"_"+(rk.p==="m"?P.m:P.w),prev=rk.k+"_w_"+weekId(-7*864e5);
+  V.innerHTML=`<div class="seg" role="group" aria-label="과목"><button data-k="law" aria-pressed="${rk.k==="law"}">법령</button><button data-k="icrp" aria-pressed="${rk.k==="icrp"}">ICRP</button></div>
+  <div class="seg" role="group" aria-label="기간"><button data-p="m" aria-pressed="${rk.p==="m"}">이번 달</button><button data-p="w" aria-pressed="${rk.p==="w"}">이번 주</button></div><div id="rl"><p class="lede">랭킹을 불러오는 중…</p></div>
+  ${S.nick?"":'<button class="btn" id="lg" style="margin-top:12px">로그인하고 랭킹 참여</button>'}
+  <p class="note">월간 랭킹은 매월 1일, 주간 랭킹은 매주 월요일 0시(한국 시간)에 초기화됩니다. 지난 주 1위에게는 왕관 배지가 붙습니다. 점수는 몇 초 뒤 반영됩니다.</p>`;
+  V.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{rk.k=b.dataset.k;rank()});
+  V.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{rk.p=b.dataset.p;rank()});
+  const lg=$("#lg");if(lg)lg.onclick=openLogin;
+  if(S.nick&&Online.timer)await Online.push();
+  try{const [list,pw]=await Promise.all([Online.rank(key),Online.rank(prev).catch(()=>[])]);const crown=pw[0]&&pw[0].n,mi=list.findIndex(r=>r.uid===Online.uid&&S.nick);
+    const el=$("#rl");if(!el)return;
+    el.innerHTML=list.length?`<ol class="rk">${list.slice(0,10).map((r,i)=>`<li class="${i===mi?"me":""}"><span class="n">${i+1}</span><span>${esc(r.n)} ${r.n===crown?`<span class="crown">♛ ${rk.k==="icrp"?"ICRP ":""}주간 1위</span>`:""}${rk.k==="law"&&r.d?`<br><small style="color:var(--mute)">출석 ${r.d}일</small>`:""}</span><span class="s">${(+r.s).toLocaleString()}점</span></li>`).join("")}</ol>${mi>9?`<p class="note">내 순위: ${mi+1}위 · ${list[mi].s}점</p>`:""}`:`<p class="lede">아직 이 기간 기록이 없어요. 첫 1위가 되어 보세요.</p>`;
+    if(Online.state==="denied")el.insertAdjacentHTML("beforeend",`<p class="note">내 점수 저장이 아직 열려 있지 않아요(관리자 설정 중).</p>`);
+  }catch(e){const el=$("#rl");if(el)el.innerHTML=`<p class="lede">랭킹을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.</p>`}
+}
+
+function icrp(){
+  V.innerHTML=`<section class="hero"><h2>ICRP 문제 · 60·103</h2><p class="lede">ICRP 60은 103으로 대체된 권고입니다. 점수는 법령과 따로 쌓입니다.</p>
+  <div class="row"><button class="btn ghost" id="cm">60 vs 103 비교</button><button class="btn" id="nm">숫자 카드</button></div></section><div id="ul"></div>`;
+  const ul=$("#ul");ul.innerHTML=`<h2 class="sec">단원</h2><ul class="list">${Object.keys(UI).map(u=>{const n=Q.filter(q=>q[1]===u).length;return `<li><button data-u="${u}"><span class="t"><b>${esc(UI[u])}</b><span>${n?`${n}문제`:"준비 중"} · 목표 ${TOTAL[u]}문제</span></span>${n?'<span class="pill">풀기</span>':""}</button></li>`}).join("")}</ul>`;
+  ul.querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>{const qs=Q.filter(q=>q[1]===b.dataset.u);qs.length?quiz(order(qs),UI[b.dataset.u],icrp):toast("이 단원 문제는 곧 추가됩니다")});
+  $("#nm").onclick=()=>numCards(NUMS_I,icrp,true);
+  $("#cm").onclick=()=>{V.innerHTML=`<button class="back" id="bk">← ICRP</button><h2 class="sec" style="margin-top:0">60 vs 103 비교 카드</h2>
+  <table class="cmp"><thead><tr><th>주제</th><th>ICRP 60 (1990)</th><th>ICRP 103 (2007)</th></tr></thead><tbody>
+  <tr><td>접근 방식</td><td>행위와 개입으로 나눈 과정 기반</td><td>계획·비상·기존 피폭상황 기반</td></tr>
+  <tr><td>기본 원칙</td><td>정당화·최적화·선량한도</td><td>3원칙 유지, 최적화를 더 강조</td></tr>
+  <tr><td>최적화 도구</td><td>—</td><td>계획: 선량·위험 제약치 / 비상·기존: 참조준위</td></tr>
+  <tr><td>개인 선량한도</td><td>직무피폭 한도 크게 축소</td><td>계획피폭상황에서 기존 한도 유지</td></tr>
+  <tr><td>가중치</td><td>표 S-1, S-2</td><td>방사선가중치·조직가중치 일부 갱신</td></tr></tbody></table>
+  <p class="note">용어 주의: 60 번역본의 "직업상 피폭"은 현행 "직무피폭", "방사선 가중계수"는 현행 "방사선가중치"입니다.</p>`;$("#bk").onclick=icrp};
+}
+
+const VIEWS={home,units:()=>unitList(U,"원자력관계법령 문제 · 기술기준 규칙"),icrp,rank,wrong};
+function tab(t){document.querySelectorAll(".tabs button").forEach(b=>{if(b.dataset.t===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});VIEWS[t]();window.scrollTo(0,0)}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>tab(b.dataset.t));
+const cur=()=>document.querySelector(".tabs [aria-current]")?.dataset.t||"home";
+
+const dlg=$("#login");
+function openLogin(){$("#nick").value=S.nick||"";$("#pin").value="";$("#lerr").textContent="";$("#lout").hidden=!S.nick;try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}}
+$("#who").onclick=openLogin;$("#lclose").onclick=()=>dlg.close();
+$("#lout").onclick=()=>{Online.logout();S=blank();roll();save();who();dlg.close();toast("로그아웃했어요");tab(cur())};
+$("#lf").onsubmit=async e=>{e.preventDefault();const n=$("#nick").value.trim(),p=$("#pin").value,flat=n.toLowerCase().replace(/[\s_\-.~!@#$%^&*()]/g,"").replace(/(.)\1+/g,"$1");
+  let m="";if(n.length<2||n.length>10)m="닉네임은 2~10자로 정해 주세요.";else if(!/^[가-힣a-zA-Z0-9]+$/.test(n))m="한글·영문·숫자만 쓸 수 있어요.";else if(BANNED.some(w=>flat.includes(w)))m="사용할 수 없는 단어가 들어 있어요.";else if(!/^\d{6}$/.test(p))m="PIN은 숫자 6자리예요.";
+  if(m){$("#lerr").textContent=m;return}
+  $("#lerr").textContent="확인 중…";
+  try{const r=await Online.login(n,p);let srv=null;try{srv=await Online.getUser()}catch(e){}
+    if(srv&&r==="old"){S=Object.assign(blank(),srv)}S.nick=n;roll();try{localStorage.setItem("rild",JSON.stringify(S))}catch(e){}
+    await Online.push();who();dlg.close();toast(r==="new"?n+"님, 가입을 환영해요":n+"님, 다시 오셨네요");tab(cur())}
+  catch(err){$("#lerr").textContent=err.message==="BADPIN"?"PIN이 틀렸거나 이미 다른 사람이 쓰는 닉네임이에요.":/TOO_MANY/.test(err.message)?"시도가 너무 많아요. 잠시 후 다시 해 주세요.":"인터넷 연결을 확인해 주세요."}};
+
+views();who();tab("home");
+if(S.nick&&AUTH.ref)Online.push();
+}
+</script>
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
+</body>
+</html>

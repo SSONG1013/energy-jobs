@@ -1,0 +1,18 @@
+{
+  "id": "./ri-law.html",
+  "name": "RI 법령 데일리",
+  "short_name": "RI 법령",
+  "description": "방사성동위원소취급자 일반면허(RI) 원자력관계법령 · ICRP 하루 10분 공부",
+  "start_url": "./ri-law.html?utm=app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffd21f",
+  "theme_color": "#ffd21f",
+  "lang": "ko",
+  "icons": [
+    {"src": "icons/ri-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/ri-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/ri-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
