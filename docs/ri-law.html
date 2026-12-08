@@ -119,6 +119,7 @@ main{flex:1;padding:18px 18px 8px}
 .rk .n{font:700 17px "IBM Plex Sans KR";text-align:center}.rk .s{font-weight:700;white-space:nowrap}
 .rk li.me{background:var(--acc2);border-radius:12px;border-bottom:0;padding-inline:8px}
 .crown{color:#d79b00;font-size:13px;font-weight:700;white-space:nowrap}
+.cg{margin:10px 0;background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line)}.cg summary{display:flex;justify-content:space-between;padding:12px 14px;cursor:pointer;list-style:none}.cg summary::-webkit-details-marker{display:none}.cg summary span{color:var(--muted,#888);font-size:13px}.cg .cmp{border-radius:0}.cmp td small{display:block;font-size:11px;opacity:.6;margin-top:3px}
 .cmp{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:14px;overflow:hidden}
 .cmp th,.cmp td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
 .cmp th{background:var(--app);font-size:13px}
@@ -218,6 +219,42 @@ const CARDS=[
 ["u9","제99조·제100조 운반물 기준","외부표면 시간당 2 mSv(전용운반 10 mSv), 1 m 지점 0.1 mSv.","제거성 표면오염도: 베타·감마 4 Bq/cm², 그 외 알파 0.4 Bq/cm² (300 cm² 평균)."]
 ];
 const NUMS=[["방사선관리구역 외부방사선량률 기준","1주당 400 μSv","제3조"],["관리구역 반출 물품 표면오염도","허용표면오염도의 1/10","제3조"],["사용시설 밖 RT 선원 한도","Ir-192 0.74 TBq","제57조"],["두께 20 mm 이하 배관 RT 선원","Se-75 2.22 TBq","제57조"],["운반물 외부표면 / 1 m","2 mSv/h / 0.1 mSv/h","제99조"],["베타·감마 제거성 표면오염도","4 Bq/cm²","제100조"],["그 외 알파방출체 제거성 표면오염도","0.4 Bq/cm²","제100조"],["운반지수 한도 (전용운반 제외)","10","제102조"],["핵임계안전지수 한도 (전용운반 제외)","50","제102조"],["운반 중 사람이 승차하는 위치","0.02 mSv/h","제108조"],["다른 화물과 함께 운반 불가 열방출률","15 W/m² 초과","제108조"],["핵연료물질 케이브 외측 차폐 기준","1주당 1 mSv 이하","제5조"],["상시 부압 유지 플루토늄량","100 g 초과","제5조"],["핵원료물질 용기 표면 / 1 m","2 mSv/h / 0.1 mSv/h","제14조"],["핵연료물질 운반용기 외접 직방체 각 변","10 cm 이상","제9조"],["B(U)형 등 운반 인원","항상 2인 이상","제113조"]];
+const CMP=[
+["A. 체계와 개념",[
+["체계를 나누는 방식","행위와 개입으로 나눈 과정 기반","계획·비상·기존 피폭상황 기반","103 5장"],
+["기본 원칙","정당화·최적화·선량한도","3원칙 유지, 최적화를 더 강조","103 5장"],
+["최적화를 제한하는 기준","선량제약치(선원 중심), 잠재피폭에는 리스크제약치","계획: 선량·위험 제약치 / 비상·기존: 참조준위","60 S21 · 103 5.9절"],
+["비상 기준값이 뜻하는 선량","회피선량(개입준위)","잔여선량(참조준위)","103 300항"],
+["공중 방호의 기준 집단","임계집단(가장 높게 피폭되는 균질 집단)의 평균선량","대표인(높게 피폭되는 사람을 대표)","60 S38 · 103 259항"],
+["방호 대상","인간의 방호만 다룸","8장 환경보호 신설, 참조동식물 도입","60 S1 · 103 8장"],
+["집단선량의 쓰임","피폭의 총 영향을 대표하는 양","최적화 도구일 뿐, 역학연구·위험 예측에는 부적합","60 S3 · 103 161항"]]],
+["B. 선량 계산(가중치)",[
+["광자·전자·알파 방사선가중치","1 · 1 · 20","1 · 1 · 20 (같음)","103 표2"],
+["양성자 방사선가중치","5 (2 MeV 초과)","2 (하전 파이온 포함)","60 표S-1 · 103 표2"],
+["중성자 방사선가중치","에너지 구간별 계단값 5·10·20·10·5","에너지에 따른 연속 함수","60 표S-1 · 103 표2"],
+["생식선 조직가중치","0.20","0.08","103 표3"],
+["유방 조직가중치","0.05","0.12","103 표3"],
+["방광·식도·간·갑상선","0.05","0.04","103 표3"],
+["그대로인 조직가중치","골수·결장·폐·위 0.12, 뼈표면·피부 0.01","값은 같음, 뇌·침샘 0.01 새로 추가","103 표3"],
+["나머지(잔여) 조직","0.05, 10개 조직, 분할규칙 적용","0.12, 성별 13개 조직의 산술평균, 분할규칙 폐지(덧셈 가능)","60 표S-2 · 103 128항"],
+["유효선량 계산","남녀 같은 수의 기준집단 가중치를 그대로 적용","남녀 기준 모의체로 각각 계산 후 성별 평균","103 그림2"]]],
+["C. 생물학적 영향과 위험",[
+["위해를 계산하는 기초","치사암 위험 + 비치사암·수명손실 가중","암 발생률 + 치사율·생활장애 가중","103 84항"],
+["암 위해 계수 (×10⁻²/Sv)","전체 집단 6.0 · 성인 4.8","전체 집단 5.5 · 성인 4.1","103 표1"],
+["유전영향 계수 (×10⁻²/Sv)","전체 집단 1.3 · 성인 0.8 (모든 세대)","전체 집단 0.2 · 성인 0.1 (2세대까지)","103 표1 · 79항"],
+["위해 계수 합계 (×10⁻²/Sv)","7.3 / 5.6","5.7 / 4.2","103 표1"],
+["치사암 명목계수","전체 집단 5.0 · 작업자 4.0 (×10⁻²/Sv)","이 지표 대신 위해조정 계수 사용","60 표B"],
+["DDREF","2","2 (유지)","103 표1"],
+["결정론적 영향의 용어","결정론적 영향('비확률적 영향'을 대체)","결정론적 영향(유해한 조직반응)","103 55~56항"],
+["태내 피폭","기형: 100 mGy 미만 위험 없음 · 중증 정신지체 문턱 최소 300 mGy","같음 (103이 60 판단과 일치한다고 명시)","103 95~96항"]]],
+["D. 기준값 (103 표8 비교)",[
+["직무·공중 선량한도","직무 5년 평균 연 20 mSv(한 해 50 이하), 수정체 150·피부 500·손발 500 mSv / 공중 1 mSv(수정체 15, 피부 50)","모두 같음 (계획피폭상황)","103 표8"],
+["임신한 작업자","남은 임신기간 복부 표면 2 mSv 또는 섭취 1 mSv","남은 임신기간 배아·태아 1 mSv","103 표8"],
+["비상 작업자","인명구조 제한 없음, 기타 비상 구조 약 500 mSv(피부 약 5 Sv)","인명구조 제한 없음(구조자 위험보다 다른 사람의 편익이 클 때), 기타 1000 또는 500 mSv, 그 외 100 mSv 이하","103 표8"],
+["비상 시 공중","조치별 개입준위: 대피 2일 5~50 · 일시 소개 1주 50~500 · 영구 이주 첫해 100 또는 1000 mSv · 안정옥소 갑상선 50~500 mSv","참조준위 연간 20~100 mSv","103 표8"],
+["라돈","조치준위 연 3~10 mSv (가정 200~600, 직장 500~1500 Bq/m³)","참조준위 연 10 mSv 미만 (가정 600, 직장 1500 Bq/m³ 미만)","103 표8"],
+["기존 피폭(NORM·잔류물)","개입: 연 약 10 mSv 미만 정당화 안 됨, 초과 시 정당화 가능, 연 100 mSv까지는 거의 모든 경우 정당","참조준위 연 1~20 mSv","103 표8"],
+["같은 값으로 남은 것","직무 선량제약치 연 20 이하 · 폐기물 처분 0.3 이하 · 위안자·간병인 치료 1건당 5 · 의생명연구 자원자 4단계(0.1·1·10 mSv)","같음 + 장수명 핵종의 장기 성분 연 0.1 mSv 이하","103 표8"]]]];
 const NUMS_I=[["ICRP 60 알파입자 방사선가중치","20","표 S-1"],["ICRP 60 생식선 조직가중치","0.20","표 S-2"],["ICRP 60 명목확률계수 성인작업자 / 전 집단","5.6 / 7.3 (×10⁻²/Sv)","표 S-3"],["ICRP 60 DDREF","2","S9"]];
 const BANNED=["관리자","운영자","운영진","admin","ssong","시발","씨발","ㅅㅂ","병신","ㅂㅅ","개새","좆","존나","섹스","fuck","shit","sex","니애미","느금"];
 
@@ -394,14 +431,10 @@ function icrp(){
   const ul=$("#ul");ul.innerHTML=`<h2 class="sec">단원</h2><ul class="list">${Object.keys(UI).map(u=>{const n=Q.filter(q=>q[1]===u).length;return `<li><button data-u="${u}"><span class="t"><b>${esc(UI[u])}</b><span>${n?`${n}문제`:"준비 중"} · 목표 ${TOTAL[u]}문제</span></span>${n?'<span class="pill">풀기</span>':""}</button></li>`}).join("")}</ul>`;
   ul.querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>{const qs=Q.filter(q=>q[1]===b.dataset.u);qs.length?quiz(order(qs),UI[b.dataset.u],icrp):toast("이 단원 문제는 곧 추가됩니다")});
   $("#nm").onclick=()=>numCards(NUMS_I,icrp,true);
-  $("#cm").onclick=()=>{V.innerHTML=`<button class="back" id="bk">← ICRP</button><h2 class="sec" style="margin-top:0">60 vs 103 비교 카드</h2>
-  <table class="cmp"><thead><tr><th>주제</th><th>ICRP 60 (1990)</th><th>ICRP 103 (2007)</th></tr></thead><tbody>
-  <tr><td>접근 방식</td><td>행위와 개입으로 나눈 과정 기반</td><td>계획·비상·기존 피폭상황 기반</td></tr>
-  <tr><td>기본 원칙</td><td>정당화·최적화·선량한도</td><td>3원칙 유지, 최적화를 더 강조</td></tr>
-  <tr><td>최적화 도구</td><td>—</td><td>계획: 선량·위험 제약치 / 비상·기존: 참조준위</td></tr>
-  <tr><td>개인 선량한도</td><td>직무피폭 한도 크게 축소</td><td>계획피폭상황에서 기존 한도 유지</td></tr>
-  <tr><td>가중치</td><td>표 S-1, S-2</td><td>방사선가중치·조직가중치 일부 갱신</td></tr></tbody></table>
-  <p class="note">용어 주의: 60 번역본의 "직업상 피폭"은 현행 "직무피폭", "방사선 가중계수"는 현행 "방사선가중치"입니다.</p>`;$("#bk").onclick=icrp};
+  $("#cm").onclick=()=>{V.innerHTML=`<button class="back" id="bk">← ICRP</button><h2 class="sec" style="margin-top:0">60 vs 103 비교 카드 <span class="note" style="font-weight:400">${CMP.reduce((n,g)=>n+g[1].length,0)}개</span></h2>
+  <p class="note" style="margin-top:0">ICRP 60(1990)과 103(2007) 원문을 대조해 정리했어요. 60 칸은 1990년 권고와 후속 간행물(ICRP 63·65·96 등)을 포함합니다. 묶음을 눌러 펼치세요.</p>
+  ${CMP.map((g,i)=>`<details class="cg"${i?"":" open"}><summary><b>${esc(g[0])}</b><span>${g[1].length}개</span></summary><table class="cmp"><thead><tr><th>주제</th><th>ICRP 60</th><th>ICRP 103</th></tr></thead><tbody>${g[1].map(r=>`<tr><td><b>${esc(r[0])}</b>${r[3]?`<small>${esc(r[3])}</small>`:""}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</tbody></table></details>`).join("")}
+  <p class="note">용어 주의: 60 번역본의 "직업상 피폭"은 현행 "직무피폭", "방사선 가중계수"는 현행 "방사선가중치"입니다. 의료피폭은 두 권고 모두 환자에게 선량한도를 적용하지 않고, 103은 진단참조준위(DRL) 사용을 강조합니다.</p>`;$("#bk").onclick=icrp};
 }
 
 
