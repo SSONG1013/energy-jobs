@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14213d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="에너지 채용">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>원자력·방사선 대학원·연구실 안내 | 방사선·원자력·비파괴검사 채용공고</title>
 <meta name="description" content="국내 원자력·방사선 관련 대학원 학과와 연구 분야, 풀타임·파트타임·학연·UST 과정을 한눈에 정리했습니다.">
 <meta name="keywords" content="방사선 채용, 원자력 채용, 방사선안전관리자 채용, 비파괴검사 채용, 방사선 안전 채용공고, 원자력 공기업 채용, 방사선 취업, 원자력 취업, 방사선 대학원, 원자력 뉴스">
@@ -222,5 +229,6 @@ Promise.all([fetch("data/labs.json?"+Date.now()).then(r=>r.json()),fetch("data/l
   DATA=d.institutions||[];STATUS=st.links||{};$("updated").textContent=d.updated||"–";init();
 }).catch(()=>{$("panel").innerHTML='<div class="empty">데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</div>'});
 </script>
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 </body>
 </html>

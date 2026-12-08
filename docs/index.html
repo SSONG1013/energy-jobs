@@ -3,6 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14213d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="에너지 채용">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>방사선·원자력·비파괴검사 채용공고 모음 | 매일 3회 업데이트</title>
 <meta name="description" content="방사선 안전·원자력·비파괴검사 분야 공공기관·공기업·대기업·민간기업 채용공고를 매일 오전 8시, 오후 1시, 오후 6시에 모아 보여주는 비영리 공유 사이트입니다.">
 <meta name="keywords" content="방사선 채용, 원자력 채용, 방사선안전관리자 채용, 비파괴검사 채용, 방사선 안전 채용공고, 원자력 공기업 채용, 방사선 취업, 원자력 취업, 방사선 대학원, 원자력 뉴스">
@@ -519,5 +526,19 @@ const FB = {projectId:"ssongproject1", apiKey:"AIzaSyDG37TZIbNhpFdZQJ8Om5RaO0Lzt
   load();
 })();
 </script>
+<section id="appInstall" style="max-width:1100px;margin:18px auto;padding:12px 14px;font-size:13px;color:#33415c;background:#fff;border:1px solid #e3e7ee;border-radius:12px">
+  <b>📱 앱처럼 설치하기</b> <button id="installBtn" type="button" hidden style="margin-left:8px;padding:5px 12px;border:0;border-radius:8px;background:#14213d;color:#fff;font-weight:700;cursor:pointer">설치</button>
+  <div style="margin-top:6px;line-height:1.6">
+    <b>아이폰(Safari)</b>: 하단 공유 버튼 → <b>홈 화면에 추가</b><br>
+    <b>안드로이드(Chrome)</b>: 오른쪽 위 ⋮ → <b>앱 설치</b> (또는 위 설치 버튼)
+  </div>
+</section>
+<script>
+(()=>{let p=null;const b=document.getElementById("installBtn");
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();p=e;if(b)b.hidden=false;});
+if(b)b.addEventListener("click",async()=>{if(!p)return;p.prompt();await p.userChoice;p=null;b.hidden=true;});
+if(matchMedia("(display-mode: standalone)").matches||navigator.standalone){const s=document.getElementById("appInstall");if(s)s.hidden=true;}})();
+</script>
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 </body>
 </html>

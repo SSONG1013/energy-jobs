@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14213d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="에너지 채용">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>원자력·방사선 교육용 게임 | ALARA RPG · 72시간 · 방사선원 찾기</title>
 <meta name="description" content="방사선안전관리자 선택형 RPG(ALARA), 원전 사고 대응 교육 RPG(72시간 – 그날의 방호복), 1인칭 방사선원 찾기 게임으로 방사선 안전을 재미있게 배워 보세요.">
 <meta name="keywords" content="방사선 채용, 원자력 채용, 방사선안전관리자 채용, 비파괴검사 채용, 방사선 안전 채용공고, 원자력 공기업 채용, 방사선 취업, 원자력 취업, 방사선 대학원, 원자력 뉴스">
@@ -302,5 +309,6 @@ new MutationObserver(function(){ if(on&&!$("lbBody").querySelector("[data-g72]")
 setInterval(function(){ try{ if(on&&fr.contentDocument&&fr.contentDocument.body){ var h=fr.contentDocument.documentElement.scrollHeight; if(Math.abs(fr.offsetHeight-h)>4) fr.style.height=h+"px"; } }catch(e){} },500);
 if(location.hash==="#72") show();
 })()</script>
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 </body>
 </html>
