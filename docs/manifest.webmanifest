@@ -1,6 +1,6 @@
 {
-  "name": "방사선·원자력·비파괴검사 채용공고",
-  "short_name": "에너지 채용",
+  "name": "원자력/방사선 채용 앱",
+  "short_name": "원자력/방사선 채용",
   "description": "방사선 안전·원자력·비파괴검사 채용공고 모음 (매일 3회 자동 업데이트)",
   "start_url": "./index.html?utm=app",
   "scope": "./",

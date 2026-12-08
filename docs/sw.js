@@ -1,5 +1,5 @@
 // 네트워크 우선(항상 최신 공고) + 오프라인일 때만 마지막 저장본 표시
-const CACHE = "energy-jobs-v1";
+const CACHE = "energy-jobs-v2";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())
