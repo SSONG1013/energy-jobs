@@ -554,11 +554,18 @@ if(matchMedia("(display-mode: standalone)").matches||navigator.standalone){const
   const KEY="ej_install_dismissed";
   const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
   const dismissed=()=>{const t=+ls.get(KEY)||0; return Date.now()-t < 7*864e5;};
-  if(standalone || dismissed()) return;
+  if(standalone) return;
+  if(dismissed() && !/KAKAOTALK/i.test(navigator.userAgent)) return;
   const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua), safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|KAKAOTALK|NAVER|Instagram|FBAN/.test(ua);
   const msg=document.getElementById("installMsg"), go=document.getElementById("installGo");
   let ev=null;
   document.getElementById("installLater").onclick=()=>{ls.set(KEY,Date.now());pop.hidden=true;};
+  if(/KAKAOTALK/i.test(ua)){   // 카카오톡 인앱 브라우저는 앱 설치가 막혀 있어 기본 브라우저(Safari/Chrome)로 넘김
+    msg.innerHTML = "카카오톡 안에서는 설치할 수 없어요. 아래 버튼을 누르면 "+(ios?"<b>Safari</b>":"<b>Chrome</b>")+"로 열리고, 거기서 바로 설치할 수 있어요.";
+    go.textContent="브라우저로 열기";
+    go.onclick=()=>{ location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href.split("#")[0]); };
+    pop.hidden=false; return;
+  }
   if(ios){
     msg.innerHTML = safari
       ? "하단 <b>공유 버튼(□↑)</b> → <b>홈 화면에 추가</b>를 누르면 앱처럼 설치됩니다."
