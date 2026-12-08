@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent / "docs" / "data"
 RULE = json.loads((ROOT / "ri-rule.json").read_text(encoding="utf-8"))["arts"]
 Q = json.loads((ROOT / "ri-questions.json").read_text(encoding="utf-8"))
 txt = {a["no"]: (a["t"] + " " + " ".join(a["p"])).replace(" ", "") for a in RULE}
-UNITS = {"u%d" % i for i in range(1, 11)} | {"i60a", "i60b", "i60c", "i60d", "i103a", "i103b", "i103c", "i103d", "i103e", "i103f"}
+UNITS = {"u%d" % i for i in range(1, 11) if i != 2} | {"i60a", "i60b", "i60c", "i60d", "i103a", "i103b", "i103c", "i103d", "i103e", "i103f"}
 
 EXEMPT = {"L114"}  # 단위 환산 문제 등 숫자 검사 예외
 err = []
@@ -28,6 +28,7 @@ for q in Q:
     if i in ids: err.append(f"{i}: id 중복")
     ids.add(i)
     if u not in UNITS: err.append(f"{i}: 단원 {u} 없음")
+    if u.startswith("u") and any(4 <= int(n) <= 15 for n in re.findall(r"제(\d+)조", str(q[7]))): err.append(f"{i}: 제2장(제4~15조) 근거는 출제 제외")
     if d not in ("하", "중", "상"): err.append(f"{i}: 난이도 {d}")
     if len(o) not in (2, 4) or not (0 <= a < len(o)): err.append(f"{i}: 보기/정답 범위")
     if len(set(o)) != len(o): err.append(f"{i}: 보기 중복")
