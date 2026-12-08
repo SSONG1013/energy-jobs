@@ -290,7 +290,7 @@ function pick(a,n){const c=a.slice();for(let i=c.length-1;i>0;i--){const j=Math.
 function order(qs){const solved=S.solved||(S.solved={});const a=pick(qs.filter(q=>!solved[q[0]]),999),b=pick(qs.filter(q=>S.wrong[q[0]]),999),c=pick(qs.filter(q=>solved[q[0]]&&!S.wrong[q[0]]&&!S.known[q[0]]),999);return [...a,...b,...c]}
 
 function home(){
-  roll();const P=S.per,lawQ=Q.filter(q=>!isI(q[1])).length,wn=Object.keys(S.wrong).length;
+  roll();const P=S.per,lawQ=Q.filter(q=>!isI(q[1])).length,wn=Object.keys(S.wrong).length,kn=Object.keys(S.known).length,solvedN=Object.keys(S.solved||{}).length;
   const weak=Object.entries(Object.values(S.wrong).reduce((a,u)=>(a[u]=(a[u]||0)+1,a),{})).sort((a,b)=>b[1]-a[1])[0];
   V.innerHTML=`<section class="hero"><h2>오늘의 학습</h2><p class="lede">조문 → 숫자 → 문제 → 틀린 것만 다시</p>
   <div class="today"><div><b>10</b><span>조문 카드</span></div><div><b>10</b><span>숫자 카드</span></div><div><b>20</b><span>문제</span></div></div>
@@ -300,7 +300,9 @@ function home(){
   ${weak?`<h2 class="sec">약한 단원</h2><ul class="list"><li><button data-wu="${weak[0]}"><span class="t"><b>${esc(uname(weak[0]))}</b><span>오답 ${weak[1]}개 · 오답만 다시 풀기</span></span><span class="pill">추천</span></button></li></ul>`:""}
   ${S.nick?"":`<button class="btn ghost" id="lg" style="margin-top:14px">로그인하고 랭킹 참여하기</button>`}
   ${matchMedia("(display-mode: standalone)").matches||navigator.standalone?"":`<a class="btn ghost" href="./ri-install.html" style="margin-top:8px;text-decoration:none">휴대폰 홈 화면에 앱으로 설치하기</a>`}
-  <p class="note">지금은 법령 ${lawQ}문제 · ICRP ${Q.length-lawQ}문제가 들어 있고, 법령 5,000 · ICRP 350문제까지 계속 추가됩니다. 하루 문제 10개를 풀면 출석입니다. 남은 오답 ${wn}개.</p>`;
+  <h2 class="sec">앱 현황</h2>
+  <div class="stat"><div><b>${lawQ.toLocaleString()}</b><span>법령 문제 (목표 5,000)</span></div><div><b>${(Q.length-lawQ).toLocaleString()}</b><span>ICRP 문제 (목표 350)</span></div><div><b>${solvedN}</b><span>내가 푼 문제</span></div><div><b>${wn} / ${kn}</b><span>남은 오답 / 외움</span></div></div>
+  <p class="note">법령 문제는 「방사선 안전관리 등의 기술기준에 관한 규칙」 10개 단원, ICRP 문제는 ICRP 60·103 10개 단원에서 냈고, 원문 탭에서 규칙 181개 조문을 볼 수 있어요. 오늘 분량은 조문 카드 10 · 숫자 카드 10 · 문제 20이고, 하루 문제 10개 이상 풀면 출석(+5점)이에요. 문제는 계속 추가됩니다.</p>`;
   $("#go").onclick=()=>studyCards(pick(CARDS,10),()=>numCards(pick(NUMS,10),()=>quiz(order(Q.filter(q=>!isI(q[1]))).slice(0,20),"오늘 분량")));
   const w=V.querySelector("[data-wu]");if(w)w.onclick=()=>wrongQuiz(w.dataset.wu);
   const lg=$("#lg");if(lg)lg.onclick=openLogin;
