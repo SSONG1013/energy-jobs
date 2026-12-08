@@ -539,6 +539,41 @@ addEventListener("beforeinstallprompt",e=>{e.preventDefault();p=e;if(b)b.hidden=
 if(b)b.addEventListener("click",async()=>{if(!p)return;p.prompt();await p.userChoice;p=null;b.hidden=true;});
 if(matchMedia("(display-mode: standalone)").matches||navigator.standalone){const s=document.getElementById("appInstall");if(s)s.hidden=true;}})();
 </script>
+<div id="installPop" hidden style="position:fixed;left:10px;right:10px;bottom:10px;z-index:50;max-width:480px;margin:0 auto;background:#14213d;color:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:14px;line-height:1.55">
+  <div style="font-weight:800;margin-bottom:4px">📱 앱으로 설치하고 편하게 보세요</div>
+  <div id="installMsg" style="color:#d6deee"></div>
+  <div style="display:flex;gap:8px;margin-top:10px;justify-content:flex-end">
+    <button id="installLater" type="button" style="padding:8px 14px;border:1px solid #6b7a99;border-radius:8px;background:transparent;color:#fff;cursor:pointer">나중에</button>
+    <button id="installGo" type="button" style="padding:8px 16px;border:0;border-radius:8px;background:#fca311;color:#3b2d00;font-weight:800;cursor:pointer">설치하기</button>
+  </div>
+</div>
+<script>
+(()=>{
+  const pop=document.getElementById("installPop"); if(!pop) return;
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  const KEY="ej_install_dismissed";
+  const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+  const dismissed=()=>{const t=+ls.get(KEY)||0; return Date.now()-t < 7*864e5;};
+  if(standalone || dismissed()) return;
+  const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua), safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|KAKAOTALK|NAVER|Instagram|FBAN/.test(ua);
+  const msg=document.getElementById("installMsg"), go=document.getElementById("installGo");
+  let ev=null;
+  document.getElementById("installLater").onclick=()=>{ls.set(KEY,Date.now());pop.hidden=true;};
+  if(ios){
+    msg.innerHTML = safari
+      ? "하단 <b>공유 버튼(□↑)</b> → <b>홈 화면에 추가</b>를 누르면 앱처럼 설치됩니다."
+      : "아이폰은 <b>Safari</b>에서만 설치할 수 있어요. 이 링크를 Safari로 열어 <b>공유 버튼 → 홈 화면에 추가</b>를 눌러 주세요.";
+    go.textContent="확인"; go.onclick=()=>{ls.set(KEY,Date.now());pop.hidden=true;};
+    setTimeout(()=>pop.hidden=false,1500);
+  }else{
+    addEventListener("beforeinstallprompt",e=>{e.preventDefault();ev=e;
+      msg.textContent="버튼 한 번으로 홈 화면에 설치됩니다. 매일 3회 갱신되는 최신 공고를 바로 확인하세요.";
+      setTimeout(()=>pop.hidden=false,1500);});
+    go.onclick=async()=>{if(!ev)return;ev.prompt();await ev.userChoice;ev=null;pop.hidden=true;};
+    addEventListener("appinstalled",()=>{pop.hidden=true;});
+  }
+})();
+</script>
 <script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 </body>
 </html>
