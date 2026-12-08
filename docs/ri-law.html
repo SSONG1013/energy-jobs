@@ -458,6 +458,7 @@ $("#lf").onsubmit=async e=>{e.preventDefault();const n=$("#nick").value.trim(),p
   catch(err){$("#lerr").textContent=err.message==="BADPIN"?"PIN이 틀렸거나 이미 다른 사람이 쓰는 닉네임이에요.":/TOO_MANY/.test(err.message)?"시도가 너무 많아요. 잠시 후 다시 해 주세요.":"인터넷 연결을 확인해 주세요."}};
 
 views();who();tab("home");
+fetch("./data/ri-questions.json").then(r=>r.json()).then(a=>{const have=new Set(Q.map(q=>q[0]));a.forEach(q=>{if(!have.has(q[0]))Q.push(q)});if(!$("#sheet")&&!V.querySelector(".q"))tab(cur())}).catch(()=>{});
 if(S.nick&&AUTH.ref)Online.push();
 }
 </script>
