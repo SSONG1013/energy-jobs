@@ -17,6 +17,11 @@
   p{color:#d6deee;font-size:14px;line-height:1.7;margin:6px 0}
   button,a.btn{display:block;width:100%;box-sizing:border-box;margin-top:18px;padding:15px;border:0;border-radius:12px;background:#fca311;color:#3b2d00;font-size:17px;font-weight:800;text-decoration:none;cursor:pointer}
   a.sub{display:block;margin-top:14px;color:#9fb0cf;font-size:13px}
+  .how{margin-top:22px;text-align:left}
+  .step{background:#1c2c52;border:1px solid #2c3f6e;border-radius:12px;padding:12px 14px;margin-top:10px}
+  .step.me{border-color:#fca311;box-shadow:0 0 0 2px rgba(252,163,17,.25)}
+  .step b.t{display:block;font-size:15px;margin-bottom:4px}
+  .step p{margin:2px 0;font-size:13px}
   .ai{margin-top:22px;font-size:11px;color:#8d9bb8}
 </style>
 </head>
@@ -27,6 +32,11 @@
   <p>방사선 안전 · 원자력 · 비파괴검사<br>채용공고를 매일 3회 자동으로 확인하세요.</p>
   <p id="msg"></p>
   <button id="go" type="button" hidden>앱 설치하기</button>
+  <div class="how">
+    <div class="step" id="stA"><b class="t">🤖 안드로이드</b><p>위의 큰 <b>앱 설치하기</b> 버튼을 누르면 설치됩니다.<br>(버튼이 안 보이면 Chrome 메뉴 ⋮ → <b>앱 설치</b>)</p></div>
+    <div class="step" id="stI"><b class="t">🍎 아이폰</b><p><b>Safari</b>에서 하단 <b>공유 버튼(□↑)</b> → <b>홈 화면에 추가</b>를 누르세요.<br>(카카오톡에서 열었다면 Safari로 열어 주세요)</p></div>
+    <div class="step"><b class="t">👀 설치 없이 보려면</b><p>아래 <b>설치 없이 바로 보기</b> 링크로 사이트에 바로 들어갈 수 있습니다.</p></div>
+  </div>
   <a class="sub" href="index.html">설치 없이 바로 보기 →</a>
   <div class="ai">해당 사이트는 AI를 기반으로 검색된 자료입니다. 참고자료만으로 활용하시길 바랍니다.</div>
 </div>
@@ -35,6 +45,7 @@
   const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua);
   const safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|KAKAOTALK|NAVER|Instagram|FBAN|Line/i.test(ua);
   const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+  document.getElementById(ios?"stI":"stA").classList.add("me");
   const msg=document.getElementById("msg"), go=document.getElementById("go");
   const href=location.href.split("#")[0];
   if(standalone){ location.replace("index.html"); return; }
