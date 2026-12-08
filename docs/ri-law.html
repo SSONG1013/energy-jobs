@@ -119,6 +119,9 @@ main{flex:1;padding:18px 18px 8px}
 .rk .n{font:700 17px "IBM Plex Sans KR";text-align:center}.rk .s{font-weight:700;white-space:nowrap}
 .rk li.me{background:var(--acc2);border-radius:12px;border-bottom:0;padding-inline:8px}
 .crown{color:#d79b00;font-size:13px;font-weight:700;white-space:nowrap}
+.sec2{font-size:15px;margin:14px 0 8px}.tbtns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tbtns button{display:flex;flex-direction:column;gap:3px;align-items:flex-start;text-align:left;background:var(--ink);color:var(--app);border:0;border-radius:14px;padding:12px 10px;min-height:64px;font-family:inherit;cursor:pointer}.tbtns b{font-size:14px}.tbtns small{font-size:11px;opacity:.75}
+.slide .kk{font-size:12px;color:var(--mute);font-weight:700}.tb{width:100%;border-collapse:collapse;font-size:14px}.tb th,.tb td{border-bottom:1px solid var(--line);padding:8px 7px;text-align:left;vertical-align:middle}.tb th{font-size:12px;background:var(--app)}.tb .h6,.tb .h3,.tb .v6,.tb .v3,.tb .d,.tb.c td,.tb.c th{text-align:center}.tb .h6,.tb .v6{color:var(--mute)}.tb .h3,.tb .v3,.tb .d{color:var(--acc)}.tb .v6,.tb .v3,.tb .d{font-weight:700}.tb.c td:first-child,.tb.c th:first-child{text-align:left}.tb .bg{font-size:17px}.tb td small{display:block;font-size:11px;color:var(--mute);font-weight:400}.tb tr.hl{background:var(--acc2)}.tb tr.nw{background:light-dark(#e6edff,#1c2a4d)}.tb tr.nw .d,.tb tr.nw .v3{color:light-dark(#1d4ed8,#6b9bff)}.tb tr.sum{background:var(--app);font-weight:700}.tb tr.sum td{text-align:center}.tb tr.sum td:first-child{text-align:left}
+.nbox{background:light-dark(#f4f1e8,#3a3320);border-radius:14px;padding:12px}.nbox>small{font-size:12px;color:var(--mute);font-weight:700}.ng{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;text-align:center;margin-top:8px}.ng div{display:flex;flex-direction:column;gap:2px;padding:4px 0;border-radius:8px}.ng div.on{background:var(--card)}.ng div.on b{color:var(--acc)}.ng b{font-size:18px}.ng small{font-size:10.5px;color:var(--mute)}.mid{font-size:19px}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}.chips button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 12px;min-height:36px;font-size:13px;font-family:inherit}.chips button.on{background:var(--ink);color:var(--app);border-color:var(--ink);font-weight:700}
 .tagl{display:flex;gap:6px;margin-bottom:10px}.tg{display:inline-block;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:700;color:#fff}.tc{background:var(--acc)}.ts{background:var(--ok)}.tn{background:light-dark(#1d4ed8,#6b9bff)}
 .thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:640px){.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -449,13 +452,32 @@ function icrp(){
 
 /* ---------- 60 vs 103 비교 슬라이드 ---------- */
 const TAG={c:["바뀜","tc"],s:["같음","ts"],n:["신설","tn"]};
+const TBL=[["방사선가중치","wR · 5종"],["조직가중치","wT · 15개 조직"],["위해계수","×10⁻²/Sv"]];
+function cmpTbl(n,f){const C=(v,m)=>`<td class="${m?"v3":"v6"}">${v}</td>`;let h="";
+  if(n===0)h=`<span class="kk">B 가중치 · wR</span><h2>방사선가중치 한눈에</h2><table class="tb"><thead><tr><th>방사선</th><th class="h6">ICRP 60</th><th class="h3">ICRP 103</th></tr></thead><tbody>
+  <tr><td>광자</td>${C(1)}${C(1,1)}</tr><tr><td>전자·뮤온</td>${C(1)}${C(1,1)}</tr>
+  <tr class="hl"><td><b>양성자</b><small>60: 2 MeV 초과 · 103: 하전 파이온 포함</small></td>${C(5)}<td class="v3 bg">2</td></tr>
+  <tr><td>알파·핵분열편·중이온</td>${C(20)}${C(20,1)}</tr>
+  <tr class="hl"><td><b>중성자</b></td>${C("아래 구간값")}${C("연속 함수",1)}</tr></tbody></table>
+  <div class="nbox"><small>ICRP 60 중성자 구간값</small><div class="ng">${[["5","10 keV 미만"],["10","10~100 keV"],["20","0.1~2 MeV"],["10","2~20 MeV"],["5","20 MeV 초과"]].map((x,k)=>`<div class="${k===2?"on":""}"><b>${x[0]}</b><small>${x[1]}</small></div>`).join("")}</div></div>
+  <div class="memo"><small>외울 점</small><p>바뀐 건 <b>양성자 5 → 2</b>와 <b>중성자 계단값 → 연속 함수</b> 둘뿐.</p></div><small class="src">근거 · ICRP 60 표 S-1 / ICRP 103 표2</small>`;
+  else if(n===1){const R=[["적색골수","0.12","0.12",""],["결장","0.12","0.12",""],["폐","0.12","0.12",""],["위","0.12","0.12",""],["유방","0.05","0.12","↑"],["생식선","0.20","0.08","↓"],["방광","0.05","0.04","↓"],["식도","0.05","0.04","↓"],["간","0.05","0.04","↓"],["갑상선","0.05","0.04","↓"],["뼈표면","0.01","0.01",""],["피부","0.01","0.01",""],["뇌","나머지","0.01","신설"],["침샘","—","0.01","신설"],["나머지(잔여) 조직","0.05","0.12","↑"]];
+    h=`<span class="kk">B 가중치 · wT</span><h2>조직가중치 한눈에</h2><table class="tb"><thead><tr><th>조직·장기</th><th class="h6">ICRP 60</th><th class="h3">ICRP 103</th><th>변화</th></tr></thead><tbody>${R.map(r=>`<tr class="${r[3]==="신설"?"nw":r[3]?"hl":""}"><td><b>${r[0]}</b></td>${C(r[1])}${C(r[2],1)}<td class="d">${r[3]}</td></tr>`).join("")}<tr class="sum"><td><b>합계</b></td><td>1.00</td><td>1.00</td><td></td></tr></tbody></table>
+    <div class="memo"><small>외울 점</small><p>103 = <b>0.12</b> 골수·결장·폐·위·유방·잔여 · <b>0.08</b> 생식선 · <b>0.04</b> 방광·식도·간·갑상선 · <b>0.01</b> 뼈표면·뇌·침샘·피부</p></div><small class="src">근거 · ICRP 60 표 S-2 / ICRP 103 표3 · 103 잔여조직은 성별 13개 조직의 산술평균(분할규칙 폐지)</small>`}
+  else h=`<span class="kk">C 위험 · 위해조정 명목위험계수</span><h2>위해계수 한눈에</h2><small class="src">단위 ×10⁻²/Sv · 낮은 선량률 피폭</small><table class="tb c"><thead><tr><th rowspan="2">구분</th><th colspan="2">전체 집단</th><th colspan="2">성인(작업자)</th></tr><tr><th class="h6">60</th><th class="h3">103</th><th class="h6">60</th><th class="h3">103</th></tr></thead><tbody>
+  <tr><td><b>암</b></td>${C("6.0")}${C("5.5",1)}${C("4.8")}${C("4.1",1)}</tr><tr class="hl"><td><b>유전영향</b></td>${C("1.3")}<td class="v3 bg">0.2</td>${C("0.8")}<td class="v3 bg">0.1</td></tr><tr class="sum"><td><b>합계</b></td>${C("7.3")}<td class="v3 bg">5.7</td>${C("5.6")}<td class="v3 bg">4.2</td></tr></tbody></table>
+  <div class="two"><div class="p60"><small>60 치사암 명목계수</small><b class="mid">5.0 / 4.0</b><small>전체 집단 / 작업자</small></div><div class="p60"><small>DDREF</small><b class="mid">2 → 2</b><small>두 권고 같음</small></div></div>
+  <div class="memo"><small>외울 점</small><p>합계 <b>7.3 → 5.7</b>(전체), <b>5.6 → 4.2</b>(성인). 가장 크게 준 건 유전영향, 모든 세대에서 <b>2세대까지</b>로 평가 범위가 바뀜.</p></div><small class="src">근거 · ICRP 103 표1, 79항 / ICRP 60 표B</small>`;
+  V.innerHTML=`<div class="sl-top"><button class="back" id="bk">← 비교 카드</button><span>한눈에 보는 표 · ${n+1} / 3</span></div><article class="slide">${h}</article>
+  <div class="sl-nav" style="margin-top:16px"><button class="btn ghost" id="pv">${n?"← "+TBL[n-1][0]:"← 목록"}</button><button class="btn" id="nx">${n<2?TBL[n+1][0]+" →":"목록으로"}</button></div>`;
+  $("#bk").onclick=()=>cmpList(f);$("#pv").onclick=()=>n?cmpTbl(n-1,f):cmpList(f);$("#nx").onclick=()=>n<2?cmpTbl(n+1,f):cmpList(f);scrollTo(0,0)}
 function cmpList(f){const L=CS.map((c,i)=>[c,i]).filter(x=>!f||x[0].g===f);
   V.innerHTML=`<button class="back" id="bk">← ICRP</button><h2 class="sec" style="margin-top:0">60 vs 103 비교 카드</h2><p class="note" style="margin-top:0">${CS.length}장 · 눌러서 슬라이드로 넘겨 보세요. 60 칸은 1990년 권고와 후속 간행물(ICRP 63·65·96 등)을 포함해요.</p>
   <div class="chips"><button data-f="" class="${f?"":"on"}">전체 ${CS.length}</button>${Object.keys(CMPG).map(g=>`<button data-f="${g}" class="${f===g?"on":""}">${CMPG[g]} ${CS.filter(c=>c.g===g).length}</button>`).join("")}</div>
-  <div class="tagl"><span class="tg tc">바뀜</span><span class="tg ts">같음</span><span class="tg tn">신설</span></div>
+  <h3 class="sec2">한눈에 보는 표</h3><div class="tbtns">${TBL.map((t,k)=>`<button data-t="${k}"><b>${t[0]}</b><small>${t[1]}</small></button>`).join("")}</div><h3 class="sec2">비교 카드</h3><div class="tagl"><span class="tg tc">바뀜</span><span class="tg ts">같음</span><span class="tg tn">신설</span></div>
   <div class="thumbs">${L.map(([c,i])=>`<button class="th" data-i="${i}"><span class="r"><small>${c.g}-${String(i+1).padStart(2,"0")}</small><span class="tg ${TAG[c.tag][1]}">${TAG[c.tag][0]}</span></span><b>${esc(c.t)}</b><span class="ab"><em>${esc(c.a||"60")}</em><i>→</i><strong>${esc(c.b)}</strong></span></button>`).join("")}</div>
   <p class="note">용어 주의: 60 번역본의 "직업상 피폭"은 현행 "직무피폭", "방사선 가중계수"는 현행 "방사선가중치"입니다. 의료피폭은 두 권고 모두 환자에게 선량한도를 적용하지 않고, 103은 진단참조준위(DRL)를 강조합니다.</p>`;
-  $("#bk").onclick=icrp;V.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>cmpList(b.dataset.f));
+  $("#bk").onclick=icrp;V.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>cmpList(b.dataset.f));V.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>cmpTbl(+b.dataset.t,f));
   V.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>cmpSlide(L.map(x=>x[1]),L.findIndex(x=>x[1]==b.dataset.i),f));scrollTo(0,0)}
 function cmpSlide(ix,p,f){const i=ix[p],c=CS[i],num=x=>/^[\d.]+$/.test(x)?+x:null,A=num(c.a),B=num(c.b);let body="";
   if(c.k==="n"){body=`<div class="two"><div class="p60"><small>ICRP 60 · 1990</small><span class="big">${esc(c.a)}</span></div><div class="p103"><small>ICRP 103 · 2007</small><span class="big">${esc(c.b)}</span></div></div>`;
