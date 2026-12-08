@@ -423,14 +423,14 @@ async function rank(){
   V.innerHTML=`<div class="seg" role="group" aria-label="과목"><button data-k="law" aria-pressed="${rk.k==="law"}">법령</button><button data-k="icrp" aria-pressed="${rk.k==="icrp"}">ICRP</button></div>
   <div class="seg" role="group" aria-label="기간"><button data-p="m" aria-pressed="${rk.p==="m"}">이번 달</button><button data-p="w" aria-pressed="${rk.p==="w"}">이번 주</button></div><div id="rl"><p class="lede">랭킹을 불러오는 중…</p></div>
   ${S.nick?"":'<button class="btn" id="lg" style="margin-top:12px">로그인하고 랭킹 참여</button>'}
-  <p class="note">월간 랭킹은 매월 1일, 주간 랭킹은 매주 월요일 0시(한국 시간)에 초기화됩니다. 지난 주 1위에게는 왕관 배지가 붙습니다. 점수는 몇 초 뒤 반영됩니다.</p>`;
+  <p class="note">랭킹은 50위까지 보여요. 월간 랭킹은 매월 1일, 주간 랭킹은 매주 월요일 0시(한국 시간)에 초기화됩니다. 지난 주 1위에게는 왕관 배지가 붙습니다. 점수는 몇 초 뒤 반영됩니다.</p>`;
   V.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{rk.k=b.dataset.k;rank()});
   V.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{rk.p=b.dataset.p;rank()});
   const lg=$("#lg");if(lg)lg.onclick=openLogin;
   if(S.nick&&Online.timer)await Online.push();
   try{const [list,pw]=await Promise.all([Online.rank(key),Online.rank(prev).catch(()=>[])]);const crown=pw[0]&&pw[0].n,mi=list.findIndex(r=>r.uid===Online.uid&&S.nick);
     const el=$("#rl");if(!el)return;
-    el.innerHTML=list.length?`<ol class="rk">${list.slice(0,10).map((r,i)=>`<li class="${i===mi?"me":""}"><span class="n">${i+1}</span><span>${esc(r.n)} ${r.n===crown?`<span class="crown">♛ ${rk.k==="icrp"?"ICRP ":""}주간 1위</span>`:""}${rk.k==="law"&&r.d?`<br><small style="color:var(--mute)">출석 ${r.d}일</small>`:""}</span><span class="s">${(+r.s).toLocaleString()}점</span></li>`).join("")}</ol>${mi>9?`<p class="note">내 순위: ${mi+1}위 · ${list[mi].s}점</p>`:""}`:`<p class="lede">아직 이 기간 기록이 없어요. 첫 1위가 되어 보세요.</p>`;
+    el.innerHTML=list.length?`<ol class="rk">${list.slice(0,50).map((r,i)=>`<li class="${i===mi?"me":""}"><span class="n">${i+1}</span><span>${esc(r.n)} ${r.n===crown?`<span class="crown">♛ ${rk.k==="icrp"?"ICRP ":""}주간 1위</span>`:""}${rk.k==="law"&&r.d?`<br><small style="color:var(--mute)">출석 ${r.d}일</small>`:""}</span><span class="s">${(+r.s).toLocaleString()}점</span></li>`).join("")}</ol>${mi>49?`<p class="note">내 순위: ${mi+1}위 · ${list[mi].s}점</p>`:""}`:`<p class="lede">아직 이 기간 기록이 없어요. 첫 1위가 되어 보세요.</p>`;
     if(Online.state==="denied")el.insertAdjacentHTML("beforeend",`<p class="note">내 점수 저장이 아직 열려 있지 않아요(관리자 설정 중).</p>`);
   }catch(e){const el=$("#rl");if(el)el.innerHTML=`<p class="lede">랭킹을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.</p>`}
 }
