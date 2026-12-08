@@ -12,6 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "docs" / "data"
 RULE = {a["no"]: a for a in json.loads((ROOT / "ri-rule.json").read_text(encoding="utf-8"))["arts"]}
+ANNEX = {a["no"].replace(" ", ""): a for a in json.loads((ROOT / "ri-annex.json").read_text(encoding="utf-8"))["annex"]}
 OLD = json.loads((ROOT / "ri-questions.json").read_text(encoding="utf-8"))
 NEW = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 
@@ -36,3 +37,9 @@ for q in NEW:
         if same:
             print(f"--- 같은 조문의 기존 문제 {len(same)}개")
             for x in same: print(f"   {x[0]}: {x[3]} → {x[4][x[5]]}")
+    for n in dict.fromkeys(re.findall(r"별표\s?(\d+)", q[7])):
+        a = ANNEX.get("별표" + n)
+        print(f"--- 별표 {n}" + (f" ({a['t']})" if a else " (별표 없음!)"))
+        if a:
+            print("\n".join(a["p"]))
+            for im, cap in a.get("img", []): print(f"   그림 [[그림:{im}]] = {cap}")

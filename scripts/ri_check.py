@@ -6,6 +6,8 @@ python3 scripts/ri_check.py
 - 법령 문제(L): 근거 조문이 원문에 있는지, 정답 보기의 숫자가 근거 조문에 나오는지
   (문제에 '아닌/않은/옳지 않은'이 있으면 숫자 검사 생략)
 - 중복 문제: 문제 문장이 거의 같거나(유사도 0.9 이상), 같은 근거·같은 정답 문장인 경우
+- 법령 문제의 문제·보기에 조문·별표 번호(제N조·제N항·제N호·별표 N·부표 N·N란)를 쓰지 않음 (근거 칸에만)
+- 그림 토큰 [[그림:id]] 은 docs/data/ri-img/id.png 가 있어야 함
 """
 import json, re, sys
 from difflib import SequenceMatcher
@@ -15,6 +17,9 @@ ROOT = Path(__file__).resolve().parent.parent / "docs" / "data"
 RULE = json.loads((ROOT / "ri-rule.json").read_text(encoding="utf-8"))["arts"]
 Q = json.loads((ROOT / "ri-questions.json").read_text(encoding="utf-8"))
 txt = {a["no"]: (a["t"] + " " + " ".join(a["p"])).replace(" ", "") for a in RULE}
+ANNEX = {a["no"].replace(" ", ""): (a["t"] + " " + " ".join(a["p"])).replace(" ", "") for a in json.loads((ROOT / "ri-annex.json").read_text(encoding="utf-8"))["annex"]}
+NUMREF = re.compile(r"별표|(?<![외내])부표|제\s?\d+\s?(?:조|항|호)|\d+란")
+IMG = re.compile(r"\[\[그림:([a-z0-9-]+)\]\]")
 UNITS = {"u%d" % i for i in range(1, 11) if i != 2} | {"i60a", "i60b", "i60c", "i60d", "i103a", "i103b", "i103c", "i103d", "i103e", "i103f"}
 
 EXEMPT = {"L114"}  # 단위 환산 문제 등 숫자 검사 예외
@@ -37,8 +42,13 @@ for q in Q:
         arts = re.findall(r"제\d+조(?:의\d+)?", src)
         if not arts or any(x not in txt for x in arts):
             err.append(f"{i}: 근거 조문 없음 ({src})"); continue
+        if NUMREF.search(IMG.sub("", s)) or any(NUMREF.search(x) for x in o):
+            err.append(f"{i}: 문제·보기에 조문/별표 번호 — 내용으로 바꿔 쓰기 (번호는 근거 칸에만)")
+        for im in IMG.findall(s):
+            if not (ROOT / "ri-img" / f"{im}.png").exists(): err.append(f"{i}: 그림 {im} 없음")
+        if any(IMG.search(x) for x in o + [e]): err.append(f"{i}: 그림 토큰은 문제 문장에만")
         if i not in EXEMPT and not re.search(r"아닌|않은|옳지", s):
-            body = "".join(txt[x] for x in arts)
+            body = "".join(txt[x] for x in arts) + "".join(ANNEX.get("별표" + n, "") for n in re.findall(r"별표\s?(\d+)", src))
             for n in re.findall(r"\d+(?:\.\d+)?", o[a]):
                 if n not in body: err.append(f"{i}: 정답 숫자 {n}이 근거 조문에 없음")
 

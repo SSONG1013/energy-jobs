@@ -102,6 +102,7 @@ main{flex:1;padding:18px 18px 8px}
 .q{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
 .qmeta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mute);margin-bottom:10px}
 .q h3{font-size:19px;margin-bottom:14px;font-weight:700}
+.qimg{display:flex;flex-wrap:wrap;gap:10px;margin:-4px 0 14px}.qimg figure,.ax figure{margin:0;background:#fff;border-radius:12px;padding:8px;max-width:220px}.qimg img,.ax img{display:block;width:100%;height:auto}.ax figure{max-width:260px}.ax figcaption{color:#333;font-size:12px;margin-top:4px;line-height:1.4}.ax .figs{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
 .opts{display:grid;gap:8px}
 .opts button{text-align:left;background:var(--app);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px;font-size:16px}
 .opts button.ok{border-color:var(--ok);background:var(--okbg)}.opts button.no{border-color:var(--no);background:var(--nobg)}
@@ -389,12 +390,12 @@ function quiz(qs,label,back,wrongMode){
   if(!qs.length){toast("풀 문제가 없어요");return back?back():home()}
   let i=0,right=0;const R=[];// R[i] = {ord, k, got, again} : 푼 기록 (이전 문제로 돌아가면 그대로 다시 보여줌)
   const draw=()=>{const q=qs[i];if(!R[i])R[i]={ord:q[4].length===2?[0,1]:pick(q[4].map((o,k)=>k),9)};const r=R[i];
-    V.innerHTML=`<div class="bar"><i style="width:${i/qs.length*100}%"></i></div><article class="q"><div class="qmeta"><span class="pill">${esc(uname(q[1]))}</span><span>난이도 ${q[2]}</span><span>${i+1}/${qs.length}</span></div><h3>${esc(q[3])}</h3><div class="opts">${r.ord.map((k,n)=>`<button data-k="${k}">${n+1}. ${esc(q[4][k])}</button>`).join("")}</div><div id="ex"></div></article>
+    V.innerHTML=`<div class="bar"><i style="width:${i/qs.length*100}%"></i></div><article class="q"><div class="qmeta"><span class="pill">${esc(uname(q[1]))}</span><span>난이도 ${q[2]}</span><span>${i+1}/${qs.length}</span></div><h3>${esc(qText(q[3]))}</h3>${qImgs(q[3])}<div class="opts">${r.ord.map((k,n)=>`<button data-k="${k}">${n+1}. ${esc(q[4][k])}</button>`).join("")}</div><div id="ex"></div></article>
     <div class="row" style="margin-top:10px">${i>0?'<button class="btn ghost" id="pq">← 이전 문제</button>':""}<span id="nxw" style="display:contents"></span></div>`;
     if(i>0)$("#pq").onclick=()=>{i--;draw()};
     const show=()=>{const box=V.querySelector(".opts");box.dataset.done=1;const ok=r.k===q[5];box.querySelector(`[data-k="${q[5]}"]`).classList.add("ok");if(!ok)box.querySelector(`[data-k="${r.k}"]`).classList.add("no");
-      $("#ex").innerHTML=`<div class="exp"><b>${ok?(r.got?"정답이에요 +"+r.got+"점":r.again?"정답 (오늘 이미 점수를 받은 문제)":"정답이에요"):"오답 — 단원별 오답노트에 저장"}</b>${esc(q[6])}<span class="src">근거: ${esc(q[7])}</span>${!isI(q[1])&&artNo(q[7])?`<button class="btn ghost" id="og" style="margin-top:10px;min-height:44px;font-size:15px">원문 보기 (${artNo(q[7])})</button>`:""}</div>`;
-      if($("#og"))$("#og").onclick=()=>sheet(artNo(q[7]));
+      $("#ex").innerHTML=`<div class="exp"><b>${ok?(r.got?"정답이에요 +"+r.got+"점":r.again?"정답 (오늘 이미 점수를 받은 문제)":"정답이에요"):"오답 — 단원별 오답노트에 저장"}</b>${esc(q[6])}<span class="src">근거: ${esc(q[7])}</span>${!isI(q[1])&&artNo(q[7])?`<button class="btn ghost" id="og" style="margin-top:10px;min-height:44px;font-size:15px">원문 보기 (${artNo(q[7])})</button>`:""}${!isI(q[1])?axNos(q[7]).map(n=>`<button class="btn ghost" data-ax="${n}" style="margin-top:8px;min-height:44px;font-size:15px">별표 ${n} 보기</button>`).join(""):""}</div>`;
+      if($("#og"))$("#og").onclick=()=>sheet(artNo(q[7]));$("#ex").querySelectorAll("[data-ax]").forEach(b=>b.onclick=()=>axSheet(b.dataset.ax));
       $("#nxw").innerHTML=`<button class="btn" id="nq">${i+1<qs.length?"다음 문제 →":"결과 보기"}</button>`;
       $("#nq").onclick=()=>{i++;i<qs.length?draw():done()};$("#nq").focus()};
     if(r.k!=null)return show();
@@ -513,9 +514,11 @@ async function orig(){
   V.innerHTML=`<h2 class="sec" style="margin-top:0">원문 · 방사선 안전관리 등의 기술기준에 관한 규칙</h2><p class="note" style="margin-top:0">원자력안전위원회규칙 제32호 · 2023. 9. 25. 시행 · 문제 풀이와 따로, 원문으로 공부하고 싶을 때 보세요.</p>
   <div class="srch"><label for="q" style="margin:0 0 4px">원문 검색</label><input id="q" type="search" placeholder="예: 관리구역, 0.74, 밀봉선원" autocomplete="off"></div><div id="res"></div>
   <div class="toc" id="toc">${groups.map(g=>{let last="";return `<details><summary>${esc(g.ch)}</summary>${g.items.map(([a,i])=>{const sub=[a.se,a.gw].filter(Boolean).join(" · ");const head=sub&&sub!==last?`<div class="sub">${esc(sub)}</div>`:"";last=sub||last;return head+`<button data-i="${i}"><b>${esc(a.no)}</b>${esc(a.t)}</button>`}).join("")}</details>`}).join("")}</div>
+  <div class="toc" id="axtoc"><details><summary>별표 (표지 그림·한도표)</summary><div id="axl"><p class="note" style="padding:0 14px">불러오는 중…</p></div></details></div>
   <h2 class="sec">ICRP 60·103 원문</h2><p class="note" style="margin-top:0">ICRP 권고 번역본은 저작권이 있는 출판물이라 앱에 싣지 않아요. 대한방사선방어학회 등이 배포한 한국어 번역본을 함께 보세요. ICRP 문제 해설에는 근거 절 번호가 적혀 있어요.</p>`;
   const show=(i,hl)=>{V.innerHTML=`<button class="back" id="bk">← 원문 목차</button>${artHTML(RULE.arts[i],hl)}`;$("#bk").onclick=orig;bindArt(i,V,j=>show(j),hl);window.scrollTo(0,0)};
   V.querySelectorAll("#toc [data-i]").forEach(b=>b.onclick=()=>show(+b.dataset.i));
+  loadAnnex().then(A=>{const l=$("#axl");if(!l)return;l.innerHTML=A.annex.map((a,k)=>`<button data-ax="${k}"><b>${esc(a.no)}</b>${esc(a.t)}</button>`).join("");l.querySelectorAll("[data-ax]").forEach(b=>b.onclick=()=>{V.innerHTML=`<button class="back" id="bk">← 원문 목차</button>${axHTML(A.annex[+b.dataset.ax])}`;$("#bk").onclick=orig;window.scrollTo(0,0)})}).catch(()=>{const l=$("#axl");if(l)l.innerHTML=`<p class="note" style="padding:0 14px">별표를 불러오지 못했어요.</p>`});
   const q=$("#q"),res=$("#res");
   q.oninput=()=>{const t=q.value.trim();if(t.length<2){res.innerHTML="";$("#toc").hidden=false;return}
     const hits=[];RULE.arts.forEach((a,i)=>{const full=a.t+" "+a.p.join(" ");const k=full.indexOf(t);if(k>=0)hits.push([a,i,full.slice(Math.max(0,k-20),k+t.length+40)])});
@@ -523,6 +526,16 @@ async function orig(){
     res.innerHTML=hits.length?`<p class="note" style="margin:0 0 6px">${hits.length}개 조문</p><div class="toc"><details open><summary>검색 결과</summary>${hits.slice(0,60).map(([a,i,sn])=>`<button data-i="${i}"><b>${esc(a.no)}</b>${esc(a.t)}<br><small style="color:var(--mute)">…${esc(sn).split(esc(t)).join(`<mark class="hit">${esc(t)}</mark>`)}…</small></button>`).join("")}</details></div>`:`<p class="lede">"${esc(t)}"가 들어간 조문이 없어요.</p>`;
     res.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>show(+b.dataset.i,t))};
 }
+const IMGRE=/\[\[그림:([a-z0-9-]+)\]\]/g;
+function qText(t){return t.replace(IMGRE,"").replace(/\s+$/,"")}
+function qImgs(t){const ids=[...t.matchAll(IMGRE)].map(m=>m[1]);return ids.length?`<div class="qimg">${ids.map(id=>`<figure><img src="./data/ri-img/${id}.png" alt="표지 그림" loading="lazy"></figure>`).join("")}</div>`:""}
+function axNos(src){return [...new Set((src.match(/별표\s?(\d+)/g)||[]).map(x=>x.replace(/\D/g,"")))]}
+let ANNEX=null;async function loadAnnex(){if(ANNEX)return ANNEX;const r=await fetch("./data/ri-annex.json");ANNEX=await r.json();return ANNEX}
+function axHTML(a){return `<article class="law ax"><h3>${esc(a.no)} (${esc(a.t)})</h3><p class="note" style="margin-top:-6px">관련: ${esc(a.rel)}</p>${a.p.map(t=>`<p>${esc(t)}</p>`).join("")}${(a.img||[]).length?`<div class="figs">${a.img.map(([id,c])=>`<figure><img src="./data/ri-img/${id}.png" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join("")}</div>`:""}</article><p class="note">별표 원문(PDF)을 옮겨 정리한 것이에요. 표의 배치는 원본과 다를 수 있어요.</p>`}
+async function axSheet(n){try{await loadAnnex()}catch(e){toast("별표를 불러오지 못했어요");return}
+  const a=ANNEX.annex.find(x=>x.no==="별표 "+n);if(!a){toast("별표를 찾지 못했어요");return}
+  let el=$("#sheet");if(!el){el=document.createElement("div");el.id="sheet";el.className="sheet";document.body.appendChild(el)}
+  el.innerHTML=`<div class="in"><button class="back" id="sx">← 문제로 돌아가기</button>${axHTML(a)}</div>`;el.querySelector("#sx").onclick=closeSheet;el.scrollTop=0}
 async function sheet(no){try{await loadRule()}catch(e){toast("원문을 불러오지 못했어요");return}
   const i=RULE.arts.findIndex(a=>a.no===no);if(i<0){toast("원문에서 찾지 못했어요");return}
   let el=$("#sheet");if(!el){el=document.createElement("div");el.id="sheet";el.className="sheet";document.body.appendChild(el)}
