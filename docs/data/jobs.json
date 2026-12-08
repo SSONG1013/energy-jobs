@@ -1,63 +1,29 @@
 {
- "updatedAt": "2026-12-08T16:46+09:00",
- "count": 10,
+ "updatedAt": "2026-12-09T05:36+09:00",
+ "count": 8,
  "categoryCounts": {
   "방사선 안전": 4,
-  "원자력": 9,
+  "원자력": 7,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 10
+  "공공기관": 8
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 10,
-   "scanned": 589
+   "count": 8,
+   "scanned": 574
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 0,
-   "scanned": 5160
+   "scanned": 5178
   }
  },
  "jobs": [
-  {
-   "id": "alio-307284",
-   "sector": "공공기관",
-   "agency": "한국수력원자력(주)",
-   "field": "기계,전기.전자",
-   "title": "2026년도 제5차 신입사원(고졸수준) 선발",
-   "start": "2026-11-23",
-   "end": "2026-12-08",
-   "endLabel": "",
-   "region": "부산,울산,경기,강원,충북,전북,전남광주,경북,경남",
-   "hireType": "정규직",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307284"
-  },
-  {
-   "id": "alio-307366",
-   "sector": "공공기관",
-   "agency": "한전KDN",
-   "field": "정보통신",
-   "title": "한전KDN(주) 원전인프라부 신한울 3,4호기 무선특화망(5G) 구축공사 작업원 모집공고",
-   "start": "2026-11-24",
-   "end": "2026-12-08",
-   "endLabel": "",
-   "region": "경북",
-   "hireType": "비정규직",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307366"
-  },
   {
    "id": "alio-307568",
    "sector": "공공기관",
