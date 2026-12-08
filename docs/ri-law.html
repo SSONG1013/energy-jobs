@@ -119,7 +119,20 @@ main{flex:1;padding:18px 18px 8px}
 .rk .n{font:700 17px "IBM Plex Sans KR";text-align:center}.rk .s{font-weight:700;white-space:nowrap}
 .rk li.me{background:var(--acc2);border-radius:12px;border-bottom:0;padding-inline:8px}
 .crown{color:#d79b00;font-size:13px;font-weight:700;white-space:nowrap}
-.cg{margin:10px 0;background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line)}.cg summary{display:flex;justify-content:space-between;padding:12px 14px;cursor:pointer;list-style:none}.cg summary::-webkit-details-marker{display:none}.cg summary span{color:var(--mute);font-size:13px}.cg .cmp{border-radius:0}.cmp td small{display:block;font-size:11px;opacity:.6;margin-top:3px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}.chips button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 12px;min-height:36px;font-size:13px;font-family:inherit}.chips button.on{background:var(--ink);color:var(--app);border-color:var(--ink);font-weight:700}
+.tagl{display:flex;gap:6px;margin-bottom:10px}.tg{display:inline-block;border-radius:6px;padding:1px 7px;font-size:11px;font-weight:700;color:#fff}.tc{background:var(--acc)}.ts{background:var(--ok)}.tn{background:light-dark(#1d4ed8,#6b9bff)}
+.thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:640px){.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.th{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:118px;color:var(--ink);font-family:inherit;cursor:pointer}.th .r,.slide .r{display:flex;justify-content:space-between;align-items:center}.th small,.slide .r small{font-size:10px;color:var(--mute);font-weight:700}.th b{font-size:13px;line-height:1.35}
+.ab{margin-top:auto;display:flex;align-items:baseline;gap:5px;flex-wrap:wrap}.ab em{font-style:normal;font-weight:700;font-size:13px;color:var(--mute)}.ab i{font-style:normal;font-size:12px;color:var(--mute)}.ab strong{font-size:16px;color:var(--acc)}
+.sl-top{display:flex;justify-content:space-between;align-items:center}.sl-top span{font-size:13px;font-weight:700}
+.slide{background:var(--card);border-radius:22px;padding:20px 18px;display:flex;flex-direction:column;gap:14px;box-shadow:0 6px 0 var(--ink);touch-action:pan-y}.slide h2{margin:0;font-size:24px;line-height:1.3}
+.slide .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.p60,.p103{border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:4px}.p60{background:light-dark(#f4f1e8,#3a3320)}.p103{background:var(--acc2)}.p60 small{color:var(--mute);font-weight:700;font-size:12px}.p103 small{color:var(--acc);font-weight:700;font-size:12px}
+.big{font-size:34px;font-weight:700;line-height:1.15;word-break:keep-all}.p60 .big{color:var(--mute)}.p103 .big{color:var(--acc)}.col h3{margin:0;font-size:21px}.p60 h3{color:var(--mute)}.p103 h3{color:var(--acc)}.col p{margin:0;font-size:14px;line-height:1.55}.arr{text-align:center;font-size:22px;font-weight:700;line-height:1}
+.kv{display:flex;justify-content:space-between;gap:10px;font-size:14px;border-bottom:1px solid var(--line);padding:6px 0}.kv b{text-align:right}
+.bars{display:flex;flex-direction:column;gap:7px}.bars div{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700}.bars span{width:32px;color:var(--mute)}.bars i{flex:1;height:14px;background:light-dark(#f4f1e8,#3a3320);border-radius:7px;overflow:hidden}.bars i b{display:block;height:100%;background:var(--mute)}.bars i b.m{background:var(--acc)}.bars small{font-size:12px;color:var(--mute)}
+.memo{border:1px dashed var(--line);border-radius:14px;padding:11px 13px}.memo small{font-size:12px;font-weight:700;color:var(--acc)}.memo p{margin:3px 0 0;font-size:14px;line-height:1.55}.slide .src{font-size:11px;color:var(--mute)}
+.dots{display:flex;justify-content:center;gap:5px;margin:14px 0;font-size:13px;font-weight:700}.dots i{width:6px;height:6px;border-radius:3px;background:var(--ink);opacity:.3}.dots i.on{width:18px;opacity:1}
+.sl-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sl-nav button:disabled{opacity:.4}
 .cmp{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:14px;overflow:hidden}
 .cmp th,.cmp td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
 .cmp th{background:var(--app);font-size:13px}
@@ -219,42 +232,40 @@ const CARDS=[
 ["u9","제99조·제100조 운반물 기준","외부표면 시간당 2 mSv(전용운반 10 mSv), 1 m 지점 0.1 mSv.","제거성 표면오염도: 베타·감마 4 Bq/cm², 그 외 알파 0.4 Bq/cm² (300 cm² 평균)."]
 ];
 const NUMS=[["방사선관리구역 외부방사선량률 기준","1주당 400 μSv","제3조"],["관리구역 반출 물품 표면오염도","허용표면오염도의 1/10","제3조"],["사용시설 밖 RT 선원 한도","Ir-192 0.74 TBq","제57조"],["두께 20 mm 이하 배관 RT 선원","Se-75 2.22 TBq","제57조"],["운반물 외부표면 / 1 m","2 mSv/h / 0.1 mSv/h","제99조"],["베타·감마 제거성 표면오염도","4 Bq/cm²","제100조"],["그 외 알파방출체 제거성 표면오염도","0.4 Bq/cm²","제100조"],["운반지수 한도 (전용운반 제외)","10","제102조"],["핵임계안전지수 한도 (전용운반 제외)","50","제102조"],["운반 중 사람이 승차하는 위치","0.02 mSv/h","제108조"],["다른 화물과 함께 운반 불가 열방출률","15 W/m² 초과","제108조"],["핵연료물질 케이브 외측 차폐 기준","1주당 1 mSv 이하","제5조"],["상시 부압 유지 플루토늄량","100 g 초과","제5조"],["핵원료물질 용기 표면 / 1 m","2 mSv/h / 0.1 mSv/h","제14조"],["핵연료물질 운반용기 외접 직방체 각 변","10 cm 이상","제9조"],["B(U)형 등 운반 인원","항상 2인 이상","제113조"]];
-const CMP=[
-["A. 체계와 개념",[
-["체계를 나누는 방식","행위와 개입으로 나눈 과정 기반","계획·비상·기존 피폭상황 기반","103 5장"],
-["기본 원칙","정당화·최적화·선량한도","3원칙 유지, 최적화를 더 강조","103 5장"],
-["최적화를 제한하는 기준","선량제약치(선원 중심), 잠재피폭에는 리스크제약치","계획: 선량·위험 제약치 / 비상·기존: 참조준위","60 S21 · 103 5.9절"],
-["비상 기준값이 뜻하는 선량","회피선량(개입준위)","잔여선량(참조준위)","103 300항"],
-["공중 방호의 기준 집단","임계집단(가장 높게 피폭되는 균질 집단)의 평균선량","대표인(높게 피폭되는 사람을 대표)","60 S38 · 103 259항"],
-["방호 대상","인간의 방호만 다룸","8장 환경보호 신설, 참조동식물 도입","60 S1 · 103 8장"],
-["집단선량의 쓰임","피폭의 총 영향을 대표하는 양","최적화 도구일 뿐, 역학연구·위험 예측에는 부적합","60 S3 · 103 161항"]]],
-["B. 선량 계산(가중치)",[
-["광자·전자·알파 방사선가중치","1 · 1 · 20","1 · 1 · 20 (같음)","103 표2"],
-["양성자 방사선가중치","5 (2 MeV 초과)","2 (하전 파이온 포함)","60 표S-1 · 103 표2"],
-["중성자 방사선가중치","에너지 구간별 계단값 5·10·20·10·5","에너지에 따른 연속 함수","60 표S-1 · 103 표2"],
-["생식선 조직가중치","0.20","0.08","103 표3"],
-["유방 조직가중치","0.05","0.12","103 표3"],
-["방광·식도·간·갑상선","0.05","0.04","103 표3"],
-["그대로인 조직가중치","골수·결장·폐·위 0.12, 뼈표면·피부 0.01","값은 같음, 뇌·침샘 0.01 새로 추가","103 표3"],
-["나머지(잔여) 조직","0.05, 10개 조직, 분할규칙 적용","0.12, 성별 13개 조직의 산술평균, 분할규칙 폐지(덧셈 가능)","60 표S-2 · 103 128항"],
-["유효선량 계산","남녀 같은 수의 기준집단 가중치를 그대로 적용","남녀 기준 모의체로 각각 계산 후 성별 평균","103 그림2"]]],
-["C. 생물학적 영향과 위험",[
-["위해를 계산하는 기초","치사암 위험 + 비치사암·수명손실 가중","암 발생률 + 치사율·생활장애 가중","103 84항"],
-["암 위해 계수 (×10⁻²/Sv)","전체 집단 6.0 · 성인 4.8","전체 집단 5.5 · 성인 4.1","103 표1"],
-["유전영향 계수 (×10⁻²/Sv)","전체 집단 1.3 · 성인 0.8 (모든 세대)","전체 집단 0.2 · 성인 0.1 (2세대까지)","103 표1 · 79항"],
-["위해 계수 합계 (×10⁻²/Sv)","7.3 / 5.6","5.7 / 4.2","103 표1"],
-["치사암 명목계수","전체 집단 5.0 · 작업자 4.0 (×10⁻²/Sv)","이 지표 대신 위해조정 계수 사용","60 표B"],
-["DDREF","2","2 (유지)","103 표1"],
-["결정론적 영향의 용어","결정론적 영향('비확률적 영향'을 대체)","결정론적 영향(유해한 조직반응)","103 55~56항"],
-["태내 피폭","기형: 100 mGy 미만 위험 없음 · 중증 정신지체 문턱 최소 300 mGy","같음 (103이 60 판단과 일치한다고 명시)","103 95~96항"]]],
-["D. 기준값 (103 표8 비교)",[
-["직무·공중 선량한도","직무 5년 평균 연 20 mSv(한 해 50 이하), 수정체 150·피부 500·손발 500 mSv / 공중 1 mSv(수정체 15, 피부 50)","모두 같음 (계획피폭상황)","103 표8"],
-["임신한 작업자","남은 임신기간 복부 표면 2 mSv 또는 섭취 1 mSv","남은 임신기간 배아·태아 1 mSv","103 표8"],
-["비상 작업자","인명구조 제한 없음, 기타 비상 구조 약 500 mSv(피부 약 5 Sv)","인명구조 제한 없음(구조자 위험보다 다른 사람의 편익이 클 때), 기타 1000 또는 500 mSv, 그 외 100 mSv 이하","103 표8"],
-["비상 시 공중","조치별 개입준위: 대피 2일 5~50 · 일시 소개 1주 50~500 · 영구 이주 첫해 100 또는 1000 mSv · 안정옥소 갑상선 50~500 mSv","참조준위 연간 20~100 mSv","103 표8"],
-["라돈","조치준위 연 3~10 mSv (가정 200~600, 직장 500~1500 Bq/m³)","참조준위 연 10 mSv 미만 (가정 600, 직장 1500 Bq/m³ 미만)","103 표8"],
-["기존 피폭(NORM·잔류물)","개입: 연 약 10 mSv 미만 정당화 안 됨, 초과 시 정당화 가능, 연 100 mSv까지는 거의 모든 경우 정당","참조준위 연 1~20 mSv","103 표8"],
-["같은 값으로 남은 것","직무 선량제약치 연 20 이하 · 폐기물 처분 0.3 이하 · 위안자·간병인 치료 1건당 5 · 의생명연구 자원자 4단계(0.1·1·10 mSv)","같음 + 장수명 핵종의 장기 성분 연 0.1 mSv 이하","103 표8"]]]];
+/* 60 vs 103 비교 슬라이드: g 묶음, k 틀(n 숫자·c 개념·t 기준값), tag(c 바뀜·s 같음·n 신설), t 주제, a/b 60/103 핵심, d60/d103 설명, rows 60 목록(t틀), m 외울 점, src 근거 */
+const CMPG={A:"A 체계",B:"B 가중치",C:"C 위험",D:"D 기준값"};
+const CS=[
+{g:"A",k:"c",tag:"c",t:"체계를 나누는 방식",a:"행위·개입",b:"3가지 피폭상황",d60:"새로 피폭을 늘리는 '행위'와 이미 있는 피폭을 줄이는 '개입'으로 나눈 과정 기반 체계",d103:"계획·비상·기존 피폭상황으로 나눈 상황 기반 체계",m:"과정 기반 → 상황 기반",src:"103 5장"},
+{g:"A",k:"c",tag:"s",t:"기본 원칙",a:"3원칙",b:"3원칙",d60:"정당화 · 최적화 · 선량한도",d103:"3원칙을 그대로 두고 최적화를 더 강조",m:"원칙은 같고, 무게중심이 최적화로",src:"103 5장"},
+{g:"A",k:"c",tag:"c",t:"최적화를 제한하는 기준",a:"제약치",b:"제약치 + 참조준위",d60:"선량제약치(선원 중심), 잠재피폭에는 리스크제약치",d103:"계획피폭상황은 선량·위험 제약치, 비상·기존 피폭상황은 참조준위",m:"60에도 선량제약치가 있었어요. 참조준위가 103에서 추가된 것",src:"60 S21 · 103 5.9절"},
+{g:"A",k:"c",tag:"c",t:"비상 기준값이 뜻하는 선량",a:"회피선량",b:"잔여선량",d60:"개입준위: 조치로 피할 수 있는 선량",d103:"참조준위: 조치 후에도 남는 선량",m:"'피하는 양' → '남는 양'",src:"103 300항"},
+{g:"A",k:"c",tag:"c",t:"공중 방호의 기준 집단",a:"임계집단",b:"대표인",d60:"한 선원으로 가장 높게 피폭되는 균질한 집단. 선량제약치는 이 집단의 평균선량에 적용",d103:"높게 피폭되는 사람들을 대표하는 한 사람을 정해 평가",m:"집단 평균 → 대표하는 개인",src:"60 S38 · 103 259항"},
+{g:"A",k:"c",tag:"n",t:"방호 대상",a:"인간",b:"인간 + 환경",d60:"전리방사선과 인간의 방호만 다룸",d103:"8장 환경보호를 새로 두고 참조동식물 도입",m:"103에서 환경보호 신설",src:"60 S1 · 103 8장"},
+{g:"A",k:"c",tag:"c",t:"집단선량의 쓰임",a:"총 영향 대표",b:"최적화 도구",d60:"집단의 평균유효선량 × 사람 수. 피폭의 총 영향을 대표하는 양",d103:"방사선 기술·방호 절차를 비교하는 최적화 도구일 뿐, 역학연구·위험 예측에는 부적합",m:"103: 집단선량으로 위험 예측 금지",src:"60 S3 · 103 161항"},
+{g:"B",k:"n",tag:"s",t:"광자·전자·알파 방사선가중치",a:"1 · 1 · 20",b:"1 · 1 · 20",m:"세 가지는 그대로",src:"103 표2"},
+{g:"B",k:"n",tag:"c",t:"양성자 방사선가중치",a:"5",b:"2",m:"103은 하전 파이온도 2 · 60은 2 MeV 초과 양성자 5",src:"60 표S-1 · 103 표2"},
+{g:"B",k:"c",tag:"c",t:"중성자 방사선가중치",a:"계단값",b:"연속 함수",d60:"에너지 구간별 5 · 10 · 20 · 10 · 5 (100 keV~2 MeV가 20)",d103:"중성자 에너지에 따른 연속 함수",m:"계단식 → 매끄러운 곡선",src:"60 표S-1 · 103 표2"},
+{g:"B",k:"n",tag:"c",t:"생식선 조직가중치",a:"0.20",b:"0.08",m:"가장 크게 줄어든 값",src:"60 표S-2 · 103 표3"},
+{g:"B",k:"n",tag:"c",t:"유방 조직가중치",a:"0.05",b:"0.12",m:"0.12 그룹(골수·결장·폐·위)에 합류",src:"60 표S-2 · 103 표3"},
+{g:"B",k:"n",tag:"c",t:"방광·식도·간·갑상선 조직가중치",a:"0.05",b:"0.04",m:"네 장기 모두 0.04",src:"60 표S-2 · 103 표3"},
+{g:"B",k:"n",tag:"n",t:"뇌·침샘 조직가중치",a:"나머지 장기",b:"0.01",m:"뼈표면·피부와 같은 0.01로 새로 지정 (골수·결장·폐·위 0.12, 뼈표면·피부 0.01은 그대로)",src:"103 표3"},
+{g:"B",k:"n",tag:"c",t:"나머지(잔여) 조직 가중치",a:"0.05",b:"0.12",m:"60: 10개 조직 + 분할규칙 → 103: 성별 13개 조직 산술평균, 분할규칙 폐지",src:"60 표S-2 · 103 128항"},
+{g:"B",k:"c",tag:"c",t:"유효선량 계산",a:"기준집단",b:"성별 평균",d60:"남녀 같은 수의 기준집단에서 나온 가중치를 그대로 적용",d103:"남녀 기준 모의체로 각각 등가선량을 구한 뒤 성별 평균",m:"103에서 '성 평균' 도입",src:"60 표S-2 · 103 그림2"},
+{g:"C",k:"c",tag:"c",t:"위해를 계산하는 기초",a:"치사암",b:"암 발생률",d60:"치사암 위험에 비치사암·수명손실을 가중",d103:"암 발생률 데이터에 치사율·생활장애를 가중",m:"사망 기반 → 발생 기반",src:"103 84항"},
+{g:"C",k:"n",tag:"c",t:"암 위해 계수 (×10⁻²/Sv, 전체 집단)",a:"6.0",b:"5.5",m:"성인: 4.8 → 4.1",src:"103 표1"},
+{g:"C",k:"n",tag:"c",t:"유전영향 계수 (×10⁻²/Sv, 전체 집단)",a:"1.3",b:"0.2",m:"성인: 0.8 → 0.1 · 모든 세대 → 2세대까지",src:"103 표1 · 79항"},
+{g:"C",k:"n",tag:"c",t:"위해 계수 합계 (×10⁻²/Sv, 전체 집단)",a:"7.3",b:"5.7",m:"성인: 5.6 → 4.2",src:"103 표1"},
+{g:"C",k:"c",tag:"c",t:"치사암 명목계수",a:"5.0 / 4.0",b:"위해조정 계수",d60:"치사암 명목계수 전체 집단 5.0 · 작업자 4.0 (×10⁻²/Sv)",d103:"이 지표 대신 위해조정 명목위험계수 사용",m:"60은 '치사', 103은 '위해조정'",src:"60 표B · 103 표1"},
+{g:"C",k:"n",tag:"s",t:"DDREF",a:"2",b:"2",m:"선량·선량률 효과계수는 그대로 2",src:"103 표1"},
+{g:"C",k:"c",tag:"c",t:"결정론적 영향의 용어",a:"결정론적 영향",b:"유해한 조직반응",d60:"결정론적 영향 ('비확률적 영향'이라는 이전 용어를 대체)",d103:"결정론적 영향을 '유해한 조직반응'이라고도 부름",m:"103 = 결정론적 영향(유해한 조직반응)",src:"103 55~56항"},
+{g:"C",k:"c",tag:"s",t:"태내 피폭",a:"100 · 300 mGy",b:"같음",d60:"기형은 100 mGy 미만이면 위험 없음, 중증 정신지체는 문턱 최소 300 mGy",d103:"60의 판단과 일치한다고 명시",m:"기형 100 mGy · 정신지체 300 mGy",src:"103 95~96항"},
+{g:"D",k:"t",tag:"s",t:"직무·공중 선량한도",rows:[["직무","5년 평균 연 20 mSv"],["어느 한 해","50 mSv 이하"],["수정체 / 피부·손발","150 / 500 mSv"],["공중","연 1 mSv (수정체 15, 피부 50)"]],b:"모두 같음",d103:"계획피폭상황에서 기존 한도 유지",m:"선량한도는 바뀌지 않았어요",src:"103 표8"},
+{g:"D",k:"c",tag:"c",t:"임신한 작업자",a:"복부 표면 2 mSv",b:"배아·태아 1 mSv",d60:"남은 임신기간 동안 복부 표면 2 mSv 또는 방사성핵종 섭취 1 mSv",d103:"남은 임신기간 동안 배아·태아에 1 mSv",m:"기준 대상이 복부 표면 → 배아·태아",src:"103 표8"},
+{g:"D",k:"t",tag:"c",t:"비상 작업자",rows:[["인명구조","선량 제한 없음"],["기타 비상 구조","약 500 mSv (피부 약 5 Sv)"]],b:"1000 또는 500 mSv",d103:"인명구조는 제한 없음(구조자 위험보다 다른 사람의 편익이 클 때), 그 외 구조운영 100 mSv 이하",m:"1000 mSv 이하: 심각한 결정론적 영향 방지",src:"103 표8"},
+{g:"D",k:"t",tag:"c",t:"비상 시 공중 방호 기준",rows:[["대피","2일에 5~50 mSv"],["일시 소개","1주에 50~500 mSv"],["영구 이주","첫해 100 또는 1000 mSv"],["안정옥소 (갑상선)","50~500 mSv"]],b:"연 20~100 mSv",d103:"조치별 기준 대신 방호전략 전체에 쓰는 참조준위(잔여선량)",m:"조치별 개입준위 → 하나의 참조준위",src:"103 표8 · 300항"},
+{g:"D",k:"t",tag:"c",t:"라돈",rows:[["조치준위","연 3~10 mSv"],["가정","200~600 Bq/m³"],["직장","500~1500 Bq/m³"]],b:"연 10 mSv 미만",d103:"참조준위 · 가정 600, 직장 1500 Bq/m³ 미만",m:"조치준위 → 참조준위",src:"103 표8"},
+{g:"D",k:"t",tag:"c",t:"기존 피폭 (NORM·잔류물)",rows:[["연 약 10 mSv 미만","개입 정당화 안 됨"],["연 약 10 mSv 초과","개입 정당화 가능"],["연 100 mSv까지","거의 모든 경우 정당"]],b:"연 1~20 mSv",d103:"참조준위를 상황에 따라 연 1~20 mSv 사이에서",m:"기존피폭상황 참조준위 1~20 mSv",src:"103 표8"},
+{g:"D",k:"t",tag:"s",t:"같은 값으로 남은 것",rows:[["직무 선량제약치","연 20 mSv 이하"],["폐기물 처분","연 0.3 mSv 이하"],["위안자·간병인","치료 1건당 5 mSv"],["의생명연구 자원자","0.1 · 1 · 10 mSv 4단계"]],b:"같음",d103:"추가: 장수명 핵종의 장기 성분 연 0.1 mSv 이하",m:"값은 그대로, 장수명 핵종 기준만 추가",src:"103 표8"}];
 const NUMS_I=[["ICRP 60 알파입자 방사선가중치","20","표 S-1"],["ICRP 60 생식선 조직가중치","0.20","표 S-2"],["ICRP 60 명목확률계수 성인작업자 / 전 집단","5.6 / 7.3 (×10⁻²/Sv)","표 S-3"],["ICRP 60 DDREF","2","S9"]];
 const BANNED=["관리자","운영자","운영진","admin","ssong","시발","씨발","ㅅㅂ","병신","ㅂㅅ","개새","좆","존나","섹스","fuck","shit","sex","니애미","느금"];
 
@@ -431,12 +442,33 @@ function icrp(){
   const ul=$("#ul");ul.innerHTML=`<h2 class="sec">단원</h2><ul class="list">${Object.keys(UI).map(u=>{const n=Q.filter(q=>q[1]===u).length;return `<li><button data-u="${u}"><span class="t"><b>${esc(UI[u])}</b><span>${n?`${n}문제`:"준비 중"} · 목표 ${TOTAL[u]}문제</span></span>${n?'<span class="pill">풀기</span>':""}</button></li>`}).join("")}</ul>`;
   ul.querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>{const qs=Q.filter(q=>q[1]===b.dataset.u);qs.length?quiz(order(qs),UI[b.dataset.u],icrp):toast("이 단원 문제는 곧 추가됩니다")});
   $("#nm").onclick=()=>numCards(NUMS_I,icrp,true);
-  $("#cm").onclick=()=>{V.innerHTML=`<button class="back" id="bk">← ICRP</button><h2 class="sec" style="margin-top:0">60 vs 103 비교 카드 <span class="note" style="font-weight:400">${CMP.reduce((n,g)=>n+g[1].length,0)}개</span></h2>
-  <p class="note" style="margin-top:0">ICRP 60(1990)과 103(2007) 원문을 대조해 정리했어요. 60 칸은 1990년 권고와 후속 간행물(ICRP 63·65·96 등)을 포함합니다. 묶음을 눌러 펼치세요.</p>
-  ${CMP.map((g,i)=>`<details class="cg"${i?"":" open"}><summary><b>${esc(g[0])}</b><span>${g[1].length}개</span></summary><table class="cmp"><thead><tr><th>주제</th><th>ICRP 60</th><th>ICRP 103</th></tr></thead><tbody>${g[1].map(r=>`<tr><td><b>${esc(r[0])}</b>${r[3]?`<small>${esc(r[3])}</small>`:""}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</tbody></table></details>`).join("")}
-  <p class="note">용어 주의: 60 번역본의 "직업상 피폭"은 현행 "직무피폭", "방사선 가중계수"는 현행 "방사선가중치"입니다. 의료피폭은 두 권고 모두 환자에게 선량한도를 적용하지 않고, 103은 진단참조준위(DRL) 사용을 강조합니다.</p>`;$("#bk").onclick=icrp};
+  $("#cm").onclick=()=>cmpList("");
 }
 
+
+
+/* ---------- 60 vs 103 비교 슬라이드 ---------- */
+const TAG={c:["바뀜","tc"],s:["같음","ts"],n:["신설","tn"]};
+function cmpList(f){const L=CS.map((c,i)=>[c,i]).filter(x=>!f||x[0].g===f);
+  V.innerHTML=`<button class="back" id="bk">← ICRP</button><h2 class="sec" style="margin-top:0">60 vs 103 비교 카드</h2><p class="note" style="margin-top:0">${CS.length}장 · 눌러서 슬라이드로 넘겨 보세요. 60 칸은 1990년 권고와 후속 간행물(ICRP 63·65·96 등)을 포함해요.</p>
+  <div class="chips"><button data-f="" class="${f?"":"on"}">전체 ${CS.length}</button>${Object.keys(CMPG).map(g=>`<button data-f="${g}" class="${f===g?"on":""}">${CMPG[g]} ${CS.filter(c=>c.g===g).length}</button>`).join("")}</div>
+  <div class="tagl"><span class="tg tc">바뀜</span><span class="tg ts">같음</span><span class="tg tn">신설</span></div>
+  <div class="thumbs">${L.map(([c,i])=>`<button class="th" data-i="${i}"><span class="r"><small>${c.g}-${String(i+1).padStart(2,"0")}</small><span class="tg ${TAG[c.tag][1]}">${TAG[c.tag][0]}</span></span><b>${esc(c.t)}</b><span class="ab"><em>${esc(c.a||"60")}</em><i>→</i><strong>${esc(c.b)}</strong></span></button>`).join("")}</div>
+  <p class="note">용어 주의: 60 번역본의 "직업상 피폭"은 현행 "직무피폭", "방사선 가중계수"는 현행 "방사선가중치"입니다. 의료피폭은 두 권고 모두 환자에게 선량한도를 적용하지 않고, 103은 진단참조준위(DRL)를 강조합니다.</p>`;
+  $("#bk").onclick=icrp;V.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>cmpList(b.dataset.f));
+  V.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>cmpSlide(L.map(x=>x[1]),L.findIndex(x=>x[1]==b.dataset.i),f));scrollTo(0,0)}
+function cmpSlide(ix,p,f){const i=ix[p],c=CS[i],num=x=>/^[\d.]+$/.test(x)?+x:null,A=num(c.a),B=num(c.b);let body="";
+  if(c.k==="n"){body=`<div class="two"><div class="p60"><small>ICRP 60 · 1990</small><span class="big">${esc(c.a)}</span></div><div class="p103"><small>ICRP 103 · 2007</small><span class="big">${esc(c.b)}</span></div></div>`;
+    if(A!=null&&B!=null&&A!==B){const mx=Math.max(A,B);body+=`<div class="bars"><div><span>60</span><i><b style="width:${A/mx*100}%"></b></i></div><div><span>103</span><i><b class="m" style="width:${B/mx*100}%"></b></i></div><small>${B<A?`103은 60의 ${Math.round(B/A*100)}% 수준`:`103은 60의 ${(B/A).toFixed(1)}배`}</small></div>`}}
+  else if(c.k==="c"){body=`<div class="p60 col"><small>ICRP 60 · 1990</small><h3>${esc(c.a)}</h3><p>${esc(c.d60)}</p></div><div class="arr" aria-hidden="true">↓</div><div class="p103 col"><small>ICRP 103 · 2007</small><h3>${esc(c.b)}</h3><p>${esc(c.d103)}</p></div>`}
+  else{body=`<div class="p60 col"><small>ICRP 60 · 1990 (후속 간행물 포함)</small>${c.rows.map(r=>`<div class="kv"><span>${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join("")}</div><div class="p103 col"><small>ICRP 103 · 2007</small><span class="big">${esc(c.b)}</span><p>${esc(c.d103)}</p></div>`}
+  V.innerHTML=`<div class="sl-top"><button class="back" id="bk">← 목록</button><span>${CMPG[c.g]} · ${p+1} / ${ix.length}</span></div>
+  <article class="slide"><div class="r"><small>${c.g}-${String(i+1).padStart(2,"0")}</small><span class="tg ${TAG[c.tag][1]}">${TAG[c.tag][0]}</span></div><h2>${esc(c.t)}</h2>${body}
+  <div class="memo"><small>외울 점</small><p>${esc(c.m)}</p></div><small class="src">근거 · ${esc(c.src)}</small></article>
+  <div class="dots">${ix.length<=12?ix.map((_,k)=>`<i class="${k===p?"on":""}"></i>`).join(""):`<span>${p+1} / ${ix.length}</span>`}</div>
+  <div class="sl-nav"><button class="btn ghost" id="pv" ${p?"":"disabled"}>← 이전</button><button class="btn" id="nx">${p<ix.length-1?"다음 →":"목록으로"}</button></div>`;
+  $("#bk").onclick=()=>cmpList(f);$("#pv").onclick=()=>p&&cmpSlide(ix,p-1,f);$("#nx").onclick=()=>p<ix.length-1?cmpSlide(ix,p+1,f):cmpList(f);
+  const sl=V.querySelector(".slide");let x0=null;sl.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});sl.addEventListener("touchend",e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(dx<-50&&p<ix.length-1)cmpSlide(ix,p+1,f);else if(dx>50&&p)cmpSlide(ix,p-1,f)});scrollTo(0,0)}
 
 /* ---------- 원문: 방사선 안전관리 등의 기술기준에 관한 규칙 ---------- */
 let RULE=null;
