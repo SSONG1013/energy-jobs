@@ -44,9 +44,9 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-of
 main{flex:1;padding:18px 18px 8px}
 .foot{padding:12px 18px 92px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
 .foot p{margin:4px 0}
-.tabs{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--app);border-top:1px solid var(--line);z-index:5}
+.tabs{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--app);border-top:1px solid var(--line);z-index:5}
 .tabs button{background:none;border:0;padding:8px 2px 10px;font-size:12px;line-height:1.25;min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;color:var(--mute);text-align:center;word-break:keep-all}
-@media(max-width:380px){.tabs button{font-size:11px}}
+@media(max-width:400px){.tabs button{font-size:11px}}
 .tabs button svg{width:22px;height:22px}
 .tabs button[aria-current=page]{color:var(--acc);font-weight:700}
 </style>
@@ -67,6 +67,7 @@ main{flex:1;padding:18px 18px 8px}
   <button data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</button>
   <button data-t="units"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M4 12h16M4 19h10"/></svg>원자력관계법령 문제</button>
   <button data-t="icrp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>ICRP 문제</button>
+  <button data-t="orig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>원문</button>
   <button data-t="rank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V11M10 20V5M16 20v-6M22 20H2"/></svg>랭킹</button>
   <button data-t="wrong"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12l6 6M15 12l-6 6"/></svg>오답노트</button>
 </nav>
@@ -121,6 +122,17 @@ main{flex:1;padding:18px 18px 8px}
 .cmp{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:14px;overflow:hidden}
 .cmp th,.cmp td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
 .cmp th{background:var(--app);font-size:13px}
+.law h3{font-size:20px;margin:4px 0 12px}.law p{margin:0 0 8px;line-height:1.7}.law .l1{padding-left:1.2em;text-indent:-1.2em}.law .l2{padding-left:2.4em;text-indent:-1.2em}.law .l3{padding-left:3.4em;text-indent:-1.2em}
+.crumb{font-size:13px;color:var(--mute)}
+.toc details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;overflow:hidden}
+.toc summary{padding:13px 14px;font-weight:700;cursor:pointer;min-height:48px}
+.toc .sub{font-size:13px;color:var(--mute);padding:8px 14px 2px;font-weight:700}
+.toc button{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:11px 14px;min-height:44px;font-size:15px}
+.toc button b{color:var(--acc);margin-right:6px}
+.hit{background:var(--acc2);border-radius:3px}
+.sheet{position:fixed;inset:0;z-index:20;background:var(--app);overflow:auto;padding:16px 18px 40px}
+.sheet .in{max-width:460px;margin:0 auto}
+.srch{margin:10px 0 14px}
 dialog{border:0;border-radius:20px;padding:20px;width:min(92vw,380px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgb(0 0 0/.45)}
 label{display:block;font-size:14px;font-weight:700;margin:10px 0 4px}
@@ -313,7 +325,8 @@ function quiz(qs,label,back,wrongMode){
     <div class="row" style="margin-top:10px">${i>0?'<button class="btn ghost" id="pq">← 이전 문제</button>':""}<span id="nxw" style="display:contents"></span></div>`;
     if(i>0)$("#pq").onclick=()=>{i--;draw()};
     const show=()=>{const box=V.querySelector(".opts");box.dataset.done=1;const ok=r.k===q[5];box.querySelector(`[data-k="${q[5]}"]`).classList.add("ok");if(!ok)box.querySelector(`[data-k="${r.k}"]`).classList.add("no");
-      $("#ex").innerHTML=`<div class="exp"><b>${ok?(r.got?"정답이에요 +"+r.got+"점":r.again?"정답 (오늘 이미 점수를 받은 문제)":"정답이에요"):"오답 — 단원별 오답노트에 저장"}</b>${esc(q[6])}<span class="src">근거: ${esc(q[7])}</span></div>`;
+      $("#ex").innerHTML=`<div class="exp"><b>${ok?(r.got?"정답이에요 +"+r.got+"점":r.again?"정답 (오늘 이미 점수를 받은 문제)":"정답이에요"):"오답 — 단원별 오답노트에 저장"}</b>${esc(q[6])}<span class="src">근거: ${esc(q[7])}</span>${!isI(q[1])&&artNo(q[7])?`<button class="btn ghost" id="og" style="margin-top:10px;min-height:44px;font-size:15px">원문 보기 (${artNo(q[7])})</button>`:""}</div>`;
+      if($("#og"))$("#og").onclick=()=>sheet(artNo(q[7]));
       $("#nxw").innerHTML=`<button class="btn" id="nq">${i+1<qs.length?"다음 문제 →":"결과 보기"}</button>`;
       $("#nq").onclick=()=>{i++;i<qs.length?draw():done()};$("#nq").focus()};
     if(r.k!=null)return show();
@@ -374,8 +387,45 @@ function icrp(){
   <p class="note">용어 주의: 60 번역본의 "직업상 피폭"은 현행 "직무피폭", "방사선 가중계수"는 현행 "방사선가중치"입니다.</p>`;$("#bk").onclick=icrp};
 }
 
-const VIEWS={home,units:()=>unitList(U,"원자력관계법령 문제 · 기술기준 규칙"),icrp,rank,wrong};
-function tab(t){document.querySelectorAll(".tabs button").forEach(b=>{if(b.dataset.t===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});VIEWS[t]();window.scrollTo(0,0)}
+
+/* ---------- 원문: 방사선 안전관리 등의 기술기준에 관한 규칙 ---------- */
+let RULE=null;
+async function loadRule(){if(RULE)return RULE;const r=await fetch("./data/ri-rule.json");RULE=await r.json();return RULE}
+const artNo=src=>{const m=String(src).match(/제\d+조(의\d+)?/);return m?m[0]:null};
+function paraHTML(t,hl){const cls=/^[①-⑳]/.test(t)?"":/^\d+\.\s/.test(t)?"l1":/^[가-하]\.\s/.test(t)?"l2":/^\d+\)/.test(t)?"l3":"";let h=esc(t);if(hl){const e=esc(hl).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");h=h.replace(new RegExp(e,"g"),m=>`<mark class="hit">${m}</mark>`)}return `<p class="${cls}">${h}</p>`}
+function artHTML(a,hl){const qs=Q.filter(q=>!isI(q[1])&&artNo(q[7])===a.no);
+  return `<p class="crumb">${esc([a.ch,a.se,a.gw].filter(Boolean).join(" › "))}</p><article class="law"><h3>${esc(a.no)} (${esc(a.t)})</h3>${a.p.map(t=>paraHTML(t,hl)).join("")}</article>
+  ${qs.length?`<button class="btn" id="aq" style="margin-top:12px">이 조문 문제 풀기 (${qs.length})</button>`:""}
+  <div class="row" style="margin-top:8px"><button class="btn ghost" id="ap">← 이전 조</button><button class="btn ghost" id="an">다음 조 →</button></div>
+  <p class="note">2023. 9. 25. 시행본(원자력안전위원회규칙 제32호)을 PDF에서 옮긴 것이라 띄어쓰기가 원본과 조금 다를 수 있어요. 최신 조문은 <a href="https://www.law.go.kr/" style="color:inherit">국가법령정보센터</a>에서 확인하세요.</p>`}
+function bindArt(i,root,go,hl){const a=RULE.arts[i],qs=Q.filter(q=>!isI(q[1])&&artNo(q[7])===a.no);
+  const aq=root.querySelector("#aq");if(aq)aq.onclick=()=>{closeSheet();quiz(order(qs),a.no+" "+a.t,()=>tab("orig"))};
+  const ap=root.querySelector("#ap"),an=root.querySelector("#an");ap.disabled=i===0;an.disabled=i===RULE.arts.length-1;
+  ap.onclick=()=>go(i-1);an.onclick=()=>go(i+1)}
+async function orig(){
+  V.innerHTML=`<p class="lede">원문을 불러오는 중…</p>`;
+  try{await loadRule()}catch(e){V.innerHTML=`<p class="lede">원문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.</p>`;return}
+  const groups=[];RULE.arts.forEach((a,i)=>{let g=groups.find(x=>x.ch===a.ch);if(!g)groups.push(g={ch:a.ch,items:[]});g.items.push([a,i])});
+  V.innerHTML=`<h2 class="sec" style="margin-top:0">원문 · 방사선 안전관리 등의 기술기준에 관한 규칙</h2><p class="note" style="margin-top:0">원자력안전위원회규칙 제32호 · 2023. 9. 25. 시행 · 문제 풀이와 따로, 원문으로 공부하고 싶을 때 보세요.</p>
+  <div class="srch"><label for="q" style="margin:0 0 4px">원문 검색</label><input id="q" type="search" placeholder="예: 관리구역, 0.74, 밀봉선원" autocomplete="off"></div><div id="res"></div>
+  <div class="toc" id="toc">${groups.map(g=>{let last="";return `<details><summary>${esc(g.ch)}</summary>${g.items.map(([a,i])=>{const sub=[a.se,a.gw].filter(Boolean).join(" · ");const head=sub&&sub!==last?`<div class="sub">${esc(sub)}</div>`:"";last=sub||last;return head+`<button data-i="${i}"><b>${esc(a.no)}</b>${esc(a.t)}</button>`}).join("")}</details>`}).join("")}</div>
+  <h2 class="sec">ICRP 60·103 원문</h2><p class="note" style="margin-top:0">ICRP 권고 번역본은 저작권이 있는 출판물이라 앱에 싣지 않아요. 대한방사선방어학회 등이 배포한 한국어 번역본을 함께 보세요. ICRP 문제 해설에는 근거 절 번호가 적혀 있어요.</p>`;
+  const show=(i,hl)=>{V.innerHTML=`<button class="back" id="bk">← 원문 목차</button>${artHTML(RULE.arts[i],hl)}`;$("#bk").onclick=orig;bindArt(i,V,j=>show(j),hl);window.scrollTo(0,0)};
+  V.querySelectorAll("#toc [data-i]").forEach(b=>b.onclick=()=>show(+b.dataset.i));
+  const q=$("#q"),res=$("#res");
+  q.oninput=()=>{const t=q.value.trim();if(t.length<2){res.innerHTML="";$("#toc").hidden=false;return}
+    const hits=[];RULE.arts.forEach((a,i)=>{const full=a.t+" "+a.p.join(" ");const k=full.indexOf(t);if(k>=0)hits.push([a,i,full.slice(Math.max(0,k-20),k+t.length+40)])});
+    $("#toc").hidden=true;
+    res.innerHTML=hits.length?`<p class="note" style="margin:0 0 6px">${hits.length}개 조문</p><div class="toc"><details open><summary>검색 결과</summary>${hits.slice(0,60).map(([a,i,sn])=>`<button data-i="${i}"><b>${esc(a.no)}</b>${esc(a.t)}<br><small style="color:var(--mute)">…${esc(sn).split(esc(t)).join(`<mark class="hit">${esc(t)}</mark>`)}…</small></button>`).join("")}</details></div>`:`<p class="lede">"${esc(t)}"가 들어간 조문이 없어요.</p>`;
+    res.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>show(+b.dataset.i,t))};
+}
+async function sheet(no){try{await loadRule()}catch(e){toast("원문을 불러오지 못했어요");return}
+  const i=RULE.arts.findIndex(a=>a.no===no);if(i<0){toast("원문에서 찾지 못했어요");return}
+  let el=$("#sheet");if(!el){el=document.createElement("div");el.id="sheet";el.className="sheet";document.body.appendChild(el)}
+  const show=j=>{el.innerHTML=`<div class="in"><button class="back" id="sx">← 문제로 돌아가기</button>${artHTML(RULE.arts[j])}</div>`;el.querySelector("#sx").onclick=closeSheet;bindArt(j,el,show);el.scrollTop=0};show(i)}
+function closeSheet(){const el=$("#sheet");if(el)el.remove()}
+const VIEWS={home,units:()=>unitList(U,"원자력관계법령 문제 · 기술기준 규칙"),icrp,orig,rank,wrong};
+function tab(t){closeSheet();document.querySelectorAll(".tabs button").forEach(b=>{if(b.dataset.t===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});VIEWS[t]();window.scrollTo(0,0)}
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>tab(b.dataset.t));
 const cur=()=>document.querySelector(".tabs [aria-current]")?.dataset.t||"home";
 
