@@ -272,6 +272,7 @@ function home(){
   <div class="stat"><div><b>${P.mLaw}</b><span>법령 점수 (이번 달)</span></div><div><b>${P.mIcrp}</b><span>ICRP 점수 (이번 달)</span></div><div><b>${P.dPts}/100</b><span>오늘 받은 점수</span></div><div><b>${P.mDays.length}일</b><span>이번 달 출석</span></div></div>
   ${weak?`<h2 class="sec">약한 단원</h2><ul class="list"><li><button data-wu="${weak[0]}"><span class="t"><b>${esc(uname(weak[0]))}</b><span>오답 ${weak[1]}개 · 오답만 다시 풀기</span></span><span class="pill">추천</span></button></li></ul>`:""}
   ${S.nick?"":`<button class="btn ghost" id="lg" style="margin-top:14px">로그인하고 랭킹 참여하기</button>`}
+  ${matchMedia("(display-mode: standalone)").matches||navigator.standalone?"":`<a class="btn ghost" href="./ri-install.html" style="margin-top:8px;text-decoration:none">휴대폰 홈 화면에 앱으로 설치하기</a>`}
   <p class="note">지금은 법령 ${lawQ}문제 · ICRP ${Q.length-lawQ}문제가 들어 있고, 법령 5,000 · ICRP 350문제까지 계속 추가됩니다. 하루 문제 10개를 풀면 출석입니다. 남은 오답 ${wn}개.</p>`;
   $("#go").onclick=()=>studyCards(pick(CARDS,3),()=>numCards(pick(NUMS,3),()=>quiz(order(Q.filter(q=>!isI(q[1]))).slice(0,10),"오늘 분량")));
   const w=V.querySelector("[data-wu]");if(w)w.onclick=()=>wrongQuiz(w.dataset.wu);
