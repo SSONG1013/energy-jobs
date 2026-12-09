@@ -9,20 +9,18 @@ python3 scripts/ri_review_pack.py new.json
 """
 import json, re, sys
 from pathlib import Path
-
-ROOT = Path(__file__).resolve().parent.parent / "docs" / "data"
-RULE = {a["no"]: a for a in json.loads((ROOT / "ri-rule.json").read_text(encoding="utf-8"))["arts"]}
+from ri_src import ROOT, ARTS as RULE, refs  # RULE: key("제N조" / "시행령 제N조") → 조문
 ANNEX = {a["no"].replace(" ", ""): a for a in json.loads((ROOT / "ri-annex.json").read_text(encoding="utf-8"))["annex"]}
 OLD = json.loads((ROOT / "ri-questions.json").read_text(encoding="utf-8"))
 NEW = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 
 by_art = {}
 for q in OLD:
-    for no in re.findall(r"제\d+조(?:의\d+)?", q[7]):
+    for no in refs(q[7]):
         by_art.setdefault(no, []).append(q)
 
 for q in NEW:
-    arts = re.findall(r"제\d+조(?:의\d+)?", q[7])
+    arts = refs(q[7])
     print("=" * 70)
     print(f"{q[0]} [{q[1]} · {q[2]}] {q[3]}")
     for k, o in enumerate(q[4]):

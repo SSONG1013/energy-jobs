@@ -3,7 +3,9 @@
 python3 scripts/ri_check.py
 - 형식: [id, 단원, 난이도(하/중/상), 문제, 보기(2 또는 4개), 정답 index, 해설, 근거]
 - id 중복, 정답 범위, 보기 중복
-- 법령 문제(L): 근거 조문이 원문에 있는지, 정답 보기의 숫자가 근거 조문에 나오는지
+- 법령 문제(L): 근거 조문이 원문(규칙 또는 시행령)에 있는지, 정답 보기의 숫자가 근거 조문에 나오는지
+  (시행령 근거는 "시행령 제N조 …". 시행령 단원 d1·d5·d6·d7 문제는 근거가 시행령 조문이어야 함.
+   시행령 별표는 앱에 없으므로 시행령 문제는 별표를 근거로 쓰지 않음)
   (문제에 '아닌/않은/옳지 않은'이 있으면 숫자 검사 생략)
 - 중복 문제: 문제 문장이 거의 같거나(유사도 0.9 이상), 같은 근거·같은 정답 문장인 경우
 - 법령 문제의 문제·보기에 조문·별표 번호(제N조·제N항·제N호·별표 N·부표 N·N란)를 쓰지 않음 (근거 칸에만)
@@ -11,16 +13,14 @@ python3 scripts/ri_check.py
 """
 import json, re, sys
 from difflib import SequenceMatcher
-from pathlib import Path
+from ri_src import ROOT, ARTS, UNITS as SRC_UNITS, refs
 
-ROOT = Path(__file__).resolve().parent.parent / "docs" / "data"
-RULE = json.loads((ROOT / "ri-rule.json").read_text(encoding="utf-8"))["arts"]
 Q = json.loads((ROOT / "ri-questions.json").read_text(encoding="utf-8"))
-txt = {a["no"]: (a["t"] + " " + " ".join(a["p"])).replace(" ", "") for a in RULE}
+txt = {k: (a["t"] + " " + " ".join(a["p"])).replace(" ", "") for k, a in ARTS.items()}
 ANNEX = {a["no"].replace(" ", ""): (a["t"] + " " + " ".join(a["p"])).replace(" ", "") for a in json.loads((ROOT / "ri-annex.json").read_text(encoding="utf-8"))["annex"]}
 NUMREF = re.compile(r"별표|(?<![외내])부표|제\s?\d+\s?(?:조|항|호)|\d+란")
 IMG = re.compile(r"\[\[그림:([a-z0-9-]+)\]\]")
-UNITS = {"u%d" % i for i in range(1, 11) if i != 2} | {"i60a", "i60b", "i60c", "i60d", "i103a", "i103b", "i103c", "i103d", "i103e", "i103f"}
+UNITS = {u[0] for u in SRC_UNITS} | {"i60a", "i60b", "i60c", "i60d", "i103a", "i103b", "i103c", "i103d", "i103e", "i103f"}
 
 EXEMPT = {"L114"}  # 단위 환산 문제 등 숫자 검사 예외
 err = []
@@ -39,9 +39,15 @@ for q in Q:
     if len(set(o)) != len(o): err.append(f"{i}: 보기 중복")
     if not e or not src: err.append(f"{i}: 해설·근거 없음")
     if i.startswith("L"):
-        arts = re.findall(r"제\d+조(?:의\d+)?", src)
+        arts = refs(src)
         if not arts or any(x not in txt for x in arts):
             err.append(f"{i}: 근거 조문 없음 ({src})"); continue
+        if u.startswith("d") and not arts[0].startswith("시행령"):
+            err.append(f"{i}: 시행령 단원인데 근거가 시행령 조문이 아님 ({src})")
+        if u.startswith("u") and arts[0].startswith("시행령"):
+            err.append(f"{i}: 규칙 단원인데 첫 근거가 시행령 조문임 ({src})")
+        if "별표" in src and any(x.startswith("시행령") for x in arts):
+            err.append(f"{i}: 시행령 문제는 별표를 근거로 쓰지 않음 (시행령 별표 원문이 앱에 없음)")
         if NUMREF.search(IMG.sub("", s)) or any(NUMREF.search(x) for x in o):
             err.append(f"{i}: 문제·보기에 조문/별표 번호 — 내용으로 바꿔 쓰기 (번호는 근거 칸에만)")
         for im in IMG.findall(s):
@@ -61,7 +67,7 @@ for q in Q:
     key = norm(q[3]) + "|" + norm(q[4][q[5]])
     if key in seen: err.append(f"중복: {seen[key]} ~ {q[0]} (문제·정답 동일)")
     seen[key] = q[0]
-    g = re.findall(r"제\d+조(?:의\d+)?", q[7])
+    g = refs(q[7])
     groups[g[0] if g else q[7].split(" ")[0] + q[7].split(" ")[1] if len(q[7].split(" "))>1 else q[7]].append(q)
 for g, qs in groups.items():
     for x in range(len(qs)):

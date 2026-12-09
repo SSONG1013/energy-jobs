@@ -53,7 +53,7 @@ main{flex:1;padding:18px 18px 8px}
 <div class="app">
 <header class="top">
   <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ffd21f" stroke="#17130b" stroke-width="1.5"/><g fill="#c4105a"><path d="M20 20 L14 9.6 A12 12 0 0 1 26 9.6 Z"/><path d="M20 20 L32 20 A12 12 0 0 1 26 30.4 Z"/><path d="M20 20 L14 30.4 A12 12 0 0 1 8 20 Z"/></g><circle cx="20" cy="20" r="3.4" fill="#c4105a" stroke="#ffd21f" stroke-width="1.5"/></svg>
-  <div><h1>RI 법령 데일리</h1><small>기술기준 규칙 제32호(2023. 9. 25.) 기준 · 문제 계속 추가 중</small></div>
+  <div><h1>RI 법령 데일리</h1><small>기술기준 규칙 제32호(2023. 9. 25.) · 시행령(2026. 11. 20.) 기준 · 문제 계속 추가 중</small></div>
   <button class="who" id="who" type="button">로그인</button>
 </header>
 <main id="view" aria-live="polite"></main>
@@ -176,8 +176,9 @@ input{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid 
 <script>
 {
 const U={u1:"제1장 총칙",u3:"제3장 제1절 시설기준",u4:"제3장 제2절 취급기준",u5:"제3장 제3절 의료분야",u6:"제3장 제4절 방사선투과검사",u7:"제3장 제5~7절 판매·신고·대형",u8:"제4장 방사성폐기물",u9:"제5장 포장 및 운반",u10:"제6장 저장용기 + 별표"};
+const D={d1:"시행령 제1장 총칙",d5:"시행령 제5장 방사성동위원소등·방사성폐기물 관리",d6:"시행령 제6장 폐기 및 운반 등",d7:"시행령 제7장 방사선피폭선량의 판독"};
 const UI={i60a:"ICRP 60 제3장 생물학적 측면",i60b:"ICRP 60 제4장 개념 체계",i60c:"ICRP 60 제5장 지속적행위 방호체계",i60d:"ICRP 60 제6장 개입",i103a:"ICRP 103 제2장 목표와 범위",i103b:"ICRP 103 제3장 생물학적 측면",i103c:"ICRP 103 제4장 방호에 사용하는 양",i103d:"ICRP 103 제5장 사람 방호체계",i103e:"ICRP 103 제6장 권고의 이행",i103f:"ICRP 103 제7장 의료피폭"};
-const TOTAL={u1:60,u3:190,u4:180,u5:50,u6:80,u7:60,u8:120,u9:220,u10:40,i60a:25,i60b:20,i60c:40,i60d:15,i103a:20,i103b:35,i103c:40,i103d:70,i103e:45,i103f:40};
+const TOTAL={d1:40,d5:80,d6:70,d7:10,u1:60,u3:190,u4:180,u5:50,u6:80,u7:60,u8:120,u9:220,u10:40,i60a:25,i60b:20,i60c:40,i60d:15,i103a:20,i103b:35,i103c:40,i103d:70,i103e:45,i103f:40};
 // q: [id, unit, 난이도, 문제, 보기, 정답 index, 해설, 근거]
 const Q=[
 ["L1","u1","중","방사선관리구역을 정하는 외부방사선량률 기준값은?",["1주당 400마이크로시버트","1주당 1밀리시버트","1개월당 400마이크로시버트","1년당 20밀리시버트"],0,"외부방사선량률이 1주당 400 μSv를 초과할 우려가 있는 곳을 방사선관리구역으로 관리합니다.","제3조 제1항 제1호"],
@@ -273,7 +274,7 @@ const $=s=>document.querySelector(s),V=$("#view");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),1800)};
 const isI=u=>u.startsWith("i");
-const uname=u=>U[u]||UI[u];
+const uname=u=>U[u]||D[u]||UI[u];
 
 /* ---------- 한국 시간 기준 기간 ---------- */
 const kst=(o=0)=>new Date(Date.now()+9*3600e3+o);
@@ -353,8 +354,8 @@ function home(){
   ${S.nick?"":`<button class="btn ghost" id="lg" style="margin-top:14px">로그인하고 랭킹 참여하기</button>`}
   ${matchMedia("(display-mode: standalone)").matches||navigator.standalone?"":`<a class="btn ghost" href="./ri-install.html" style="margin-top:8px;text-decoration:none">휴대폰 홈 화면에 앱으로 설치하기</a>`}
   <h2 class="sec">앱 현황</h2>
-  <div class="stat"><div><b>${lawQ.toLocaleString()}</b><span>법령 문제 (목표 5,000)</span></div><div><b>${(Q.length-lawQ).toLocaleString()}</b><span>ICRP 문제 (목표 350)</span></div><div><b>${solvedN}</b><span>내가 푼 문제</span></div><div><b>${wn} / ${kn}</b><span>남은 오답 / 외움</span></div></div>
-  <p class="note">법령 문제는 「방사선 안전관리 등의 기술기준에 관한 규칙」 9개 단원(제2장 핵물질의 사용은 RI 면허와 관련이 없어 제외), ICRP 문제는 ICRP 60·103 10개 단원에서 냈고, 원문 탭에서 규칙 181개 조문을 볼 수 있어요. 오늘 분량은 조문 카드 10 · 숫자 카드 10 · 문제 20이고, 하루 문제 10개 이상 풀면 출석(+5점)이에요. 문제는 계속 추가됩니다.</p>`;
+  <div class="stat"><div><b>${lawQ.toLocaleString()}</b><span>법령 문제 (목표 6,000)</span></div><div><b>${(Q.length-lawQ).toLocaleString()}</b><span>ICRP 문제 (목표 350)</span></div><div><b>${solvedN}</b><span>내가 푼 문제</span></div><div><b>${wn} / ${kn}</b><span>남은 오답 / 외움</span></div></div>
+  <p class="note">법령 문제는 「방사선 안전관리 등의 기술기준에 관한 규칙」 9개 단원(제2장 핵물질의 사용은 RI 면허와 관련이 없어 제외)과 「원자력안전법 시행령」 4개 단원(제1·5·6·7장), ICRP 문제는 ICRP 60·103 10개 단원에서 냈고, 원문 탭에서 규칙 181개 조문과 시행령 해당 장 조문을 볼 수 있어요. 오늘 분량은 조문 카드 10 · 숫자 카드 10 · 문제 20이고, 하루 문제 10개 이상 풀면 출석(+5점)이에요. 문제는 계속 추가됩니다.</p>`;
   $("#go").onclick=()=>studyCards(freshCards(CARDS,10),()=>numCards(freshNums(NUMS,10),()=>quiz(order(Q.filter(q=>!isI(q[1]))).slice(0,20),"오늘 분량")));
   const w=V.querySelector("[data-wu]");if(w)w.onclick=()=>wrongQuiz(w.dataset.wu);
   const lg=$("#lg");if(lg)lg.onclick=openLogin;
@@ -373,7 +374,7 @@ function unitMenu(u){
   $("#mq").onclick=()=>quiz(order(Q.filter(q=>q[1]===u)),uname(u),()=>unitMenu(u));
 }
 function studyCards(cs,next){
-  V.innerHTML=`<p class="qmeta">조문 카드 · 옆으로 넘기기</p><div class="cards" id="cs">${cs.map((c,i)=>`<article><span class="pill">${esc(uname(c[0]))}</span><h3>${esc(c[1])}</h3><p${c[4]?' class="raw"':""}>${esc(c[2])}</p>${c[3]?`<p><b>${c[4]?"이 조문의 숫자":"꼭 외울 것"}</b><br>${esc(c[3])}</p>`:""}<p class="note">${i+1} / ${cs.length} · 기준: 제32호(2023. 9. 25.)</p></article>`).join("")}</div>
+  V.innerHTML=`<p class="qmeta">조문 카드 · 옆으로 넘기기</p><div class="cards" id="cs">${cs.map((c,i)=>`<article><span class="pill">${esc(uname(c[0]))}</span><h3>${esc(c[1])}</h3><p${c[4]?' class="raw"':""}>${esc(c[2])}</p>${c[3]?`<p><b>${c[4]?"이 조문의 숫자":"꼭 외울 것"}</b><br>${esc(c[3])}</p>`:""}<p class="note">${i+1} / ${cs.length} · 기준: ${c[0][0]==="d"?"시행령 대통령령 제36844호(2026. 11. 20.)":"제32호(2023. 9. 25.)"}</p></article>`).join("")}</div>
   <div class="row" style="margin-top:12px"><button class="btn ghost" id="pv">이전</button><button class="btn ghost" id="nx">다음</button></div><button class="btn" id="dn" style="margin-top:8px">다 읽었어요</button>`;
   const el=$("#cs"),go=d=>el.scrollBy({left:d*el.clientWidth,behavior:"smooth"});
   $("#pv").onclick=()=>go(-1);$("#nx").onclick=()=>go(1);
@@ -496,16 +497,19 @@ function cmpSlide(ix,p,f){const i=ix[p],c=CS[i],num=x=>/^[\d.]+$/.test(x)?+x:nul
 /* ---------- 원문: 방사선 안전관리 등의 기술기준에 관한 규칙 ---------- */
 let RULE=null;
 async function loadRule(){if(RULE)return RULE;const r=await fetch("./data/ri-rule.json");RULE=await r.json();return RULE}
-const artNo=src=>{const m=String(src).match(/제\d+조(의\d+)?/);return m?m[0]:null};
+/* 원자력안전법 시행령(제1·5·6·7장): 근거가 "시행령 제N조"로 시작하는 문제의 원문 */
+let DEC=null;async function loadDec(){if(DEC)return DEC;const r=await fetch("./data/ri-decree.json");DEC=await r.json();return DEC}
+const artNo=src=>{const m=String(src).match(/(시행령\s*)?(제\d+조(의\d+)?)/);return m?(m[1]?"시행령 ":"")+m[2]:null};
+const isDec=d=>d&&d===DEC,akey=(a,d)=>(isDec(d)?"시행령 ":"")+a.no;
 function paraHTML(t,hl){const cls=/^[①-⑳]/.test(t)?"":/^\d+\.\s/.test(t)?"l1":/^[가-하]\.\s/.test(t)?"l2":/^\d+\)/.test(t)?"l3":"";let h=esc(t);if(hl){const e=esc(hl).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");h=h.replace(new RegExp(e,"g"),m=>`<mark class="hit">${m}</mark>`)}return `<p class="${cls}">${h}</p>`}
-function artHTML(a,hl){const qs=Q.filter(q=>!isI(q[1])&&artNo(q[7])===a.no);
-  return `<p class="crumb">${esc([a.ch,a.se,a.gw].filter(Boolean).join(" › "))}</p><article class="law"><h3>${esc(a.no)} (${esc(a.t)})</h3>${a.p.map(t=>paraHTML(t,hl)).join("")}</article>
+function artHTML(a,hl,d){d=d||RULE;const qs=Q.filter(q=>!isI(q[1])&&artNo(q[7])===akey(a,d));
+  return `<p class="crumb">${esc([a.ch,a.se,a.gw].filter(Boolean).join(" › "))}</p><article class="law"><h3>${esc(akey(a,d))} (${esc(a.t)})</h3>${a.p.map(t=>paraHTML(t,hl)).join("")}</article>
   ${qs.length?`<button class="btn" id="aq" style="margin-top:12px">이 조문 문제 풀기 (${qs.length})</button>`:""}
   <div class="row" style="margin-top:8px"><button class="btn ghost" id="ap">← 이전 조</button><button class="btn ghost" id="an">다음 조 →</button></div>
-  <p class="note">2023. 9. 25. 시행본(원자력안전위원회규칙 제32호)을 PDF에서 옮긴 것이라 띄어쓰기가 원본과 조금 다를 수 있어요. 최신 조문은 <a href="https://www.law.go.kr/" style="color:inherit">국가법령정보센터</a>에서 확인하세요.</p>`}
-function bindArt(i,root,go,hl){const a=RULE.arts[i],qs=Q.filter(q=>!isI(q[1])&&artNo(q[7])===a.no);
-  const aq=root.querySelector("#aq");if(aq)aq.onclick=()=>{closeSheet();quiz(order(qs),a.no+" "+a.t,()=>tab("orig"))};
-  const ap=root.querySelector("#ap"),an=root.querySelector("#an");ap.disabled=i===0;an.disabled=i===RULE.arts.length-1;
+  <p class="note">${isDec(d)?"원자력안전법 시행령 2026. 11. 20. 시행본(대통령령 제36844호)":"2023. 9. 25. 시행본(원자력안전위원회규칙 제32호)"}을 PDF에서 옮긴 것이라 띄어쓰기가 원본과 조금 다를 수 있어요. 최신 조문은 <a href="https://www.law.go.kr/" style="color:inherit">국가법령정보센터</a>에서 확인하세요.</p>`}
+function bindArt(i,root,go,hl,d){d=d||RULE;const a=d.arts[i],qs=Q.filter(q=>!isI(q[1])&&artNo(q[7])===akey(a,d));
+  const aq=root.querySelector("#aq");if(aq)aq.onclick=()=>{closeSheet();quiz(order(qs),akey(a,d)+" "+a.t,()=>tab("orig"))};
+  const ap=root.querySelector("#ap"),an=root.querySelector("#an");ap.disabled=i===0;an.disabled=i===d.arts.length-1;
   ap.onclick=()=>go(i-1);an.onclick=()=>go(i+1)}
 async function orig(){
   V.innerHTML=`<p class="lede">원문을 불러오는 중…</p>`;
@@ -515,16 +519,20 @@ async function orig(){
   <div class="srch"><label for="q" style="margin:0 0 4px">원문 검색</label><input id="q" type="search" placeholder="예: 관리구역, 0.74, 밀봉선원" autocomplete="off"></div><div id="res"></div>
   <div class="toc" id="toc">${groups.map(g=>{let last="";return `<details><summary>${esc(g.ch)}</summary>${g.items.map(([a,i])=>{const sub=[a.se,a.gw].filter(Boolean).join(" · ");const head=sub&&sub!==last?`<div class="sub">${esc(sub)}</div>`:"";last=sub||last;return head+`<button data-i="${i}"><b>${esc(a.no)}</b>${esc(a.t)}</button>`}).join("")}</details>`}).join("")}</div>
   <div class="toc" id="axtoc"><details><summary>별표 (표지 그림·한도표)</summary><div id="axl"><p class="note" style="padding:0 14px">불러오는 중…</p></div></details></div>
+  <h2 class="sec">원문 · 원자력안전법 시행령</h2><p class="note" style="margin-top:0">대통령령 제36844호 · 2026. 11. 20. 시행 · RI 면허와 관련된 제1장 총칙, 제5장, 제6장, 제7장만 실었어요. 시행령 별표(선량한도 등)는 아직 싣지 않았어요.</p>
+  <div class="toc" id="dtoc"><p class="note" style="padding:0 14px">불러오는 중…</p></div>
   <h2 class="sec">ICRP 60·103 원문</h2><p class="note" style="margin-top:0">ICRP 권고 번역본은 저작권이 있는 출판물이라 앱에 싣지 않아요. 대한방사선방어학회 등이 배포한 한국어 번역본을 함께 보세요. ICRP 문제 해설에는 근거 절 번호가 적혀 있어요.</p>`;
-  const show=(i,hl)=>{V.innerHTML=`<button class="back" id="bk">← 원문 목차</button>${artHTML(RULE.arts[i],hl)}`;$("#bk").onclick=orig;bindArt(i,V,j=>show(j),hl);window.scrollTo(0,0)};
+  const show=(i,hl,d)=>{d=d||RULE;V.innerHTML=`<button class="back" id="bk">← 원문 목차</button>${artHTML(d.arts[i],hl,d)}`;$("#bk").onclick=orig;bindArt(i,V,j=>show(j,null,d),hl,d);window.scrollTo(0,0)};
+  const tocHTML=arts=>{const gs=[];arts.forEach((a,i)=>{let g=gs.find(x=>x.ch===a.ch);if(!g)gs.push(g={ch:a.ch,items:[]});g.items.push([a,i])});return gs.map(g=>{let last="";return `<details><summary>${esc(g.ch)}</summary>${g.items.map(([a,i])=>{const sub=[a.se,a.gw].filter(Boolean).join(" · ");const head=sub&&sub!==last?`<div class="sub">${esc(sub)}</div>`:"";last=sub||last;return head+`<button data-i="${i}"><b>${esc(a.no)}</b>${esc(a.t)}</button>`}).join("")}</details>`}).join("")};
+  loadDec().then(Dd=>{const t=$("#dtoc");if(!t)return;t.innerHTML=tocHTML(Dd.arts);t.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>show(+b.dataset.i,null,Dd))}).catch(()=>{const t=$("#dtoc");if(t)t.innerHTML=`<p class="note" style="padding:0 14px">시행령을 불러오지 못했어요.</p>`});
   V.querySelectorAll("#toc [data-i]").forEach(b=>b.onclick=()=>show(+b.dataset.i));
   loadAnnex().then(A=>{const l=$("#axl");if(!l)return;l.innerHTML=A.annex.map((a,k)=>`<button data-ax="${k}"><b>${esc(a.no)}</b>${esc(a.t)}</button>`).join("");l.querySelectorAll("[data-ax]").forEach(b=>b.onclick=()=>{V.innerHTML=`<button class="back" id="bk">← 원문 목차</button>${axHTML(A.annex[+b.dataset.ax])}`;$("#bk").onclick=orig;window.scrollTo(0,0)})}).catch(()=>{const l=$("#axl");if(l)l.innerHTML=`<p class="note" style="padding:0 14px">별표를 불러오지 못했어요.</p>`});
   const q=$("#q"),res=$("#res");
-  q.oninput=()=>{const t=q.value.trim();if(t.length<2){res.innerHTML="";$("#toc").hidden=false;return}
-    const hits=[];RULE.arts.forEach((a,i)=>{const full=a.t+" "+a.p.join(" ");const k=full.indexOf(t);if(k>=0)hits.push([a,i,full.slice(Math.max(0,k-20),k+t.length+40)])});
-    $("#toc").hidden=true;
-    res.innerHTML=hits.length?`<p class="note" style="margin:0 0 6px">${hits.length}개 조문</p><div class="toc"><details open><summary>검색 결과</summary>${hits.slice(0,60).map(([a,i,sn])=>`<button data-i="${i}"><b>${esc(a.no)}</b>${esc(a.t)}<br><small style="color:var(--mute)">…${esc(sn).split(esc(t)).join(`<mark class="hit">${esc(t)}</mark>`)}…</small></button>`).join("")}</details></div>`:`<p class="lede">"${esc(t)}"가 들어간 조문이 없어요.</p>`;
-    res.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>show(+b.dataset.i,t))};
+  q.oninput=()=>{const t=q.value.trim();if(t.length<2){res.innerHTML="";$("#toc").hidden=false;$("#dtoc").hidden=false;return}
+    const hits=[];[RULE,DEC].filter(Boolean).forEach(d=>d.arts.forEach((a,i)=>{const full=a.t+" "+a.p.join(" ");const k=full.indexOf(t);if(k>=0)hits.push([a,i,full.slice(Math.max(0,k-20),k+t.length+40),d])}));
+    $("#toc").hidden=true;$("#dtoc").hidden=true;
+    res.innerHTML=hits.length?`<p class="note" style="margin:0 0 6px">${hits.length}개 조문</p><div class="toc"><details open><summary>검색 결과</summary>${hits.slice(0,60).map(([a,i,sn,d],k)=>`<button data-i="${i}" data-k="${k}"><b>${esc(akey(a,d))}</b>${esc(a.t)}<br><small style="color:var(--mute)">…${esc(sn).split(esc(t)).join(`<mark class="hit">${esc(t)}</mark>`)}…</small></button>`).join("")}</details></div>`:`<p class="lede">"${esc(t)}"가 들어간 조문이 없어요.</p>`;
+    res.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>show(+b.dataset.i,t,hits[+b.dataset.k][3]))};
 }
 const IMGRE=/\[\[그림:([a-z0-9-]+)\]\]/g;
 function qText(t){return t.replace(IMGRE,"").replace(/\s+$/,"")}
@@ -536,12 +544,12 @@ async function axSheet(n){try{await loadAnnex()}catch(e){toast("별표를 불러
   const a=ANNEX.annex.find(x=>x.no==="별표 "+n);if(!a){toast("별표를 찾지 못했어요");return}
   let el=$("#sheet");if(!el){el=document.createElement("div");el.id="sheet";el.className="sheet";document.body.appendChild(el)}
   el.innerHTML=`<div class="in"><button class="back" id="sx">← 문제로 돌아가기</button>${axHTML(a)}</div>`;el.querySelector("#sx").onclick=closeSheet;el.scrollTop=0}
-async function sheet(no){try{await loadRule()}catch(e){toast("원문을 불러오지 못했어요");return}
-  const i=RULE.arts.findIndex(a=>a.no===no);if(i<0){toast("원문에서 찾지 못했어요");return}
+async function sheet(no){const dec=no.startsWith("시행령");let d;try{d=dec?await loadDec():await loadRule()}catch(e){toast("원문을 불러오지 못했어요");return}
+  const i=d.arts.findIndex(a=>a.no===no.replace(/^시행령\s*/,""));if(i<0){toast("원문에서 찾지 못했어요");return}
   let el=$("#sheet");if(!el){el=document.createElement("div");el.id="sheet";el.className="sheet";document.body.appendChild(el)}
-  const show=j=>{el.innerHTML=`<div class="in"><button class="back" id="sx">← 문제로 돌아가기</button>${artHTML(RULE.arts[j])}</div>`;el.querySelector("#sx").onclick=closeSheet;bindArt(j,el,show);el.scrollTop=0};show(i)}
+  const show=j=>{el.innerHTML=`<div class="in"><button class="back" id="sx">← 문제로 돌아가기</button>${artHTML(d.arts[j],null,d)}</div>`;el.querySelector("#sx").onclick=closeSheet;bindArt(j,el,show,null,d);el.scrollTop=0};show(i)}
 function closeSheet(){const el=$("#sheet");if(el)el.remove()}
-const VIEWS={home,units:()=>unitList(U,"원자력관계법령 문제 · 기술기준 규칙"),icrp,orig,rank,wrong};
+const VIEWS={home,units:()=>unitList({...U,...D},"원자력관계법령 문제 · 기술기준 규칙 + 시행령"),icrp,orig,rank,wrong};
 function tab(t){closeSheet();document.querySelectorAll(".tabs button").forEach(b=>{if(b.dataset.t===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});VIEWS[t]();window.scrollTo(0,0)}
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>tab(b.dataset.t));
 const cur=()=>document.querySelector(".tabs [aria-current]")?.dataset.t||"home";
