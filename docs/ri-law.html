@@ -69,7 +69,7 @@ main{flex:1;padding:18px 18px 8px}
   <button data-t="icrp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>ICRP 문제</button>
   <button data-t="orig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>원문</button>
   <button data-t="rank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V11M10 20V5M16 20v-6M22 20H2"/></svg>랭킹</button>
-  <button data-t="wrong"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12l6 6M15 12l-6 6"/></svg>오답노트</button>
+  <button data-t="wrong"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12l6 6M15 12l-6 6"/></svg>오답·암기</button>
 </nav>
 </div>
 
@@ -115,6 +115,9 @@ main{flex:1;padding:18px 18px 8px}
 .flip{width:100%;min-height:200px;border:1px solid var(--line);border-radius:20px;background:var(--card);padding:22px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:10px}
 .flip .big{font:700 30px/1.2 "IBM Plex Sans KR";color:var(--acc)}
 .flip .hint{font-size:13px;color:var(--mute)}
+.mk{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:40px;font:inherit;font-size:14px;font-weight:700}.mk[aria-pressed="true"]{background:var(--acc2);color:var(--acc);border-color:var(--acc)}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}
+.ml li{display:flex;gap:8px;align-items:stretch}.ml li>button:first-child{flex:1}.ml .x{flex:0 0 52px;justify-content:center;font-size:18px;color:var(--mute)}
 .rk{list-style:none;margin:0;padding:0}
 .rk li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:8px;padding:11px 4px;border-bottom:1px solid var(--line)}
 .rk .n{font:700 17px "IBM Plex Sans KR";text-align:center}.rk .s{font-weight:700;white-space:nowrap}
@@ -284,7 +287,7 @@ const monthId=()=>{const d=kst();return d.getUTCFullYear()+"-"+p2(d.getUTCMonth(
 const weekId=(o=0)=>{const d=kst(o),t=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())),wd=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-wd);const y=t.getUTCFullYear(),w=Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7);return y+"-W"+p2(w)};
 
 /* ---------- 학습 기록 ---------- */
-const blank=()=>({nick:"",law:0,icrp:0,done:0,wrong:{},streak:{},known:{},per:{}});
+const blank=()=>({nick:"",law:0,icrp:0,done:0,wrong:{},streak:{},known:{},per:{},memo:{c:{},n:{}}});
 let S=blank(),AUTH={};
 try{S=Object.assign(S,JSON.parse(localStorage.getItem("rild")||"{}"));AUTH=JSON.parse(localStorage.getItem("rild-auth")||"{}")}catch(e){}
 function roll(){const P=S.per,d=dayId(),w=weekId(),m=monthId();
@@ -338,6 +341,12 @@ const SEEN=(()=>{try{return JSON.parse(localStorage.getItem("rild-seen")||"{}")}
 const hk=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return (h>>>0).toString(36)};
 function fresh(a,n,kind,key){const m=SEEN[kind]||(SEEN[kind]={}),t=Math.floor(Date.now()/6e4),c=pick(a,a.length).sort((x,y)=>(m[hk(key(x))]||0)-(m[hk(key(y))]||0)).slice(0,n);c.forEach(x=>m[hk(key(x))]=t);try{localStorage.setItem("rild-seen",JSON.stringify(SEEN))}catch(e){}return c}
 const freshCards=(a,n)=>fresh(a,n,"c",c=>c[1]),freshNums=(a,n)=>fresh(a,n,"n",x=>x[0]+"|"+x[1]);
+/* 암기노트: 사용자가 저장한 조문 카드(c)·숫자 카드(n). 카드 내용 대신 키만 저장해 학습 기록과 함께 동기화 */
+const ck=c=>hk(c[0]+"|"+c[1]),nk=n=>hk(n[0]+"|"+n[1]);
+const memo=()=>{const m=S.memo||(S.memo={});m.c=m.c||{};m.n=m.n||{};return m};
+const starred=(kind,key)=>!!memo()[kind][key];
+function toggleStar(kind,key){const m=memo()[kind];if(m[key])delete m[key];else m[key]=Date.now();save();const on=!!m[key];toast(on?"암기노트에 저장했어요":"암기노트에서 뺐어요");return on}
+const starLabel=on=>on?"★ 암기노트에 저장됨":"☆ 암기노트에 저장";
 function pick(a,n){const c=a.slice();for(let i=c.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[c[i],c[j]]=[c[j],c[i]]}return c.slice(0,n)}
 // 출제 순서: 안 푼 문제 → 오답 → 맞힌 문제
 function order(qs){const solved=S.solved||(S.solved={});const a=pick(qs.filter(q=>!solved[q[0]]),999),b=pick(qs.filter(q=>S.wrong[q[0]]),999),c=pick(qs.filter(q=>solved[q[0]]&&!S.wrong[q[0]]&&!S.known[q[0]]),999);return [...a,...b,...c]}
@@ -374,17 +383,21 @@ function unitMenu(u){
   $("#mq").onclick=()=>quiz(order(Q.filter(q=>q[1]===u)),uname(u),()=>unitMenu(u));
 }
 function studyCards(cs,next){
-  V.innerHTML=`<p class="qmeta">조문 카드 · 옆으로 넘기기</p><div class="cards" id="cs">${cs.map((c,i)=>`<article><span class="pill">${esc(uname(c[0]))}</span><h3>${esc(c[1])}</h3><p${c[4]?' class="raw"':""}>${esc(c[2])}</p>${c[3]?`<p><b>${c[4]?"이 조문의 숫자":"꼭 외울 것"}</b><br>${esc(c[3])}</p>`:""}<p class="note">${i+1} / ${cs.length} · 기준: ${c[0][0]==="d"?"시행령 대통령령 제36844호(2026. 11. 20.)":"제32호(2023. 9. 25.)"}</p></article>`).join("")}</div>
+  V.innerHTML=`<p class="qmeta">조문 카드 · 옆으로 넘기기</p><div class="cards" id="cs">${cs.map((c,i)=>`<article><span class="pill">${esc(uname(c[0]))}</span><h3>${esc(c[1])}</h3><p${c[4]?' class="raw"':""}>${esc(c[2])}</p>${c[3]?`<p><b>${c[4]?"이 조문의 숫자":"꼭 외울 것"}</b><br>${esc(c[3])}</p>`:""}<div class="mrow"><button class="mk" data-m="${i}" aria-pressed="${starred("c",ck(c))}">${starLabel(starred("c",ck(c)))}</button></div><p class="note">${i+1} / ${cs.length} · 기준: ${isI(c[0])?"ICRP":c[0][0]==="d"?"시행령 대통령령 제36844호(2026. 11. 20.)":"제32호(2023. 9. 25.)"}</p></article>`).join("")}</div>
   <div class="row" style="margin-top:12px"><button class="btn ghost" id="pv">이전</button><button class="btn ghost" id="nx">다음</button></div><button class="btn" id="dn" style="margin-top:8px">다 읽었어요</button>`;
   const el=$("#cs"),go=d=>el.scrollBy({left:d*el.clientWidth,behavior:"smooth"});
   $("#pv").onclick=()=>go(-1);$("#nx").onclick=()=>go(1);
+  el.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{const on=toggleStar("c",ck(cs[+b.dataset.m]));b.setAttribute("aria-pressed",on);b.textContent=starLabel(on)});
   el.tabIndex=0;el.onkeydown=e=>{if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)};
   $("#dn").onclick=()=>{roll();let p=0;cs.forEach(c=>{if(!S.per.cards[c[1]]){S.per.cards[c[1]]=1;p++}});if(p)add(p,isI(cs[0][0]));next()};
 }
 function numCards(ns,next,ic){
   let i=0;const draw=()=>{const n=ns[i];V.innerHTML=`<p class="qmeta">숫자 카드 · ${i+1} / ${ns.length}</p><button class="flip" id="fl"><span>${esc(n[0])}</span><span class="big${n[3]?" mid":""}" hidden>${esc(n[1])}</span><span class="hint">눌러서 답 보기 · ${esc(n[2])}</span></button>
-  <div class="row" style="margin-top:12px"><button class="btn ghost" id="nf">헷갈려요</button><button class="btn" id="ny">맞혔어요</button></div>`;
+  <div class="row" style="margin-top:12px"><button class="btn ghost" id="nf">헷갈려요</button><button class="btn" id="ny">맞혔어요</button></div>
+  <div class="mrow">${i>0?'<button class="mk" id="np">← 이전 카드</button>':"<span></span>"}<button class="mk" id="ns" aria-pressed="${starred("n",nk(n))}">${starLabel(starred("n",nk(n)))}</button></div>`;
   $("#fl").onclick=()=>{$("#fl .big").hidden=false};
+  if(i>0)$("#np").onclick=()=>{i--;draw()};
+  $("#ns").onclick=()=>{const on=toggleStar("n",nk(n));$("#ns").setAttribute("aria-pressed",on);$("#ns").textContent=starLabel(on)};
   const nx=ok=>{roll();const nk=hk(n[0]+"|"+n[1]);if(ok&&!S.per.nums[nk]){S.per.nums[nk]=1;add(1,ic)}i++;i<ns.length?draw():next()};$("#nf").onclick=()=>nx(false);$("#ny").onclick=()=>nx(true)};draw();
 }
 function quiz(qs,label,back,wrongMode){
@@ -412,13 +425,34 @@ function quiz(qs,label,back,wrongMode){
     $("#pq").onclick=()=>{i=qs.length-1;draw()};$("#wr").onclick=()=>tab("wrong");$("#hm").onclick=()=>back?back():tab("home")};
   draw();
 }
+async function memoBox(){await CARDS_READY;const el=$("#mn");if(!el)return;
+  const cs=memoItems("c"),ns=memoItems("n");
+  el.innerHTML=`<ul class="list"><li><button data-mv="c"><span class="t"><b>조문 카드</b><span>${cs.length?`저장한 ${cs.length}장 · 다시 보기·관리`:"아직 저장한 카드가 없어요"}</span></span><span class="pill">${cs.length}</span></button></li><li><button data-mv="n"><span class="t"><b>숫자 카드</b><span>${ns.length?`저장한 ${ns.length}장 · 다시 보기·관리`:"아직 저장한 카드가 없어요"}</span></span><span class="pill">${ns.length}</span></button></li></ul>
+  <p class="note">조문 카드·숫자 카드에서 "☆ 암기노트에 저장"을 누르면 여기에 모여요. 로그인하면 다른 기기에서도 이어집니다.</p>`;
+  el.querySelectorAll("[data-mv]").forEach(b=>b.onclick=()=>memoView(b.dataset.mv))}
+// 저장 순서(최근 저장 먼저)대로 카드 목록. 원문 갱신으로 사라진 카드는 건너뜀
+function memoItems(kind){const m=memo()[kind],src=kind==="c"?CARDS:[...NUMS,...NUMS_I],key=kind==="c"?ck:nk,seen=new Set();
+  return src.filter(x=>{const k=key(x);if(!m[k]||seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>m[key(b)]-m[key(a)])}
+async function memoView(kind){await CARDS_READY;const its=memoItems(kind),key=kind==="c"?ck:nk,name=kind==="c"?"조문 카드":"숫자 카드";
+  const back=()=>memoView(kind);
+  V.innerHTML=`<button class="back" id="bk">← 오답·암기노트</button><h2 class="sec" style="margin-top:0">암기노트 · ${name}</h2>
+  ${its.length?`<button class="btn" id="mp">${name} ${its.length}장 넘겨 보기</button>${its.length>1?`<button class="btn ghost" id="ms" style="margin-top:8px">섞어서 보기</button>`:""}
+  <ul class="list ml" style="margin-top:14px">${its.map((x,i)=>`<li><button data-o="${i}"><span class="t"><b>${esc(kind==="c"?x[1]:x[0])}</b><span>${esc(kind==="c"?uname(x[0])||"":x[1]+" · "+x[2])}</span></span></button><button class="x" data-x="${i}" aria-label="암기노트에서 빼기">✕</button></li>`).join("")}</ul>`
+  :`<p class="lede">저장한 ${name}가 없어요. 카드를 볼 때 "☆ 암기노트에 저장"을 누르세요.</p>`}`;
+  $("#bk").onclick=()=>tab("wrong");
+  const run=a=>kind==="c"?studyCards(a,back):numCards(a,back,false);
+  if(its.length){$("#mp").onclick=()=>run(its);const ms=$("#ms");if(ms)ms.onclick=()=>run(pick(its,its.length));
+    V.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>run([...its.slice(+b.dataset.o),...its.slice(0,+b.dataset.o)]));
+    V.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>{const m=memo()[kind];delete m[key(its[+b.dataset.x])];save();toast("암기노트에서 뺐어요");memoView(kind)})}}
 function wrongQuiz(u){quiz(pick(Q.filter(q=>S.wrong[q[0]]===u),999),uname(u)+" 오답",()=>tab("wrong"),true)}
 function wrong(){
   const by={},ids=new Set(Q.map(q=>q[0]));Object.entries(S.wrong).forEach(([id,u])=>{if(ids.has(id)&&uname(u))by[u]=(by[u]||0)+1});
   const kn=Object.keys(S.known).length,keys=Object.keys(by);
   V.innerHTML=`<h2 class="sec" style="margin-top:0">단원별 오답노트</h2>${keys.length?`<ul class="list">${keys.sort((a,b)=>by[b]-by[a]).map(u=>`<li><button data-w="${u}"><span class="t"><b>${esc(uname(u))}</b><span>오답 ${by[u]}개 · 이 단원 오답만 풀기 (정답 +2점)</span></span><span class="pill">${by[u]}</span></button></li>`).join("")}</ul>`:`<p class="lede">아직 틀린 문제가 없어요. 문제를 풀면 틀린 문제가 단원별로 여기에 모입니다.</p>`}
   <p class="note">같은 문제를 3번 연속 맞히면 "외움"으로 옮겨집니다. 외움 ${kn}개</p>
-  ${keys.length>1?'<button class="btn" id="wa" style="margin-top:12px">전체 오답 한꺼번에 풀기</button>':""}`;
+  ${keys.length>1?'<button class="btn" id="wa" style="margin-top:12px">전체 오답 한꺼번에 풀기</button>':""}
+  <h2 class="sec">내 암기노트</h2><div id="mn"><p class="note">불러오는 중…</p></div>`;
+  memoBox();
   V.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>wrongQuiz(b.dataset.w));
   const wa=$("#wa");if(wa)wa.onclick=()=>quiz(pick(Q.filter(q=>S.wrong[q[0]]),999),"전체 오답",()=>tab("wrong"),true);
 }
@@ -568,7 +602,7 @@ $("#lf").onsubmit=async e=>{e.preventDefault();const n=$("#nick").value.trim(),p
   catch(err){$("#lerr").textContent=err.message==="BADPIN"?"PIN이 틀렸거나 이미 다른 사람이 쓰는 닉네임이에요.":/TOO_MANY/.test(err.message)?"시도가 너무 많아요. 잠시 후 다시 해 주세요.":"인터넷 연결을 확인해 주세요."}};
 
 views();who();tab("home");
-fetch("./data/ri-cards.json").then(r=>r.json()).then(d=>{(d.cards||[]).forEach(c=>CARDS.push([c[0],c[1],c[2],c[3],1]));(d.nums||[]).forEach(n=>NUMS.push(n))}).catch(()=>{});
+const CARDS_READY=fetch("./data/ri-cards.json").then(r=>r.json()).then(d=>{(d.cards||[]).forEach(c=>CARDS.push([c[0],c[1],c[2],c[3],1]));(d.nums||[]).forEach(n=>NUMS.push(n))}).catch(()=>{});
 fetch("./data/ri-questions.json").then(r=>r.json()).then(a=>{const have=new Set(Q.map(q=>q[0]));a.forEach(q=>{if(!have.has(q[0]))Q.push(q)});if(!$("#sheet")&&!V.querySelector(".q"))tab(cur())}).catch(()=>{});
 if(S.nick&&AUTH.ref)Online.push();
 }
