@@ -139,7 +139,7 @@ main{flex:1;padding:18px 18px 8px}
 .bars{display:flex;flex-direction:column;gap:7px}.bars div{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700}.bars span{width:32px;color:var(--mute)}.bars i{flex:1;height:14px;background:light-dark(#f4f1e8,#3a3320);border-radius:7px;overflow:hidden}.bars i b{display:block;height:100%;background:var(--mute)}.bars i b.m{background:var(--acc)}.bars small{font-size:12px;color:var(--mute)}
 .memo{border:1px dashed var(--line);border-radius:14px;padding:11px 13px}.memo small{font-size:12px;font-weight:700;color:var(--acc)}.memo p{margin:3px 0 0;font-size:14px;line-height:1.55}.slide .src{font-size:11px;color:var(--mute)}
 .dots{display:flex;justify-content:center;gap:5px;margin:14px 0;font-size:13px;font-weight:700}.dots i{width:6px;height:6px;border-radius:3px;background:var(--ink);opacity:.3}.dots i.on{width:18px;opacity:1}
-.sl-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sl-nav button:disabled{opacity:.4}
+.sl-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sl-nav button:disabled{opacity:.4}.btn:disabled{opacity:.4}
 .cmp{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:14px;overflow:hidden}
 .cmp th,.cmp td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
 .cmp th{background:var(--app);font-size:13px}
@@ -392,13 +392,14 @@ function studyCards(cs,next){
   $("#dn").onclick=()=>{roll();let p=0;cs.forEach(c=>{if(!S.per.cards[c[1]]){S.per.cards[c[1]]=1;p++}});if(p)add(p,isI(cs[0][0]));next()};
 }
 function numCards(ns,next,ic){
-  let i=0;const draw=()=>{const n=ns[i];V.innerHTML=`<p class="qmeta">숫자 카드 · ${i+1} / ${ns.length}</p><button class="flip" id="fl"><span>${esc(n[0])}</span><span class="big${n[3]?" mid":""}" hidden>${esc(n[1])}</span><span class="hint">눌러서 답 보기 · ${esc(n[2])}</span></button>
-  <div class="row" style="margin-top:12px"><button class="btn ghost" id="nf">헷갈려요</button><button class="btn" id="ny">맞혔어요</button></div>
-  <div class="mrow">${i>0?'<button class="mk" id="np">← 이전 카드</button>':"<span></span>"}<button class="mk" id="ns" aria-pressed="${starred("n",nk(n))}">${starLabel(starred("n",nk(n)))}</button></div>`;
+  let i=0;const draw=()=>{const n=ns[i],last=i+1>=ns.length;V.innerHTML=`<p class="qmeta">숫자 카드 · ${i+1} / ${ns.length}</p><button class="flip" id="fl"><span>${esc(n[0])}</span><span class="big${n[3]?" mid":""}" hidden>${esc(n[1])}</span><span class="hint">눌러서 답 보기 · ${esc(n[2])}</span></button>
+  <div class="row" style="margin-top:12px"><button class="btn ghost" id="np"${i>0?"":" disabled"}>← 이전 카드</button><button class="btn" id="ny">${last?"마치기":"다음 카드 →"}</button></div>
+  <div class="mrow"><span></span><button class="mk" id="ns" aria-pressed="${starred("n",nk(n))}">${starLabel(starred("n",nk(n)))}</button></div>`;
   $("#fl").onclick=()=>{$("#fl .big").hidden=false};
-  if(i>0)$("#np").onclick=()=>{i--;draw()};
+  $("#np").onclick=()=>{if(i>0){i--;draw()}};
   $("#ns").onclick=()=>{const on=toggleStar("n",nk(n));$("#ns").setAttribute("aria-pressed",on);$("#ns").textContent=starLabel(on)};
-  const nx=ok=>{roll();const nk=hk(n[0]+"|"+n[1]);if(ok&&!S.per.nums[nk]){S.per.nums[nk]=1;add(1,ic)}i++;i<ns.length?draw():next()};$("#nf").onclick=()=>nx(false);$("#ny").onclick=()=>nx(true)};draw();
+  // 다음 카드: 이번 주 처음 넘긴 카드면 +1점 (이전처럼 카드당 주 1회)
+  $("#ny").onclick=()=>{roll();const k=nk(n);if(!S.per.nums[k]){S.per.nums[k]=1;add(1,ic)}i++;i<ns.length?draw():next()}};draw();
 }
 function quiz(qs,label,back,wrongMode){
   if(!qs.length){toast("풀 문제가 없어요");return back?back():home()}
