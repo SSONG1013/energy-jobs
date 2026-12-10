@@ -1,46 +1,29 @@
 {
- "updatedAt": "2026-12-10T08:31+09:00",
- "count": 7,
+ "updatedAt": "2026-12-11T03:35+09:00",
+ "count": 9,
  "categoryCounts": {
-  "방사선 안전": 3,
+  "방사선 안전": 5,
   "원자력": 7,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 7
+  "공공기관": 9
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 7,
-   "scanned": 569
+   "count": 9,
+   "scanned": 550
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 0,
-   "scanned": 5267
+   "scanned": 5428
   }
  },
  "jobs": [
-  {
-   "id": "alio-307234",
-   "sector": "공공기관",
-   "agency": "한국전력국제원자력대학원대학교",
-   "field": "경영.회계.사무,교육.자연.사회과학",
-   "title": "[한국전력국제원자력대학원대학교] 기간제근로자 채용 (휴직대체 및 제한경쟁_장애인)",
-   "start": "2026-11-19",
-   "end": "2026-12-10",
-   "endLabel": "",
-   "region": "울산",
-   "hireType": "비정규직",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307234"
-  },
   {
    "id": "alio-307420",
    "sector": "공공기관",
@@ -57,6 +40,23 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307420"
+  },
+  {
+   "id": "alio-308004",
+   "sector": "공공기관",
+   "agency": "한전KPS(주)",
+   "field": "기계,환경.에너지.안전",
+   "title": "한전KPS(주)원자력정비기술센터 단기노무원(안전관리자, 플랜트특수용접공)모집(고리근무)",
+   "start": "2026-12-11",
+   "end": "2026-12-14",
+   "endLabel": "",
+   "region": "부산",
+   "hireType": "비정규직",
+   "categories": [
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308004"
   },
   {
    "id": "alio-307616",
@@ -130,6 +130,23 @@
    "url": "https://job.alio.go.kr/recruitview.do?idx=307733"
   },
   {
+   "id": "alio-307994",
+   "sector": "공공기관",
+   "agency": "동남권원자력의학원",
+   "field": "연구",
+   "title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀) 공개 채용",
+   "start": "2026-07-28",
+   "end": "2026-12-23",
+   "endLabel": "",
+   "region": "부산",
+   "hireType": "비정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307994"
+  },
+  {
    "id": "alio-307697",
    "sector": "공공기관",
    "agency": "한국전력국제원자력대학원대학교",
@@ -145,6 +162,23 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307697"
+  },
+  {
+   "id": "alio-308010",
+   "sector": "공공기관",
+   "agency": "한국보훈복지의료공단",
+   "field": "보건.의료",
+   "title": "[중앙보훈병원] 방사선종양학과 물리학자 채용 공고",
+   "start": "2026-12-10",
+   "end": "2026-12-24",
+   "endLabel": "",
+   "region": "서울",
+   "hireType": "비정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308010"
   }
  ]
 }
