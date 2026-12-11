@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-11T03:35+09:00",
- "count": 9,
+ "updatedAt": "2026-12-11T20:37+09:00",
+ "count": 10,
  "categoryCounts": {
   "방사선 안전": 5,
-  "원자력": 7,
+  "원자력": 8,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 9
+  "공공기관": 10
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
    "count": 9,
-   "scanned": 550
+   "scanned": 562
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
-   "count": 0,
-   "scanned": 5428
+   "count": 1,
+   "scanned": 5532
   }
  },
  "jobs": [
@@ -128,6 +128,23 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307733"
+  },
+  {
+   "id": "nara-401889",
+   "sector": "공공기관",
+   "agency": "한국수력원자력(주)",
+   "field": "비상임이사",
+   "title": "한국수력원자력(주) 비상임이사 모집 공고",
+   "start": "2026-12-11",
+   "end": "2026-12-21",
+   "endLabel": "",
+   "region": "",
+   "hireType": "공공기관",
+   "categories": [
+    "원자력"
+   ],
+   "source": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401889"
   },
   {
    "id": "alio-307994",
