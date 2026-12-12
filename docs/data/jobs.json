@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T20:37+09:00",
+ "updatedAt": "2026-12-12T20:53+09:00",
  "count": 10,
  "categoryCounts": {
   "방사선 안전": 5,
@@ -13,34 +13,17 @@
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 9,
-   "scanned": 562
+   "count": 8,
+   "scanned": 503
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
-   "count": 1,
-   "scanned": 5532
+   "count": 2,
+   "scanned": 5404
   }
  },
  "jobs": [
-  {
-   "id": "alio-307420",
-   "sector": "공공기관",
-   "agency": "한국수력원자력(주)",
-   "field": "경영.회계.사무",
-   "title": "2026년 제5차 해외원전건설처 기간제근로자(통·번역사) 채용",
-   "start": "2026-11-26",
-   "end": "2026-12-11",
-   "endLabel": "",
-   "region": "경북",
-   "hireType": "비정규직",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307420"
-  },
   {
    "id": "alio-308004",
    "sector": "공공기관",
@@ -179,6 +162,23 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307697"
+  },
+  {
+   "id": "nara-401987",
+   "sector": "공공기관",
+   "agency": "원자력안전위원회",
+   "field": "5급, 6급, 7급",
+   "title": "원자력안전위원회 5급 이하 공무원 전입희망자 모집 공고",
+   "start": "2026-12-11",
+   "end": "2026-12-24",
+   "endLabel": "",
+   "region": "",
+   "hireType": "전입공모 · 국가공무원",
+   "categories": [
+    "원자력"
+   ],
+   "source": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401987"
   },
   {
    "id": "alio-308010",
