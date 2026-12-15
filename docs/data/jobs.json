@@ -1,82 +1,29 @@
 {
- "updatedAt": "2026-12-14T19:02+09:00",
- "count": 10,
+ "updatedAt": "2026-12-16T01:04+09:00",
+ "count": 7,
  "categoryCounts": {
-  "방사선 안전": 5,
-  "원자력": 8,
+  "방사선 안전": 3,
+  "원자력": 5,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 10
+  "공공기관": 7
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 8,
-   "scanned": 530
+   "count": 5,
+   "scanned": 475
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 2,
-   "scanned": 5022
+   "scanned": 5208
   }
  },
  "jobs": [
-  {
-   "id": "alio-308004",
-   "sector": "공공기관",
-   "agency": "한전KPS(주)",
-   "field": "기계,환경.에너지.안전",
-   "title": "한전KPS(주)원자력정비기술센터 단기노무원(안전관리자, 플랜트특수용접공)모집(고리근무)",
-   "start": "2026-12-11",
-   "end": "2026-12-14",
-   "endLabel": "",
-   "region": "부산",
-   "hireType": "비정규직",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308004"
-  },
-  {
-   "id": "alio-307616",
-   "sector": "공공기관",
-   "agency": "한국원자력안전기술원",
-   "field": "경영.회계.사무,환경.에너지.안전",
-   "title": "한국원자력안전기술원 2027년 1차 청년인턴 공개채용 공고",
-   "start": "2026-11-30",
-   "end": "2026-12-15",
-   "endLabel": "",
-   "region": "대전",
-   "hireType": "청년인턴(체험형)",
-   "categories": [
-    "방사선 안전",
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307616"
-  },
-  {
-   "id": "alio-307771",
-   "sector": "공공기관",
-   "agency": "한국원자력안전기술원",
-   "field": "경영.회계.사무,환경.에너지.안전",
-   "title": "한국원자력안전기술원 2027년 1차 청년인턴(장애) 공개채용 공고",
-   "start": "2026-11-30",
-   "end": "2026-12-15",
-   "endLabel": "",
-   "region": "대전",
-   "hireType": "청년인턴(체험형)",
-   "categories": [
-    "방사선 안전",
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307771"
-  },
   {
    "id": "alio-307711",
    "sector": "공공기관",
