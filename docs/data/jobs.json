@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-16T01:04+09:00",
- "count": 7,
+ "updatedAt": "2026-12-16T18:53+09:00",
+ "count": 8,
  "categoryCounts": {
-  "방사선 안전": 3,
-  "원자력": 5,
+  "방사선 안전": 4,
+  "원자력": 6,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 7
+  "공공기관": 8
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
    "count": 5,
-   "scanned": 475
+   "scanned": 492
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
-   "count": 2,
-   "scanned": 5208
+   "count": 3,
+   "scanned": 5292
   }
  },
  "jobs": [
@@ -143,6 +143,24 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308010"
+  },
+  {
+   "id": "nara-402301",
+   "sector": "공공기관",
+   "agency": "한국원자력연구원",
+   "field": "석박사후연수생",
+   "title": "(한국원자력연구원) 2027년 상반기 석박사후연수생 공개채용 공고",
+   "start": "2026-12-16",
+   "end": "2026-12-29",
+   "endLabel": "",
+   "region": "",
+   "hireType": "공공기관",
+   "categories": [
+    "방사선 안전",
+    "원자력"
+   ],
+   "source": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402301"
   }
  ]
 }
