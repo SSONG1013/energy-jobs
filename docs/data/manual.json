@@ -670,23 +670,8 @@
    "id": "manual-352"
   },
   {
-   "agency": "(주)정우아이앤씨",
-   "field": "가스기능사·가스설비·비파괴검사 (경력무관 / 고졸↑)",
-   "title": "[정우아이앤씨] 비파괴검사원 모집 (포항·울산· 근무)",
-   "end": "",
-   "region": "경북 포항시 남구",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55306477",
-   "checked": "2026-12-16",
-   "id": "manual-355",
-   "endLabel": "상시채용"
-  },
-  {
    "agency": "주식회사 디에이치엔텍",
-   "field": "비파괴검사원·품질검사원·품질관리 (경력무관 / 학력무관)",
+   "field": "비파괴검사원·품질검사원·생산관리 (경력무관 / 학력무관)",
    "title": "[비파괴검사원] 비파괴 검사 신입 및 경력 모집",
    "end": "2026-12-20",
    "region": "서울 금천구",
@@ -899,20 +884,6 @@
    "checked": "2026-12-16",
    "id": "manual-438",
    "endLabel": "채용시"
-  },
-  {
-   "agency": "서용건설(주)",
-   "field": "건설시공·건설회사 (경력무관 / 학력무관)",
-   "title": "서용건설(주) 신한울3,4호기 원자력 현장 시공관리자 채용",
-   "end": "2027-01-10",
-   "region": "경북 울진군",
-   "hireType": "정규직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55543372",
-   "checked": "2026-12-16",
-   "id": "manual-439"
   },
   {
    "agency": "(사)안전보건진흥원",
@@ -1153,7 +1124,7 @@
   },
   {
    "agency": "선도전기(주)",
-   "field": "구조해석/설계·기계설계·제품설계 (신입·경력 / 대졸↑)",
+   "field": "기계설계·구조해석/설계·제품설계 (신입·경력 / 대졸↑)",
    "title": "선도전기(주) 전기설계(PLANT, 원자력) 경력 및 신입사원 채용",
    "end": "",
    "region": "경기 안산시 단원구",
@@ -1183,7 +1154,7 @@
   },
   {
    "agency": "이엔디이(주)",
-   "field": "비파괴검사원·다기능공·용접부 (경력무관 / 학력무관)",
+   "field": "비파괴검사원·방사선안전관리·다기능공 (경력무관 / 학력무관)",
    "title": "이엔디이(주) 비파괴검사원 모집-세아창원특수강 내",
    "end": "",
    "region": "경남 창원시",
@@ -1502,20 +1473,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55649677",
    "checked": "2026-12-16",
    "id": "manual-541"
-  },
-  {
-   "agency": "서울검사(주)",
-   "field": "비파괴검사원·안전관리자·품질검사원 (경력무관 / 학력무관)",
-   "title": "[삼성중공업 칠서 RT ROOM] 안전관리자(RI면허자) 채용",
-   "end": "2026-12-23",
-   "region": "경남 함안군",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55646579",
-   "checked": "2026-12-16",
-   "id": "manual-545"
   },
   {
    "agency": "에이치엠테크",
@@ -1934,7 +1891,7 @@
   },
   {
    "agency": "SNT에너지(주)",
-   "field": "원자력·구조해석/설계·기계설계 (경력 5~15년 / 초대졸↑)",
+   "field": "원자력·기계설계·구조해석/설계 (경력 5~15년 / 초대졸↑)",
    "title": "SNT에너지(주) 원자력 SMR(Small Modular Reactor) 경력직 채용",
    "end": "2027-01-30",
    "region": "서울 강남구",
@@ -2414,7 +2371,7 @@
   },
   {
    "agency": "한전 원자력 연료(주)",
-   "field": "구조해석/설계·기계설계·기계조작원 (신입 / 학력무관)",
+   "field": "기계설계·구조해석/설계·기계조작원 (신입 / 학력무관)",
    "title": "2026년도 하반기 직원 채용(기술직_기계(가))",
    "end": "",
    "region": "대전 유성구",
@@ -2700,20 +2657,6 @@
    "id": "manual-660"
   },
   {
-   "agency": "(주)한국기술검사원",
-   "field": "비파괴검사원·비파괴검사 (경력무관 / 고졸↑)",
-   "title": "비파괴검사원(신입/경력) 26년 정규직 채용-남부사업소",
-   "end": "2027-01-02",
-   "region": "경남 진주시",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740366",
-   "checked": "2026-12-16",
-   "id": "manual-661"
-  },
-  {
    "agency": "주식회사금가",
    "field": "안전관리자·금속재료 (경력무관 / 학력무관)",
    "title": "방사성동위원소취급자일반면허 비파괴검사원",
@@ -2813,20 +2756,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55802950",
    "checked": "2026-12-16",
    "id": "manual-670"
-  },
-  {
-   "agency": "(주)한국산업안전",
-   "field": "비파괴검사원·건설현장·비파괴검사 (경력무관 / 고졸↑)",
-   "title": "삼성물산 기흥 현장 - 건설기계 비파괴검사 상주검사원 모집",
-   "end": "2027-02-07",
-   "region": "경기 용인시 기흥구",
-   "hireType": "정규직·계약직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799124",
-   "checked": "2026-12-16",
-   "id": "manual-672"
   },
   {
    "agency": "(주)큐빔솔루션",
@@ -3213,7 +3142,7 @@
   },
   {
    "agency": "옵티멀에너지서비스(주)",
-   "field": "원자력·기계설계·품질관리 (신입·경력 / 학력무관)",
+   "field": "원자력·품질관리·에너지관리 (신입·경력 / 학력무관)",
    "title": "옵티멀에너지서비스(주) 고리원자력발전소 운전원 채용 공고",
    "end": "2027-01-14",
    "region": "부산 기장군",
@@ -3255,7 +3184,7 @@
   },
   {
    "agency": "윤창기공(주)",
-   "field": "시공관리자·시공기사·안전관리자 (경력무관 / 학력무관)",
+   "field": "시공관리자·시공기사·안전관리자 (신입 / 학력무관)",
    "title": "윤창기공(주) 원자력 발전소 건설 현장 관리자 채용 공고",
    "end": "2027-01-14",
    "region": "경북 울진군",
@@ -3269,7 +3198,7 @@
   },
   {
    "agency": "(사)비파괴검사인재육성회",
-   "field": "원자력·기술엔지니어·품질관리 (신입 / 고졸↑)",
+   "field": "원자력·품질관리·기술엔지니어 (신입 / 고졸↑)",
    "title": "2027년 상반기 비파괴검사원 채용공고",
    "end": "2027-01-07",
    "region": "경기 평택시",
@@ -3294,20 +3223,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846231",
    "checked": "2026-12-16",
    "id": "manual-708"
-  },
-  {
-   "agency": "(주)지앤지래드콘",
-   "field": "방사선안전관리·실내건축 (경력무관 / 초대졸↑)",
-   "title": "방사선관련 기계설비, 설치, 유지보수 업무",
-   "end": "2027-02-12",
-   "region": "대전 동구",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835557",
-   "checked": "2026-12-16",
-   "id": "manual-709"
   },
   {
    "agency": "(주)제이피아이",
@@ -3340,7 +3255,7 @@
   },
   {
    "agency": "(주)아이텍기술",
-   "field": "비파괴검사원·금속·방사선안전관리 (경력무관 / 고졸↑)",
+   "field": "비파괴검사원·방사선안전관리·금속 (경력무관 / 고졸↑)",
    "title": "비파괴검사원 신입.경력직 채용 (부산.함안.진주)",
    "end": "2027-02-13",
    "region": "경남 창원시",
@@ -3421,6 +3336,76 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849321",
    "checked": "2026-12-16",
    "id": "manual-717"
+  },
+  {
+   "agency": "(주)삼홍아크튜리온",
+   "field": "공정엔지니어·기계 (경력3년↑ / 학력무관)",
+   "title": "SMR관련 제관 및 용접 엔지니어모집",
+   "end": "2027-01-15",
+   "region": "경남 창원시 마산합포구",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858538",
+   "checked": "2026-12-16",
+   "id": "manual-718"
+  },
+  {
+   "agency": "(주)삼영검사엔지니어링",
+   "field": "비파괴검사원·품질검사원·비파괴검사 (경력2년↑ / 학력무관)",
+   "title": "(주)삼영검사엔지니어링 - [율촌] 비파괴검사원 정규직 채용",
+   "end": "2027-02-14",
+   "region": "전남광주 광양시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852752",
+   "checked": "2026-12-16",
+   "id": "manual-719"
+  },
+  {
+   "agency": "(주)삼영검사엔지니어링",
+   "field": "비파괴검사원·품질검사원·비파괴검사 (경력무관 / 학력무관)",
+   "title": "(주)삼영검사엔지니어링 - [군산] 비파괴검사원 정규직 채용",
+   "end": "2027-02-14",
+   "region": "전북 군산시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852774",
+   "checked": "2026-12-16",
+   "id": "manual-720"
+  },
+  {
+   "agency": "(주)지.티.에스",
+   "field": "비파괴검사원·방사선안전관리·비파괴검사 (경력무관 / 학력무관)",
+   "title": "[지.티.에스] 비파괴검사 신입 및 경력사원 정규직 채용 / 평택",
+   "end": "2027-01-15",
+   "region": "경기 평택시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854247",
+   "checked": "2026-12-16",
+   "id": "manual-721"
+  },
+  {
+   "agency": "(주)지.티.에스",
+   "field": "비파괴검사원·방사선안전관리·비파괴검사 (경력무관 / 학력무관)",
+   "title": "[지.티.에스] 비파괴검사 신입 및 경력사원 정규직 채용 / 안산",
+   "end": "2027-01-15",
+   "region": "경기 안산시 단원구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854272",
+   "checked": "2026-12-16",
+   "id": "manual-722"
   }
  ]
 }
