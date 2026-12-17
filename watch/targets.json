@@ -1,15 +1,69 @@
 [
-  {"name": "두산", "url": "https://career.doosan.com/dsp/sa/RecList.jsp"},
-  {"name": "한수원", "url": "https://www.khnp.co.kr/recruit/main/index.do"},
-  {"name": "현대자동차", "url": "https://talent.hyundai.com/main/main.hc"},
-  {"name": "한화", "url": "https://www.hanwhain.com/portal/apply/recruit"},
-  {"name": "LG 커리어스", "url": "https://careers.lg.com/"},
-  {"name": "삼성 커리어스", "url": "https://www.samsungcareers.com/hr/"},
-  {"name": "SK 커리어스", "url": "https://www.skcareers.com/"},
-  {"name": "삼성SDI", "url": "https://www.samsungsdi.co.kr/"},
-  {"name": "HL 그룹", "url": "https://hlcompany.recruiter.co.kr/career/jobs"},
-  {"name": "포스코", "url": "https://recruit.posco.com/h22a01-front/H22AMain.html"},
-  {"name": "한화오션", "url": "https://recruit-hanwhaocean.com/ko/intro"},
-  {"name": "현대제철", "url": "https://hyundai-steel.recruiter.co.kr/career/apply"},
-  {"name": "SK하이닉스", "url": "https://www.skcareers.com/Recruit"}
+ {
+  "name": "두산",
+  "url": "https://career.doosan.com/dsp/sa/RecList.jsp"
+ },
+ {
+  "name": "한수원",
+  "url": "https://www.khnp.co.kr/recruit/main/index.do"
+ },
+ {
+  "name": "현대자동차",
+  "url": "https://talent.hyundai.com/main/main.hc"
+ },
+ {
+  "name": "한화",
+  "url": "https://www.hanwhain.com/portal/apply/recruit"
+ },
+ {
+  "name": "LG 커리어스",
+  "url": "https://careers.lg.com/"
+ },
+ {
+  "name": "삼성 커리어스",
+  "url": "https://www.samsungcareers.com/hr/"
+ },
+ {
+  "name": "SK 커리어스",
+  "url": "https://www.skcareers.com/"
+ },
+ {
+  "name": "삼성SDI",
+  "url": "https://www.samsungsdi.co.kr/"
+ },
+ {
+  "name": "HL 그룹",
+  "url": "https://hlcompany.recruiter.co.kr/career/jobs"
+ },
+ {
+  "name": "포스코",
+  "url": "https://recruit.posco.com/h22a01-front/H22AMain.html"
+ },
+ {
+  "name": "한화오션",
+  "url": "https://recruit-hanwhaocean.com/ko/intro"
+ },
+ {
+  "name": "현대제철",
+  "url": "https://hyundai-steel.recruiter.co.kr/career/apply"
+ },
+ {
+  "name": "SK하이닉스",
+  "url": "https://www.skcareers.com/Recruit"
+ },
+ {
+  "name": "기초과학연구원(IBS)",
+  "url": "https://www.ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+  "deep": true
+ },
+ {
+  "name": "KAIST",
+  "url": "https://www.kaist.ac.kr/kr/html/footer/0814.html",
+  "deep": true
+ },
+ {
+  "name": "한국기초과학지원연구원(KBSI)",
+  "url": "https://kbsi.recruiter.co.kr/",
+  "deep": true
+ }
 ]

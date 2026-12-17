@@ -89,6 +89,65 @@ def ocr_image(data: bytes) -> str:
         Path(path).unlink(missing_ok=True)
 
 
+SIZE_NOW = ["대기업"]
+DETAIL_END = re.compile(r"(?:접수\s*(?:기간|마감)|마감\s*일?|지원\s*기간)[^\d]{0,20}((?:20\d\d)\s*[.\-/년]\s*\d{1,2}\s*[.\-/월]\s*\d{1,2}[^~]*?~\s*)?(20\d\d)\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})")
+
+
+def detail_end(text):
+    """상세 본문에서 접수 마감일을 찾음('접수기간 2026.12.15. ~ 2026.12.30.' 형태 우선, 없으면 본문 마지막 날짜)."""
+    m = DETAIL_END.search(text)
+    if m:
+        try:
+            return datetime(int(m.group(2)), int(m.group(3)), int(m.group(4))).date().isoformat()
+        except ValueError:
+            pass
+    return parse_end(text)
+
+
+def deep_scan(ctx, page_list, name, auto, by_id, add_job, limit=15):
+    """목록의 공고 링크를 열어 본문에 관련 키워드가 있으면 등록(제목에 키워드가 없는 연구기관 공고용)."""
+    added = refreshed = 0
+    cands, seen = [], set()
+    for a in page_list:
+        t = a["text"]
+        if len(t) < 6 or len(t) > 140 or a["href"] in seen:
+            continue
+        if not POST.search(t) or not re.search(r"view|detail|read|article|bbs|board|recruit|idx|seq|no=", a["href"], re.I):
+            continue
+        seen.add(a["href"])
+        cands.append(a)
+    for a in cands[:limit]:
+        key = a["href"] + "#deep"
+        if key in auto and auto[key] in by_id:
+            by_id[auto[key]]["checked"] = TODAY.isoformat(); refreshed += 1
+            continue
+        dp = ctx.new_page()
+        try:
+            dp.goto(a["href"], wait_until="domcontentloaded", timeout=30000)
+            dp.wait_for_timeout(1200)
+            body = re.sub(r"\s+", " ", dp.evaluate("() => document.body.innerText || ''"))
+        except Exception:
+            body = ""
+        finally:
+            dp.close()
+        if not body or not kw_hit(body):
+            auto[key + "-no"] = ""
+            continue
+        end = detail_end(body)
+        if end and end < TODAY.isoformat():
+            continue
+        if not good_item(a["text"] + " " + body[:400], name):
+            continue
+        # 키워드 주변 문장을 직무 요약으로 사용
+        m = KW.search(body) or KW3.search(nospace(body))
+        i = m.start() if m else 0
+        snippet = body[max(0, i - 40): i + 60]
+        auto[key] = add_job(name, f"[{name}] {a['text']}", a["href"], end, "원문 확인", a["text"] + " " + snippet)
+        print(f"   + 본문 확인 공고: {a['text'][:60]}")
+        added += 1
+    return added, refreshed
+
+
 def good_item(title, name):
     it = {"title": title, "corp": name, "region": ""}
     return not (is_clinical(it) or is_overseas(it))
@@ -130,7 +189,7 @@ def main() -> int:
             "agency": name, "field": "자동 인식(원문 확인 필요)", "title": title, "end": end,
             "region": "", "hireType": "",
             "categories": categorize({"title": text_for_cat, "corp": "", "tags": []}),
-            "url": url, "checked": TODAY.isoformat(), "id": f"manual-{max_no:03d}", "size": "대기업",
+            "url": url, "checked": TODAY.isoformat(), "id": f"manual-{max_no:03d}", "size": SIZE_NOW[0],
         }
         if not end:
             job["endLabel"] = endlabel
@@ -148,6 +207,7 @@ def main() -> int:
             rec = state.get(url, {"name": name})
             rec["name"] = name
             rec.pop("needsReview", None)
+            SIZE_NOW[0] = "연구기관" if t.get("deep") else "대기업"
             auto = rec.setdefault("auto", {})      # 키(링크 주소 또는 이미지 주소) -> manual id
             done_img = rec.setdefault("imgDone", {})  # 이미지 주소 -> 처리 결과 요약
             page = ctx.new_page()
@@ -177,6 +237,11 @@ def main() -> int:
                     elif a["href"] not in used_urls:
                         auto[key] = add_job(name, f"[{name}] {txt}", a["href"], link_end, "원문 확인", txt)
                         print(f"   + 링크 공고: {txt[:60]}")
+
+                # 1-b) 본문 확인(deep) 대상: 제목에 키워드가 없어도 본문에 방사선·원자력 등이 있으면 등록
+                if t.get("deep"):
+                    da, dr = deep_scan(ctx, d["anchors"], name, auto, by_id, add_job)
+                    refreshed += dr
 
                 # 2) 이미지(포스터) OCR
                 cand = [i for i in d["imgs"] if i["w"] >= MIN_W and i["h"] >= MIN_H][:MAX_IMG_PER_PAGE]
