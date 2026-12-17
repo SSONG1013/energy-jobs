@@ -126,9 +126,12 @@ def deep_scan(ctx, page_list, name, auto, by_id, add_job, limit=15):
             continue
         dp = ctx.new_page()
         try:
-            dp.goto(a["href"], wait_until="domcontentloaded", timeout=30000)
-            dp.wait_for_timeout(1200)
-            body = re.sub(r"\s+", " ", dp.evaluate("() => document.body.innerText || ''"))
+            resp = dp.goto(a["href"], wait_until="networkidle", timeout=40000)
+            dp.wait_for_timeout(1500)
+            body = re.sub(r"\s+", " ", dp.evaluate("() => (document.body && document.body.innerText) || document.documentElement.textContent || ''"))
+            if len(body) < 50:   # 렌더링 텍스트가 비면 원본 HTML에서 태그를 걷어 사용
+                body = re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", dp.content(), flags=re.S))
+                print(f"   [deep] 대체 추출 status={resp.status if resp else None} len={len(body)}")
         except Exception:
             body = ""
         finally:
