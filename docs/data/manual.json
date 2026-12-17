@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16",
+ "updatedAt": "2026-12-17",
  "note": "직접 검색해 접수 중임을 확인한 공고입니다. 마감일이 지나면 화면에서 자동으로 숨겨집니다.",
  "jobs": [
   {
@@ -3406,6 +3406,21 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854272",
    "checked": "2026-12-16",
    "id": "manual-722"
+  },
+  {
+   "agency": "기초과학연구원(IBS)",
+   "field": "기술-1 방사선 및 기타 안전·보안관리 (방사선안전관리자 자격 필요)",
+   "title": "제2026-8회 기초과학연구원 별정직 채용 공고 — 기술-1(대전) 방사선안전관리",
+   "end": "2026-12-30",
+   "region": "대전",
+   "hireType": "별정직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "url": "https://www.ibs.re.kr/prog/recruit/kor/sub04_01/view.do?pageIndex=1&searchCondition=&searchKeyword=&idx=2231",
+   "checked": "2026-12-17",
+   "id": "manual-723",
+   "size": "연구기관"
   }
  ]
 }
