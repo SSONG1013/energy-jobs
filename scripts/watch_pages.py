@@ -116,6 +116,9 @@ def deep_scan(ctx, page_list, name, auto, by_id, add_job, limit=15):
             continue
         seen.add(a["href"])
         cands.append(a)
+    print(f"   [deep] 후보 {len(cands)}건 / 링크 {len(page_list)}건", [(c["text"][:25], c["href"][-40:]) for c in cands[:3]])
+    if not cands:
+        print("   [deep] 링크 예시:", [(a["text"][:20], a["href"][-45:]) for a in page_list if len(a["text"]) >= 6][:6])
     for a in cands[:limit]:
         key = a["href"] + "#deep"
         if key in auto and auto[key] in by_id:
@@ -130,6 +133,7 @@ def deep_scan(ctx, page_list, name, auto, by_id, add_job, limit=15):
             body = ""
         finally:
             dp.close()
+        print(f"   [deep] 열람 {a['text'][:30]} 본문 {len(body)}자 키워드 {kw_hit(body) if body else None}")
         if not body or not kw_hit(body):
             auto[key + "-no"] = ""
             continue
