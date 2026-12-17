@@ -333,7 +333,8 @@ function render(){
   );
   const by = {
     end:(a,b)=>(a.end||"9999").localeCompare(b.end||"9999") || a.agency.localeCompare(b.agency,"ko"),
-    start:(a,b)=>(b.start||"").localeCompare(a.start||""),
+    // 최근 등록순: 마감일이 가장 먼(D-day 큰) 공고부터, 상시·미기재는 맨 뒤
+    start:(a,b)=>(a.end?0:1)-(b.end?0:1) || (b.end||"").localeCompare(a.end||"") || (b.start||"").localeCompare(a.start||"") || a.agency.localeCompare(b.agency,"ko"),
     agency:(a,b)=>a.agency.localeCompare(b.agency,"ko") || (a.end||"9999").localeCompare(b.end||"9999"),
   }[state.sort];
   list.sort(by);
