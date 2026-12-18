@@ -1,64 +1,29 @@
 {
- "updatedAt": "2026-12-17T19:08+09:00",
- "count": 8,
+ "updatedAt": "2026-12-18T10:34+09:00",
+ "count": 7,
  "categoryCounts": {
-  "방사선 안전": 4,
-  "원자력": 6,
+  "방사선 안전": 3,
+  "원자력": 5,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 8
+  "공공기관": 7
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 5,
-   "scanned": 476
+   "count": 4,
+   "scanned": 437
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 3,
-   "scanned": 5274
+   "scanned": 5415
   }
  },
  "jobs": [
-  {
-   "id": "alio-307711",
-   "sector": "공공기관",
-   "agency": "한국원자력안전재단",
-   "field": "사업관리,경영.회계.사무,환경.에너지.안전,연구",
-   "title": "2026년 하반기 한국원자력안전재단 직원 채용",
-   "start": "2026-12-02",
-   "end": "2026-12-17",
-   "endLabel": "",
-   "region": "경기",
-   "hireType": "비정규직",
-   "categories": [
-    "방사선 안전",
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307711"
-  },
-  {
-   "id": "alio-307733",
-   "sector": "공공기관",
-   "agency": "한전원자력연료주식회사",
-   "field": "사업관리,경영.회계.사무,기계,화학,전기.전자,정보통신,환경.에너지.안전,연구",
-   "title": "2026년도 하반기 한전원자력연료(주) 신입직원 채용 공고(사무직, 기술직, 연구직_경력, 연구직_신입, 생산기술직, 장애, 취업지원대상)",
-   "start": "2026-12-02",
-   "end": "2026-12-17",
-   "endLabel": "",
-   "region": "대전,충남",
-   "hireType": "정규직,청년인턴(채용형)",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307733"
-  },
   {
    "id": "nara-401889",
    "sector": "공공기관",
@@ -75,6 +40,23 @@
    ],
    "source": "나라일터",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401889"
+  },
+  {
+   "id": "alio-308177",
+   "sector": "공공기관",
+   "agency": "한전KPS(주)",
+   "field": "기계,환경.에너지.안전",
+   "title": "한전KPS(주)원자력정비기술센터 단기노무원(안전관리자,플랜트특수용접공)추가 모집(고리근무)",
+   "start": "2026-12-18",
+   "end": "2026-12-21",
+   "endLabel": "",
+   "region": "부산",
+   "hireType": "비정규직",
+   "categories": [
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308177"
   },
   {
    "id": "alio-307994",
