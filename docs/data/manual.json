@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18",
+ "updatedAt": "2026-12-19",
  "note": "직접 검색해 접수 중임을 확인한 공고입니다. 마감일이 지나면 화면에서 자동으로 숨겨집니다.",
  "jobs": [
   {
@@ -473,24 +473,8 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55209299",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-036",
-   "size": "대기업"
-  },
-  {
-   "agency": "두산에너빌리티(주)",
-   "field": "전기기사·전기설비·기계 (경력무관 / 고졸↑)",
-   "title": "두산에너빌리티 원자력발전소 전기분야 정비원 PJT계약직 채용",
-   "end": "",
-   "region": "경북 울진군",
-   "hireType": "계약직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55329703",
-   "checked": "2026-12-18",
-   "id": "manual-047",
-   "endLabel": "채용시",
    "size": "대기업"
   },
   {
@@ -505,25 +489,9 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55338773",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-054",
    "endLabel": "채용시"
-  },
-  {
-   "agency": "두산에너빌리티(주)",
-   "field": "전기기사·전기설비·기계 (경력무관 / 고졸↑)",
-   "title": "두산에너빌리티 원자력발전소 기계분야 정비원 PJT계약직 채용",
-   "end": "",
-   "region": "경북 울진군",
-   "hireType": "계약직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55329698",
-   "checked": "2026-12-18",
-   "id": "manual-057",
-   "endLabel": "채용시",
-   "size": "대기업"
   },
   {
    "agency": "(주)제이알엠에스",
@@ -536,7 +504,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55482495",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-063"
   },
   {
@@ -550,24 +518,8 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55395916",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-078"
-  },
-  {
-   "agency": "두산에너빌리티(주)",
-   "field": "사업관리·CM(건설사업관리)·기계 (경력무관 / 초대졸↑)",
-   "title": "[두산에너빌리티] 가동원전 보수/정비1 사업관리 모집(계약직)",
-   "end": "",
-   "region": "경남 창원시",
-   "hireType": "계약직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55329691",
-   "checked": "2026-12-18",
-   "id": "manual-087",
-   "endLabel": "채용시",
-   "size": "대기업"
   },
   {
    "agency": "(주)중앙기술검사원",
@@ -580,7 +532,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55465933",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-095",
    "endLabel": "채용시"
   },
@@ -596,7 +548,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55417188",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-113"
   },
   {
@@ -610,23 +562,8 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55431966",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-115",
-   "endLabel": "채용시"
-  },
-  {
-   "agency": "한국로스트왁스(주)",
-   "field": "품질검사원·3차원측정·품질관리 (경력무관 / 학력무관)",
-   "title": "[품질관리] 방사선투과검사, 3차원 측정, 품질검사 정규직 모집",
-   "end": "",
-   "region": "경기 시흥시",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55324307",
-   "checked": "2026-12-18",
-   "id": "manual-207",
    "endLabel": "채용시"
   },
   {
@@ -640,23 +577,8 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55401654",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-224"
-  },
-  {
-   "agency": "(주)센서테크",
-   "field": "기술연구·기구설계·회로설계 (경력무관 / 학력무관)",
-   "title": "(주)센서테크 방사선취급감독자면허(SRI) 취득자 연구·R&D 채용",
-   "end": "",
-   "region": "대전 유성구",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55333529",
-   "checked": "2026-12-18",
-   "id": "manual-265",
-   "endLabel": "상시채용"
   },
   {
    "agency": "서울검사(주)",
@@ -684,7 +606,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55402112",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-350"
   },
   {
@@ -698,22 +620,23 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55453980",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-352"
   },
   {
    "agency": "주식회사 디에이치엔텍",
    "field": "비파괴검사원·품질검사원·생산관리 (경력무관 / 학력무관)",
    "title": "[비파괴검사원] 비파괴 검사 신입 및 경력 모집",
-   "end": "2026-12-20",
+   "end": "",
    "region": "서울 금천구",
    "hireType": "정규직",
    "categories": [
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55356597",
-   "checked": "2026-12-18",
-   "id": "manual-357"
+   "checked": "2026-12-19",
+   "id": "manual-357",
+   "endLabel": "내일마감"
   },
   {
    "agency": "(주)금가",
@@ -726,7 +649,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424061",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-364"
   },
   {
@@ -740,7 +663,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424044",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-365"
   },
   {
@@ -754,7 +677,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55480474",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-368",
    "endLabel": "상시채용"
   },
@@ -769,7 +692,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424134",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-369"
   },
   {
@@ -783,7 +706,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55364012",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-375"
   },
   {
@@ -797,7 +720,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55424107",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-389"
   },
   {
@@ -811,7 +734,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55423988",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-396"
   },
   {
@@ -855,7 +778,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55519459",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-421"
   },
   {
@@ -869,7 +792,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55521743",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-422",
    "endLabel": "채용시"
   },
@@ -884,7 +807,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55529773",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-435"
   },
   {
@@ -898,7 +821,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55533017",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-437"
   },
   {
@@ -913,7 +836,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55540847",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-438",
    "endLabel": "채용시"
   },
@@ -928,7 +851,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55545165",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-441",
    "endLabel": "채용시"
   },
@@ -943,7 +866,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55548936",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-446"
   },
   {
@@ -972,7 +895,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55547051",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-460",
    "endLabel": "상시채용"
   },
@@ -987,7 +910,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55568428",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-466"
   },
   {
@@ -1001,7 +924,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55567366",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-468"
   },
   {
@@ -1015,7 +938,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55581460",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-472",
    "endLabel": "채용시"
   },
@@ -1030,7 +953,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55582492",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-477"
   },
   {
@@ -1044,7 +967,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55584435",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-481",
    "endLabel": "채용시"
   },
@@ -1059,7 +982,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55587688",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-482"
   },
   {
@@ -1074,7 +997,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55592166",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-487"
   },
   {
@@ -1088,38 +1011,8 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55597594",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-494"
-  },
-  {
-   "agency": "(주)어드밴건설",
-   "field": "건축기사·공무·캐드원 (경력무관 / 학력무관)",
-   "title": "(주)어드밴건설 원자력발전소 철콘구조물 시공현장 공사관리자",
-   "end": "",
-   "region": "경북 울진군",
-   "hireType": "정규직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604810",
-   "checked": "2026-12-18",
-   "id": "manual-497",
-   "endLabel": "채용시"
-  },
-  {
-   "agency": "(주)리얼게인",
-   "field": "MCNP·자동제어 (경력3년↑ / 대졸↑)",
-   "title": "시스템사업본부 방사선계측 분야 경력 모집",
-   "end": "",
-   "region": "경기 안양시 만안구",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605805",
-   "checked": "2026-12-18",
-   "id": "manual-498",
-   "endLabel": "채용시"
   },
   {
    "agency": "(주)코센",
@@ -1132,7 +1025,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55606987",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-500"
   },
   {
@@ -1146,7 +1039,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55618798",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-504",
    "endLabel": "채용시"
   },
@@ -1162,7 +1055,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55622016",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-506",
    "endLabel": "채용시"
   },
@@ -1170,15 +1063,16 @@
    "agency": "(주)비츠로일렉트릭",
    "field": "원자력·해외시장개척·해외영업 (경력3년↑ / 대졸↑)",
    "title": "(주)비츠로일렉트릭 해외원자력영업팀 경력직 모집",
-   "end": "2026-12-20",
+   "end": "",
    "region": "서울 광진구",
    "hireType": "정규직",
    "categories": [
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627762",
-   "checked": "2026-12-18",
-   "id": "manual-509"
+   "checked": "2026-12-19",
+   "id": "manual-509",
+   "endLabel": "내일마감"
   },
   {
    "agency": "한국에스지에스(주)",
@@ -1191,36 +1085,38 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55621801",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-512"
   },
   {
    "agency": "국제 비파괴검사 (주)",
    "field": "비파괴검사원·비파괴검사 (경력무관 / 고졸↑)",
    "title": "비파괴검사원 모집(신입/경력)",
-   "end": "2026-12-20",
+   "end": "",
    "region": "부산 강서구",
    "hireType": "정규직",
    "categories": [
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55629975",
-   "checked": "2026-12-18",
-   "id": "manual-514"
+   "checked": "2026-12-19",
+   "id": "manual-514",
+   "endLabel": "내일마감"
   },
   {
    "agency": "다온기술(주)",
    "field": "비파괴검사원·비파괴검사 (경력 / 고졸↑)",
    "title": "2026년 비파괴검사 분야 경력직 채용 공고",
-   "end": "2026-12-20",
+   "end": "",
    "region": "부산 기장군",
    "hireType": "정규직",
    "categories": [
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631092",
-   "checked": "2026-12-18",
-   "id": "manual-515"
+   "checked": "2026-12-19",
+   "id": "manual-515",
+   "endLabel": "내일마감"
   },
   {
    "agency": "코스텍기술주식회사",
@@ -1233,7 +1129,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55635773",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-517",
    "endLabel": "채용시"
   },
@@ -1248,7 +1144,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55643729",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-521",
    "endLabel": "채용시"
   },
@@ -1263,7 +1159,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55640695",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-522"
   },
   {
@@ -1277,7 +1173,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55642099",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-524",
    "endLabel": "채용시"
   },
@@ -1293,7 +1189,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55636635",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-538"
   },
   {
@@ -1307,12 +1203,12 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55649677",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-541"
   },
   {
    "agency": "에이치엠테크",
-   "field": "원자력·신재생에너지·품질관리 (신입 / 초대졸↑)",
+   "field": "원자력·품질관리·품질검사원 (신입 / 초대졸↑)",
    "title": "에이치엠테크 원자력 품질보증 신입 채용 공고",
    "end": "2026-12-24",
    "region": "경남 김해시",
@@ -1321,7 +1217,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55656467",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-548"
   },
   {
@@ -1335,7 +1231,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55653791",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-549"
   },
   {
@@ -1349,7 +1245,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55659451",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-550"
   },
   {
@@ -1363,7 +1259,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55661729",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-551",
    "endLabel": "채용시"
   },
@@ -1392,7 +1288,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55671177",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-554"
   },
   {
@@ -1406,7 +1302,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55670926",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-556"
   },
   {
@@ -1420,7 +1316,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676554",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-558"
   },
   {
@@ -1434,7 +1330,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55683310",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-564"
   },
   {
@@ -1448,7 +1344,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55689206",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-567",
    "endLabel": "채용시",
    "size": "대기업"
@@ -1464,7 +1360,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686495",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-568"
   },
   {
@@ -1478,7 +1374,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55691132",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-569"
   },
   {
@@ -1492,7 +1388,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55694282",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-570",
    "endLabel": "채용시"
   },
@@ -1507,7 +1403,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55683999",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-571",
    "endLabel": "채용시"
   },
@@ -1536,7 +1432,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700435",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-576"
   },
   {
@@ -1550,7 +1446,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704320",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-577"
   },
   {
@@ -1564,7 +1460,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700438",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-578"
   },
   {
@@ -1578,7 +1474,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701511",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-579"
   },
   {
@@ -1592,7 +1488,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701292",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-580"
   },
   {
@@ -1606,7 +1502,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701988",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-581"
   },
   {
@@ -1620,7 +1516,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702016",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-582"
   },
   {
@@ -1634,7 +1530,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55707035",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-585"
   },
   {
@@ -1649,7 +1545,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55715833",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-587"
   },
   {
@@ -1664,7 +1560,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717402",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-588"
   },
   {
@@ -1694,7 +1590,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716663",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-590"
   },
   {
@@ -1708,7 +1604,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714343",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-591"
   },
   {
@@ -1722,7 +1618,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714535",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-592"
   },
   {
@@ -1736,7 +1632,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721550",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-593"
   },
   {
@@ -1751,7 +1647,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722478",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-594"
   },
   {
@@ -1765,7 +1661,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721817",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-595"
   },
   {
@@ -1779,7 +1675,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730471",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-597"
   },
   {
@@ -1793,7 +1689,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730448",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-598"
   },
   {
@@ -1808,7 +1704,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728299",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-599",
    "endLabel": "채용시"
   },
@@ -1823,7 +1719,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728925",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-600",
    "endLabel": "상시채용"
   },
@@ -1838,7 +1734,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732295",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-601"
   },
   {
@@ -1852,7 +1748,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730637",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-602"
   },
   {
@@ -1866,7 +1762,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55735084",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-604"
   },
   {
@@ -1880,7 +1776,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739608",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-608"
   },
   {
@@ -1895,7 +1791,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742756",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-610"
   },
   {
@@ -1909,7 +1805,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741659",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-611"
   },
   {
@@ -1923,7 +1819,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741054",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-612"
   },
   {
@@ -1937,7 +1833,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743984",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-613"
   },
   {
@@ -1951,7 +1847,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744893",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-615"
   },
   {
@@ -1965,7 +1861,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744812",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-616"
   },
   {
@@ -1979,7 +1875,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747690",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-619"
   },
   {
@@ -1993,7 +1889,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681826",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-621"
   },
   {
@@ -2007,7 +1903,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55748518",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-624",
    "endLabel": "채용시"
   },
@@ -2022,9 +1918,9 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752937",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-634",
-   "endLabel": "내일마감"
+   "endLabel": "채용시"
   },
   {
    "agency": "지에스중공업(주)",
@@ -2037,7 +1933,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757937",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-640"
   },
   {
@@ -2066,7 +1962,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772631",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-647",
    "endLabel": "채용시"
   },
@@ -2082,7 +1978,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774072",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-648"
   },
   {
@@ -2096,7 +1992,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773543",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-649"
   },
   {
@@ -2110,7 +2006,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772321",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-650"
   },
   {
@@ -2124,7 +2020,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772306",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-651"
   },
   {
@@ -2138,7 +2034,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55771825",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-652"
   },
   {
@@ -2152,7 +2048,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772731",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-653"
   },
   {
@@ -2166,7 +2062,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773540",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-654"
   },
   {
@@ -2180,7 +2076,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772394",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-655"
   },
   {
@@ -2194,22 +2090,23 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779845",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-656"
   },
   {
    "agency": "옵티멀에너지서비스(주)",
    "field": "견인차·전동지게차·지게차 (경력무관 / 학력무관)",
    "title": "[옵티멀에너지서비스(주)] 원전본부 이동형설비 정비공사 채용 공고",
-   "end": "2026-12-20",
+   "end": "",
    "region": "부산 기장군",
    "hireType": "계약직",
    "categories": [
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55532844",
-   "checked": "2026-12-18",
-   "id": "manual-657"
+   "checked": "2026-12-19",
+   "id": "manual-657",
+   "endLabel": "내일마감"
   },
   {
    "agency": "(주)에네스지",
@@ -2223,7 +2120,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55779946",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-658"
   },
   {
@@ -2237,7 +2134,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55787016",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-659"
   },
   {
@@ -2251,7 +2148,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757598",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-660"
   },
   {
@@ -2266,7 +2163,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55790873",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-662",
    "endLabel": "채용시"
   },
@@ -2281,7 +2178,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794686",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-663",
    "endLabel": "채용시"
   },
@@ -2296,7 +2193,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793534",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-664"
   },
   {
@@ -2310,7 +2207,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799028",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-667"
   },
   {
@@ -2324,7 +2221,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798009",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-668"
   },
   {
@@ -2338,7 +2235,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803110",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-669"
   },
   {
@@ -2352,7 +2249,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55802950",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-670"
   },
   {
@@ -2366,7 +2263,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803637",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-674"
   },
   {
@@ -2380,7 +2277,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803432",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-675"
   },
   {
@@ -2394,7 +2291,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803523",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-676"
   },
   {
@@ -2408,7 +2305,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817885",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-677"
   },
   {
@@ -2422,7 +2319,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804241",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-680"
   },
   {
@@ -2436,7 +2333,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820800",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-682"
   },
   {
@@ -2450,7 +2347,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820731",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-683"
   },
   {
@@ -2464,7 +2361,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819421",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-684"
   },
   {
@@ -2478,7 +2375,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819454",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-685"
   },
   {
@@ -2492,7 +2389,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819473",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-686"
   },
   {
@@ -2506,7 +2403,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819100",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-687"
   },
   {
@@ -2520,7 +2417,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803931",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-688"
   },
   {
@@ -2534,7 +2431,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805139",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-689",
    "endLabel": "상시채용"
   },
@@ -2549,7 +2446,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806922",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-690",
    "endLabel": "상시채용"
   },
@@ -2564,7 +2461,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805289",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-691"
   },
   {
@@ -2578,7 +2475,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755428",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-692"
   },
   {
@@ -2592,7 +2489,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796065",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-693"
   },
   {
@@ -2606,7 +2503,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829876",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-694"
   },
   {
@@ -2621,7 +2518,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55472635",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-695"
   },
   {
@@ -2635,7 +2532,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827523",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-697",
    "endLabel": "상시채용"
   },
@@ -2650,7 +2547,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835419",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-698"
   },
   {
@@ -2664,7 +2561,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835405",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-699"
   },
   {
@@ -2678,7 +2575,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820802",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-700"
   },
   {
@@ -2692,7 +2589,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471095",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-701"
   },
   {
@@ -2706,12 +2603,12 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834088",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-702"
   },
   {
    "agency": "옵티멀에너지서비스(주)",
-   "field": "원자력·품질관리·품질검사원 (신입·경력 / 학력무관)",
+   "field": "원자력·품질관리·기계설계 (신입·경력 / 학력무관)",
    "title": "옵티멀에너지서비스(주) 고리원자력발전소 운전원 채용 공고",
    "end": "2027-01-14",
    "region": "부산 기장군",
@@ -2720,7 +2617,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847155",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-703"
   },
   {
@@ -2734,7 +2631,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844200",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-704"
   },
   {
@@ -2748,7 +2645,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841075",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-705"
   },
   {
@@ -2762,7 +2659,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847337",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-706"
   },
   {
@@ -2776,7 +2673,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668563",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-707"
   },
   {
@@ -2790,7 +2687,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846231",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-708"
   },
   {
@@ -2805,7 +2702,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844427",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-710"
   },
   {
@@ -2819,7 +2716,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841177",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-711"
   },
   {
@@ -2833,7 +2730,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841262",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-712"
   },
   {
@@ -2847,7 +2744,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846670",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-713"
   },
   {
@@ -2861,7 +2758,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846643",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-714"
   },
   {
@@ -2875,7 +2772,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846029",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-715"
   },
   {
@@ -2889,7 +2786,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832121",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-716"
   },
   {
@@ -2903,7 +2800,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55849321",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-717"
   },
   {
@@ -2917,7 +2814,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858538",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-718"
   },
   {
@@ -2931,7 +2828,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852752",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-719"
   },
   {
@@ -2945,7 +2842,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55852774",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-720"
   },
   {
@@ -2959,7 +2856,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854247",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-721"
   },
   {
@@ -2973,7 +2870,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854272",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-722"
   },
   {
@@ -2987,7 +2884,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865231",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-724"
   },
   {
@@ -3001,7 +2898,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864614",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-725"
   },
   {
@@ -3015,7 +2912,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865655",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-726"
   },
   {
@@ -3029,7 +2926,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865533",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-727"
   },
   {
@@ -3043,7 +2940,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860606",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-728",
    "endLabel": "채용시"
   },
@@ -3058,7 +2955,7 @@
     "방사선 안전"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853261",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-729"
   },
   {
@@ -3072,7 +2969,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861188",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-731",
    "endLabel": "채용시"
   },
@@ -3087,7 +2984,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55862787",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-732"
   },
   {
@@ -3101,7 +2998,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861960",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-733"
   },
   {
@@ -3115,7 +3012,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867989",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-734",
    "endLabel": "채용시"
   },
@@ -3130,7 +3027,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867946",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-735",
    "endLabel": "채용시"
   },
@@ -3146,7 +3043,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868987",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-736"
   },
   {
@@ -3160,7 +3057,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867974",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-737"
   },
   {
@@ -3174,7 +3071,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868019",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-738"
   },
   {
@@ -3188,7 +3085,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868563",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-739"
   },
   {
@@ -3202,21 +3099,21 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867598",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-740"
   },
   {
    "agency": "(주)맨파워써치앤컨설팅",
    "field": "원자력·기술지원·장비/공구 (경력7년↑ / 대졸↑)",
    "title": "[외국계] 원자력 발전소 DCS/SIS Project Lead Engineer (경력)",
-   "end": "2027-01-02",
+   "end": "2027-01-17",
    "region": "경기 용인시 기흥구",
    "hireType": "정규직",
    "categories": [
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874127",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-742"
   },
   {
@@ -3230,7 +3127,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875002",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-743"
   },
   {
@@ -3244,7 +3141,7 @@
     "비파괴검사"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874944",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-746"
   },
   {
@@ -3258,7 +3155,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879979",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-747"
   },
   {
@@ -3272,7 +3169,7 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868862",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-748",
    "endLabel": "채용시"
   },
@@ -3287,23 +3184,23 @@
     "원자력"
    ],
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877955",
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "id": "manual-749",
    "endLabel": "채용시"
   },
   {
-   "agency": "(주)키스템프그룹",
-   "field": "방사선사·영상의학과·의료영상 (경력3년↑ / 초대졸↑)",
-   "title": "[정규직/성과급] 유명기업 방사선 장비 어플리케이터 채용",
-   "end": "2026-12-31",
-   "region": "서울 송파구",
+   "agency": "(주)지앤지래드콘",
+   "field": "방사선안전관리·전기설비·설비보수 (경력무관 / 초대졸↑)",
+   "title": "방사선관련 공사 및 시설설치 유지보수 업무 담당 신입,경력직",
+   "end": "2027-01-01",
+   "region": "경남 김해시",
    "hireType": "정규직",
    "categories": [
     "방사선 안전"
    ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859840",
-   "checked": "2026-12-18",
-   "id": "manual-750"
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727569",
+   "checked": "2026-12-19",
+   "id": "manual-751"
   }
  ]
 }
