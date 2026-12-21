@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-21T10:22+09:00",
- "count": 7,
+ "updatedAt": "2026-12-21T19:54+09:00",
+ "count": 8,
  "categoryCounts": {
   "방사선 안전": 3,
-  "원자력": 5,
+  "원자력": 6,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 7
+  "공공기관": 8
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 4,
-   "scanned": 427
+   "count": 5,
+   "scanned": 455
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 3,
-   "scanned": 4454
+   "scanned": 5251
   }
  },
  "jobs": [
@@ -143,6 +143,23 @@
    ],
    "source": "나라일터",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402301"
+  },
+  {
+   "id": "alio-308234",
+   "sector": "공공기관",
+   "agency": "한전원자력연료주식회사",
+   "field": "사업관리,경영.회계.사무,법률.경찰.소방.교도.국방",
+   "title": "2027년도 1분기 한전원자력연료 기간제근로자 직원 채용 공고",
+   "start": "2026-12-21",
+   "end": "2027-01-05",
+   "endLabel": "",
+   "region": "대전",
+   "hireType": "비정규직",
+   "categories": [
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308234"
   }
  ]
 }
