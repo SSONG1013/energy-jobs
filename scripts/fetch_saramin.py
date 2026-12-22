@@ -332,13 +332,16 @@ def main() -> int:
         result_sr[it["id"]] = job
 
     removed = kept = 0
+    # 조기 마감 확인은 실행 시간 때문에 한 번에 최대 50건(오래 확인 못 한 공고부터)만 하고, 나머지는 다음 실행에서 이어서 확인
+    unlisted = sorted((rid for rid in old_sr if rid not in result_sr), key=lambda r: old_sr[r].get("checked", ""))
+    check_ids = set(unlisted[:50])
     for rid, j in old_sr.items():
         if rid in result_sr:
             continue
         end = j.get("end", "")
         if (end and end < today.isoformat()) or is_clinical({"title": j.get("title", ""), "corp": j.get("agency", "")}) or is_overseas(j):
             removed += 1
-        elif is_closed_early(j):
+        elif rid in check_ids and is_closed_early(j):
             removed += 1  # 마감일 전에 기업이 미리 마감한 공고
             log(f"조기 마감 삭제: {j.get('agency')} / {j.get('title')}")
         else:
