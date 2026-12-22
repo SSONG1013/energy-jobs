@@ -23,8 +23,9 @@ UA = "Mozilla/5.0 (compatible; energy-jobs-board/1.0; +https://github.com/SSONG1
 BASE = "https://www.saramin.co.kr/zf_user/search/recruit"
 QUERIES = [("원자력", 12), ("방사선", 6), ("비파괴검사", 6),
            ("RI면허", 4), ("방사성동위원소취급자", 4), ("방사성동위원소", 4),
+           ("방사선취급감독자", 3), ("방사성동위원소취급자일반", 3),
            ("항공 비파괴검사", 4), ("항공기 NDT", 3), ("NAS410", 2), ("항공 방사선", 3)]  # (검색어, 최대 쪽수)
-RI_QUERIES = {"RI면허", "방사성동위원소취급자", "방사성동위원소"}
+RI_QUERIES = {"RI면허", "방사성동위원소취급자", "방사성동위원소", "방사선취급감독자", "방사성동위원소취급자일반"}
 AVI_QUERIES = {"항공 비파괴검사", "항공기 NDT", "NAS410", "항공 방사선"}
 # 항공 분야: 직무·자격에 NDT/비파괴(NAS 410, 레벨2·3 등)가 보이는 공고
 AVI_NDT = re.compile(r"비파괴|(?<![A-Za-z])NDT(?![A-Za-z])|NAS\s*-?\s*410|(?<![A-Za-z])(?:UT|RT|ET|PT|MT)\s*(?:Level|LV|레벨)|와전류|초음파\s*탐상|침투\s*탐상|자분\s*탐상|방사선\s*투과")
@@ -35,6 +36,7 @@ MIN_RELEVANT = 15  # 이보다 적게 걸리면 수집 실패로 보고 기존 �
 RI_RE = re.compile(
     r"(?<![A-Za-z])R\.?I(?![A-Za-z])\s*(?:\(\s*방사성\s*동위\s*원소\s*\)\s*)?(?:취급|면허|자격|감독)"
     r"|방사성\s*동위\s*원소|동위\s*원소\s*취급"
+    r"|방사선\s*취급\s*감독|취급\s*감독\s*자"
 )
 REL = re.compile(r"원자력|원전|방사선|방사능|방사성|핵융합|핵연료|비파괴|NDT|SMR|가동중검사|원자로|신한울|새울|신고리|월성|한울|한빛|고리")
 REL_CORP = re.compile(r"오르비텍|삼영검사|에이젠코어|ZETEC|지텍코리아|뉴클리어|레이메드|우진엔텍|한국에스지에스|하나원자력|한일원자력|케이엔디이|대한검사|서울검사|와이에스검사|본테크|아거스|한전|한수원|한국수력")
@@ -236,7 +238,7 @@ def parse_end(date_text: str, today) -> tuple[str, str]:
 def categorize(it: dict) -> list[str]:
     s = it["title"] + " " + it["corp"]
     out = set()
-    rad = re.search(r"방사선|방사능|방사성의약품|방사화학|삼중수소|SRI", s) or has_ri(it)
+    rad = re.search(r"방사선|방사능|방사성의약품|방사화학|삼중수소|SRI|취급\s*감독", s) or has_ri(it)
     waste = re.search(r"방사성폐기물", s)
     nuc = re.search(r"원자력|원전|원자로|신한울|새울|핵융합|고리|한울|CGID|내진|EQ|월성", s)
     ndt = re.search(r"비파괴", s) or has_avi_ndt(it)
