@@ -1,63 +1,29 @@
 {
- "updatedAt": "2026-12-21T19:54+09:00",
- "count": 8,
+ "updatedAt": "2026-12-22T11:24+09:00",
+ "count": 6,
  "categoryCounts": {
   "방사선 안전": 3,
-  "원자력": 6,
+  "원자력": 4,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 8
+  "공공기관": 6
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 5,
-   "scanned": 455
+   "count": 4,
+   "scanned": 444
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
-   "count": 3,
-   "scanned": 5251
+   "count": 2,
+   "scanned": 5174
   }
  },
  "jobs": [
-  {
-   "id": "nara-401889",
-   "sector": "공공기관",
-   "agency": "한국수력원자력(주)",
-   "field": "비상임이사",
-   "title": "한국수력원자력(주) 비상임이사 모집 공고",
-   "start": "2026-12-11",
-   "end": "2026-12-21",
-   "endLabel": "",
-   "region": "",
-   "hireType": "공공기관",
-   "categories": [
-    "원자력"
-   ],
-   "source": "나라일터",
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401889"
-  },
-  {
-   "id": "alio-308177",
-   "sector": "공공기관",
-   "agency": "한전KPS(주)",
-   "field": "기계,환경.에너지.안전",
-   "title": "한전KPS(주)원자력정비기술센터 단기노무원(안전관리자,플랜트특수용접공)추가 모집(고리근무)",
-   "start": "2026-12-18",
-   "end": "2026-12-21",
-   "endLabel": "",
-   "region": "부산",
-   "hireType": "비정규직",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308177"
-  },
   {
    "id": "alio-307994",
    "sector": "공공기관",
