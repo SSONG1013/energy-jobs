@@ -345,6 +345,8 @@ def main() -> int:
             removed += 1  # 마감일 전에 기업이 미리 마감한 공고
             log(f"조기 마감 삭제: {j.get('agency')} / {j.get('title')}")
         else:
+            if rid in check_ids:
+                j = {**j, "checked": today.isoformat()}  # 상세 페이지에서 접수 중임을 확인
             result_sr[rid] = j  # 검색 순위에서만 밀린 경우는 유지 (사이트가 마감/재확인 지연 시 자동으로 숨김)
             kept += 1
 
