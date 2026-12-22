@@ -2418,20 +2418,6 @@
    "id": "manual-704"
   },
   {
-   "agency": "(주)우진엔텍",
-   "field": "회로설계·자동제어·전기제어 (신입 / 초대졸↑)",
-   "title": "한울 원자력발전소 계측제어설비 정비 신입사원 모집",
-   "end": "2027-01-14",
-   "region": "경북 울진군",
-   "hireType": "정규직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841075",
-   "checked": "2026-12-22",
-   "id": "manual-705"
-  },
-  {
    "agency": "윤창기공(주)",
    "field": "시공관리자·시공기사·안전관리자 (신입 / 학력무관)",
    "title": "윤창기공(주) 원자력 발전소 건설 현장 관리자 채용 공고",
@@ -3157,6 +3143,106 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55871864",
    "checked": "2026-12-22",
    "id": "manual-766"
+  },
+  {
+   "agency": "두산에너빌리티(주)",
+   "field": "사업관리·CM(건설사업관리)·기계 (경력무관 / 초대졸↑)",
+   "title": "[두산에너빌리티] 가동원전 보수/정비 사업관리 모집(계약직)",
+   "end": "",
+   "region": "경남 창원시",
+   "hireType": "계약직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905679",
+   "checked": "2026-12-22",
+   "id": "manual-767",
+   "endLabel": "채용시",
+   "size": "대기업"
+  },
+  {
+   "agency": "한국에스지에스(주)",
+   "field": "원자력·전기제어·전자제어 (경력무관 / 초대졸↑)",
+   "title": "전기/전자 부품 시험 보조원",
+   "end": "2027-02-19",
+   "region": "경기 화성시 동탄구",
+   "hireType": "계약직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55897629",
+   "checked": "2026-12-22",
+   "id": "manual-768"
+  },
+  {
+   "agency": "한국에스지에스(주)",
+   "field": "원자력·연구원·R&D (경력무관 / 학력무관)",
+   "title": "석유 화학 검사원 (검량사, 감정사) [대산]",
+   "end": "2027-02-19",
+   "region": "충남 서산시",
+   "hireType": "계약직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55897630",
+   "checked": "2026-12-22",
+   "id": "manual-769"
+  },
+  {
+   "agency": "한국로스트왁스(주)",
+   "field": "품질검사원·3차원측정·품질관리 (경력무관 / 학력무관)",
+   "title": "[품질관리] 방사선투과검사, 3차원 측정, 품질검사 정규직 모집",
+   "end": "2027-02-20",
+   "region": "경기 시흥시",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905921",
+   "checked": "2026-12-22",
+   "id": "manual-770"
+  },
+  {
+   "agency": "(주)메디칼스탠다드",
+   "field": "기술영업·영업관리·솔루션기술영업 (경력3년↑ / 초대졸↑)",
+   "title": "방사선 종양학과 & 핵의학과 Applicator (서울)",
+   "end": "2026-12-28",
+   "region": "서울 송파구",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853261",
+   "checked": "2026-12-22",
+   "id": "manual-771"
+  },
+  {
+   "agency": "고려검사기술(주)",
+   "field": "비파괴검사원·비파괴검사 (경력무관 / 고졸↑)",
+   "title": "부산 동화엔텍(녹산&화전) 비파괴검사원 신입/경력 정규직 채용",
+   "end": "2027-02-20",
+   "region": "부산 강서구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55905778",
+   "checked": "2026-12-22",
+   "id": "manual-772"
+  },
+  {
+   "agency": "주식회사에스엠기술안전",
+   "field": "비파괴검사원·사무원·자율안전성검사 (경력5년↑ / 학력무관)",
+   "title": "비파괴 검사원 경력사원 채용(정규직)",
+   "end": "2027-01-21",
+   "region": "경기 수원시 권선구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55904609",
+   "checked": "2026-12-22",
+   "id": "manual-773"
   }
  ]
 }
