@@ -2293,20 +2293,6 @@
    "id": "manual-693"
   },
   {
-   "agency": "(주)코센",
-   "field": "통/번역·원자력 (경력무관 / 학력무관)",
-   "title": "[코센] 경북 울진 신한울 3,4 현장 홍보/안내 모집",
-   "end": "2027-01-15",
-   "region": "경북 울진군",
-   "hireType": "기간제·계약직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829876",
-   "checked": "2026-12-23",
-   "id": "manual-694"
-  },
-  {
    "agency": "세안기술㈜",
    "field": "품질관리·QC·에너지관리 (신입·경력 / 초대졸↑)",
    "title": "원전관련 품질보증실 (비파괴검사분야)신입 및 경력직 사원 모집",
@@ -2805,21 +2791,6 @@
    "id": "manual-737"
   },
   {
-   "agency": "한수원케이엔피(주)",
-   "field": "무역사무원·무역중개인·자재판매 (경력무관 / 대졸↑)",
-   "title": "한수원KNP(한수원 출자사) 수출 및 무역 분야 정규직 전환 인턴",
-   "end": "",
-   "region": "서울 성동구",
-   "hireType": "인턴직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868019",
-   "checked": "2026-12-23",
-   "id": "manual-738",
-   "endLabel": "18시마감"
-  },
-  {
    "agency": "주식회사 디에이치엔텍",
    "field": "비파괴검사원·품질검사원·품질관리 (경력무관 / 학력무관)",
    "title": "[비파괴검사원] 비파괴검사 신입 및 경력 모집 자격증소지자우대",
@@ -3005,21 +2976,6 @@
    "id": "manual-756"
   },
   {
-   "agency": "(주)아이텍기술",
-   "field": "기술엔지니어·금속·철강 (경력무관 / 학력무관)",
-   "title": "(주)아이텍기술 부산사업소 비파괴검사원 채용 공고입니다",
-   "end": "",
-   "region": "부산 강서구",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890190",
-   "checked": "2026-12-23",
-   "id": "manual-758",
-   "endLabel": "채용시"
-  },
-  {
    "agency": "이엔디이(주)",
    "field": "비파괴검사원·비파괴검사 (경력무관 / 학력무관)",
    "title": "이엔디이(주) 비파괴검사원 모집 (성주현장)",
@@ -3089,35 +3045,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895228",
    "checked": "2026-12-23",
    "id": "manual-763"
-  },
-  {
-   "agency": "(주)아이텍기술",
-   "field": "기술엔지니어·금속·철강 (경력무관 / 학력무관)",
-   "title": "(주)아이텍기술 부산사업소 비파괴검사원 채용",
-   "end": "",
-   "region": "부산 강서구",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903397",
-   "checked": "2026-12-23",
-   "id": "manual-764",
-   "endLabel": "채용시"
-  },
-  {
-   "agency": "(주)아이텍기술",
-   "field": "기술엔지니어·금속·철강 (경력무관 / 학력무관)",
-   "title": "(주)아이텍기술 부산사업소 비파괴검사원 채용공고",
-   "end": "2027-01-21",
-   "region": "부산 강서구",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903441",
-   "checked": "2026-12-23",
-   "id": "manual-765"
   },
   {
    "agency": "케이엠아이(주)",
@@ -3290,6 +3217,63 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912091",
    "checked": "2026-12-23",
    "id": "manual-778"
+  },
+  {
+   "agency": "(주)커리어넷",
+   "field": "원자력·제제연구·학술연구 (신입 / 대졸↑)",
+   "title": "[한국원자력통제기술원] 2027년 정규직(연구직-원자력통제) 채용",
+   "end": "2027-01-06",
+   "region": "대전 유성구",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55916873",
+   "checked": "2026-12-23",
+   "id": "manual-779"
+  },
+  {
+   "agency": "(주)듀켐바이오",
+   "field": "방사선안전관리·의약·제약 (경력1년↑ / 학력무관)",
+   "title": "[듀켐바이오] 방사선안전관리자 채용 (한양대학교병원)",
+   "end": "2027-01-22",
+   "region": "서울 성동구",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918060",
+   "checked": "2026-12-23",
+   "id": "manual-780"
+  },
+  {
+   "agency": "(주)아이텍기술",
+   "field": "기술엔지니어·금속·철강 (경력무관 / 학력무관)",
+   "title": "(주)아이텍기술 부산사업소 비파괴검사원 채용",
+   "end": "",
+   "region": "부산 강서구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907251",
+   "checked": "2026-12-23",
+   "id": "manual-781",
+   "endLabel": "채용시"
+  },
+  {
+   "agency": "고려공업검사(주)",
+   "field": "비파괴검사원·금속·품질분석 (경력무관 / 학력무관)",
+   "title": "고려공업검사(주) 비파괴검사원 모집 [울산, 대전, 서산 등]",
+   "end": "2027-01-05",
+   "region": "울산 남구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55917407",
+   "checked": "2026-12-23",
+   "id": "manual-782"
   }
  ]
 }
