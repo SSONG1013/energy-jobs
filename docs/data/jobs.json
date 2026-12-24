@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-22T19:33+09:00",
+ "updatedAt": "2026-12-24T19:42+09:00",
  "count": 6,
  "categoryCounts": {
-  "방사선 안전": 3,
-  "원자력": 4,
+  "방사선 안전": 2,
+  "원자력": 5,
   "비파괴검사": 0
  },
  "sectorCounts": {
@@ -14,50 +14,16 @@
    "ok": true,
    "source": "잡알리오",
    "count": 4,
-   "scanned": 478
+   "scanned": 502
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
    "count": 2,
-   "scanned": 5128
+   "scanned": 5381
   }
  },
  "jobs": [
-  {
-   "id": "alio-307994",
-   "sector": "공공기관",
-   "agency": "동남권원자력의학원",
-   "field": "연구",
-   "title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀) 공개 채용",
-   "start": "2026-07-28",
-   "end": "2026-12-23",
-   "endLabel": "",
-   "region": "부산",
-   "hireType": "비정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307994"
-  },
-  {
-   "id": "alio-307697",
-   "sector": "공공기관",
-   "agency": "한국전력국제원자력대학원대학교",
-   "field": "운전.운송,건설,전기.전자",
-   "title": "[한국전력국제원자력대학원대학교] 공무직원(시설관리원, 운전원) 채용",
-   "start": "2026-12-02",
-   "end": "2026-12-23",
-   "endLabel": "",
-   "region": "울산",
-   "hireType": "무기계약직",
-   "categories": [
-    "원자력"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307697"
-  },
   {
    "id": "nara-401987",
    "sector": "공공기관",
@@ -126,6 +92,40 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308234"
+  },
+  {
+   "id": "alio-308316",
+   "sector": "공공기관",
+   "agency": "한국원자력통제기술원",
+   "field": "건설,기계,재료,화학,전기.전자,정보통신,환경.에너지.안전,연구",
+   "title": "2027년도 한국원자력통제기술원 정규직 채용(연구직)",
+   "start": "2026-12-23",
+   "end": "2027-01-06",
+   "endLabel": "",
+   "region": "대전",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308316"
+  },
+  {
+   "id": "alio-308180",
+   "sector": "공공기관",
+   "agency": "한전KDN",
+   "field": "정보통신",
+   "title": "한전KDN(주) 원전사업처 원·발전ICT분야 전문위원 채용공고",
+   "start": "2026-12-23",
+   "end": "2027-01-06",
+   "endLabel": "",
+   "region": "대전,경북",
+   "hireType": "비정규직",
+   "categories": [
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308180"
   }
  ]
 }
