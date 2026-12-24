@@ -724,20 +724,6 @@
    "endLabel": "채용시"
   },
   {
-   "agency": "(주)에이젠코어",
-   "field": "QA·화학·에너지 (경력무관 / 초대졸↑)",
-   "title": "삼중수소 사업본부 신규직원 채용",
-   "end": "2027-01-08",
-   "region": "부산 기장군",
-   "hireType": "정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55519459",
-   "checked": "2026-12-24",
-   "id": "manual-421"
-  },
-  {
    "agency": "비즈(주)",
    "field": "기술지원·회계사·손익관리 (경력무관 / 대졸↑)",
    "title": "[비즈(주)] IPO 준비 원자력 기술기업 경영지원실장 채용",
@@ -2223,20 +2209,6 @@
    "id": "manual-692"
   },
   {
-   "agency": "에이원기술검사(주)",
-   "field": "비파괴검사원·비파괴검사 (경력무관 / 고졸↑)",
-   "title": "에이원기술검사 비파괴검사원 채용-정규직(신입,경력),PAUT",
-   "end": "2027-02-07",
-   "region": "경기 평택시",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796065",
-   "checked": "2026-12-24",
-   "id": "manual-693"
-  },
-  {
    "agency": "세안기술㈜",
    "field": "품질관리·QC·에너지관리 (신입·경력 / 초대졸↑)",
    "title": "원전관련 품질보증실 (비파괴검사분야)신입 및 경력직 사원 모집",
@@ -2293,20 +2265,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820802",
    "checked": "2026-12-24",
    "id": "manual-700"
-  },
-  {
-   "agency": "에이원기술검사(주)",
-   "field": "비파괴검사원·비파괴검사 (경력무관 / 고졸↑)",
-   "title": "에이원기술검사 순천출장소 비파괴검사원-정규직(신입,경력)",
-   "end": "2027-01-02",
-   "region": "전남광주 순천시",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471095",
-   "checked": "2026-12-24",
-   "id": "manual-701"
   },
   {
    "agency": "(주)듀켐바이오",
@@ -3206,20 +3164,6 @@
    "id": "manual-782"
   },
   {
-   "agency": "(주)안국엔지니어링",
-   "field": "원자력·품질관리·품질검사원 (경력3년↑ / 초대졸↑)",
-   "title": "원자력 품질보증 담당자 채용",
-   "end": "2027-01-02",
-   "region": "경기 시흥시",
-   "hireType": "정규직",
-   "categories": [
-    "원자력"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920697",
-   "checked": "2026-12-24",
-   "id": "manual-783"
-  },
-  {
    "agency": "(주)인건토건",
    "field": "공무·골조·건설회사 (경력5년↑ / 학력무관)",
    "title": "신한울 원자력 공사현장 공무 관리자 채용 (철콘/전문건설)",
@@ -3260,6 +3204,76 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55922179",
    "checked": "2026-12-24",
    "id": "manual-786"
+  },
+  {
+   "agency": "(주)안국엔지니어링",
+   "field": "원자력·품질관리·품질검사원 (경력3년↑ / 초대졸↑)",
+   "title": "원자력 품질보증 담당자 채용",
+   "end": "2027-01-02",
+   "region": "경기 시흥시",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55924739",
+   "checked": "2026-12-24",
+   "id": "manual-787"
+  },
+  {
+   "agency": "(주)에이젠코어",
+   "field": "QA·화학·에너지 (경력무관 / 초대졸↑)",
+   "title": "삼중수소 사업본부 신규직원 채용",
+   "end": "2027-02-22",
+   "region": "부산 기장군",
+   "hireType": "정규직",
+   "categories": [
+    "방사선 안전"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55923350",
+   "checked": "2026-12-24",
+   "id": "manual-788"
+  },
+  {
+   "agency": "(주)파인더스",
+   "field": "연구원·R&D·기계 (경력5년↑ / 학력무관)",
+   "title": "[파인더스] 발전설비 비파괴검사 경력직 (장비개발·기술영업)",
+   "end": "2027-01-23",
+   "region": "서울 강남구",
+   "hireType": "정규직·계약직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55922395",
+   "checked": "2026-12-24",
+   "id": "manual-789"
+  },
+  {
+   "agency": "(주)에네스지",
+   "field": "비파괴검사원·원자력 (경력 / 초대졸↑)",
+   "title": "비파괴검사 경력직 채용",
+   "end": "2027-01-23",
+   "region": "대전 유성구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55924950",
+   "checked": "2026-12-24",
+   "id": "manual-790"
+  },
+  {
+   "agency": "(주)삼영검사엔지니어링",
+   "field": "비파괴검사원·비파괴검사 (경력무관 / 학력무관)",
+   "title": "(주)삼영검사엔지니어링 누설검사(LT)원 모집(삼성중공업 근무)",
+   "end": "2027-01-23",
+   "region": "경남 거제시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55923984",
+   "checked": "2026-12-24",
+   "id": "manual-791"
   }
  ]
 }
