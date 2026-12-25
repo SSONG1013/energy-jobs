@@ -1,63 +1,29 @@
 {
- "updatedAt": "2026-12-24T19:42+09:00",
- "count": 6,
+ "updatedAt": "2026-12-25T19:50+09:00",
+ "count": 4,
  "categoryCounts": {
-  "방사선 안전": 2,
-  "원자력": 5,
+  "방사선 안전": 1,
+  "원자력": 4,
   "비파괴검사": 0
  },
  "sectorCounts": {
-  "공공기관": 6
+  "공공기관": 4
  },
  "sources": {
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 4,
-   "scanned": 502
+   "count": 3,
+   "scanned": 469
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
-   "count": 2,
-   "scanned": 5381
+   "count": 1,
+   "scanned": 5387
   }
  },
  "jobs": [
-  {
-   "id": "nara-401987",
-   "sector": "공공기관",
-   "agency": "원자력안전위원회",
-   "field": "5급, 6급, 7급",
-   "title": "원자력안전위원회 5급 이하 공무원 전입희망자 모집 공고",
-   "start": "2026-12-11",
-   "end": "2026-12-24",
-   "endLabel": "",
-   "region": "",
-   "hireType": "전입공모 · 국가공무원",
-   "categories": [
-    "원자력"
-   ],
-   "source": "나라일터",
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401987"
-  },
-  {
-   "id": "alio-308010",
-   "sector": "공공기관",
-   "agency": "한국보훈복지의료공단",
-   "field": "보건.의료",
-   "title": "[중앙보훈병원] 방사선종양학과 물리학자 채용 공고",
-   "start": "2026-12-10",
-   "end": "2026-12-24",
-   "endLabel": "",
-   "region": "서울",
-   "hireType": "비정규직",
-   "categories": [
-    "방사선 안전"
-   ],
-   "source": "잡알리오",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308010"
-  },
   {
    "id": "nara-402301",
    "sector": "공공기관",
