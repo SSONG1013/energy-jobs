@@ -2055,7 +2055,7 @@
    "field": "원자력·기술연구·품질관리 (신입 / 고졸↑)",
    "title": "2027년 상반기 비파괴검사원 채용공고",
    "end": "2027-01-07",
-   "region": "충남 서산시",
+   "region": "울산전체",
    "hireType": "정규직",
    "categories": [
     "비파괴검사"
@@ -2120,20 +2120,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841262",
    "checked": "2026-12-28",
    "id": "manual-712"
-  },
-  {
-   "agency": "크레인코리아",
-   "field": "비파괴검사원·건설회사 (경력 / 학력무관)",
-   "title": "[㈜한성크레인] 이동식크레인 MT·UT 비파괴검사원(정규직) 모집",
-   "end": "2027-01-14",
-   "region": "경기 평택시",
-   "hireType": "정규직",
-   "categories": [
-    "비파괴검사"
-   ],
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846670",
-   "checked": "2026-12-28",
-   "id": "manual-713"
   },
   {
    "agency": "(주)프로메카",
@@ -3137,7 +3123,7 @@
    "agency": "(주)이이더불유코리아",
    "field": "품질검사원·품질관리·생산관리 (경력무관 / 대졸↑)",
    "title": "[품질관리부] 비파괴검사 파트 관리자 정규직 모집",
-   "end": "2027-01-27",
+   "end": "2027-01-24",
    "region": "경남 사천시",
    "hireType": "정규직",
    "categories": [
@@ -3146,6 +3132,118 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55939404",
    "checked": "2026-12-28",
    "id": "manual-803"
+  },
+  {
+   "agency": "(주)디티앤씨",
+   "field": "사업관리·전기·전자 (경력 2~3년 / 초대졸↑)",
+   "title": "(주)디티앤씨 원자력센터 사업운영팀 인원 모집",
+   "end": "2027-01-27",
+   "region": "경기 용인시 처인구",
+   "hireType": "정규직·계약직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940476",
+   "checked": "2026-12-28",
+   "id": "manual-804"
+  },
+  {
+   "agency": "(주) 무진기연",
+   "field": "기계설계·제품설계·2D설계 (경력3년↑ / 고졸↑)",
+   "title": "[긴급채용] AutoCAD 2D 도면 작도.수정 가능자 모집(월성현장)",
+   "end": "2027-01-27",
+   "region": "경북 경주시",
+   "hireType": "계약직·프리랜서",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940284",
+   "checked": "2026-12-28",
+   "id": "manual-805"
+  },
+  {
+   "agency": "(주)아이텍기술",
+   "field": "비파괴검사원·방사선안전관리·용접부 (경력무관 / 고졸↑)",
+   "title": "[당진현장] 비파괴검사원 정규직 채용",
+   "end": "2027-01-27",
+   "region": "충남 당진시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940449",
+   "checked": "2026-12-28",
+   "id": "manual-806"
+  },
+  {
+   "agency": "국제 비파괴검사 (주)",
+   "field": "비파괴검사원·비파괴검사 (경력무관 / 고졸↑)",
+   "title": "비파괴검사원 모집(신입/경력)",
+   "end": "2027-02-26",
+   "region": "부산 강서구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940160",
+   "checked": "2026-12-28",
+   "id": "manual-807"
+  },
+  {
+   "agency": "크레인코리아",
+   "field": "비파괴검사원·건설회사 (경력 / 학력무관)",
+   "title": "[㈜한성크레인] 이동식크레인 MT·UT 비파괴검사원(정규직) 모집",
+   "end": "2027-01-27",
+   "region": "경기 평택시",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55941952",
+   "checked": "2026-12-28",
+   "id": "manual-808"
+  },
+  {
+   "agency": "파워에이치알",
+   "field": "비파괴검사원·품질검사원·품질관리 (경력 10~16년 / 대졸↑)",
+   "title": "[코스피] Global NDT(비파괴검사) Manager(경력 10년 - 16년)",
+   "end": "2027-01-12",
+   "region": "서울 강남구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943805",
+   "checked": "2026-12-28",
+   "id": "manual-809"
+  },
+  {
+   "agency": "씨에스윈드(주)",
+   "field": "품질관리·품질분석·제조업 회사본사 (경력 10~18년 / 대졸↑)",
+   "title": "Global NDT Manager 경력사원 모집",
+   "end": "2027-01-10",
+   "region": "서울 강남구",
+   "hireType": "정규직",
+   "categories": [
+    "원자력"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940282",
+   "checked": "2026-12-28",
+   "id": "manual-810"
+  },
+  {
+   "agency": "에이치알포유(주)",
+   "field": "비파괴검사원·품질검사원·품질관리 (경력10년↑ / 대졸↑)",
+   "title": "[중견상장-풍력발전 1위] Global NDT Manager(QEHS) 10년이상~",
+   "end": "2027-01-08",
+   "region": "서울 강남구",
+   "hireType": "정규직",
+   "categories": [
+    "비파괴검사"
+   ],
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55942265",
+   "checked": "2026-12-28",
+   "id": "manual-811"
   }
  ]
 }
