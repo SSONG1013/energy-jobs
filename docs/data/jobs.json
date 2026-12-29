@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-29T12:01+09:00",
+ "updatedAt": "2026-12-30T01:38+09:00",
  "count": 5,
  "categoryCounts": {
-  "방사선 안전": 2,
+  "방사선 안전": 1,
   "원자력": 4,
   "비파괴검사": 0
  },
@@ -13,35 +13,17 @@
   "잡알리오": {
    "ok": true,
    "source": "잡알리오",
-   "count": 4,
-   "scanned": 469
+   "count": 5,
+   "scanned": 465
   },
   "나라일터": {
    "ok": true,
    "source": "나라일터",
-   "count": 1,
-   "scanned": 5098
+   "count": 0,
+   "scanned": 5029
   }
  },
  "jobs": [
-  {
-   "id": "nara-402301",
-   "sector": "공공기관",
-   "agency": "한국원자력연구원",
-   "field": "석박사후연수생",
-   "title": "(한국원자력연구원) 2027년 상반기 석박사후연수생 공개채용 공고",
-   "start": "2026-12-16",
-   "end": "2026-12-29",
-   "endLabel": "",
-   "region": "",
-   "hireType": "공공기관",
-   "categories": [
-    "방사선 안전",
-    "원자력"
-   ],
-   "source": "나라일터",
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402301"
-  },
   {
    "id": "alio-308234",
    "sector": "공공기관",
@@ -109,6 +91,23 @@
    ],
    "source": "잡알리오",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308438"
+  },
+  {
+   "id": "alio-308437",
+   "sector": "공공기관",
+   "agency": "한국수력원자력(주)",
+   "field": "보건.의료",
+   "title": "2026년 제2차 새울원자력본부 기간제근로자 채용",
+   "start": "2026-12-30",
+   "end": "2027-01-15",
+   "endLabel": "",
+   "region": "울산",
+   "hireType": "비정규직",
+   "categories": [
+    "원자력"
+   ],
+   "source": "잡알리오",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308437"
   }
  ]
 }
